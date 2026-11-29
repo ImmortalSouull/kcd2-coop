@@ -1,0 +1,50 @@
+[center][size=6][b]Kingdom Come: Co-Deliverance[/b][/size]
+[size=4]Co-op for Kingdom Come: Deliverance II — up to 4 players[/size]
+[b][color=#e06c5a]PUBLIC BETA (v0.1.0) — expect bugs[/color][/b][/center]
+
+[size=4][b]English[/b][/size]
+
+Explore Bohemia together with your friends. This is the first public beta: you can travel, fight and loot side by side. [b]Quests, dialogue and saves are not synced yet[/b], so the story cannot be played together yet — that is what comes next.
+
+[size=3][b]What works[/b][/size]
+[list]
+[*][b]See each other[/b]: walking, running, crouching, jumping, riding, looking around — wearing the clothes the player really wears.
+[*][b]Combat[/b]: guard stances, attacks and blocks are mirrored. Friendly fire (host setting). Lethal damage knocks you down — a friend has 60 s to help you up.
+[*][b]Shared world[/b]: NPCs and animals near players are shared (positions, health, deaths, damage), the world clock is shared.
+[*][b]Loot and XP[/b]: chests and bodies can be shared (host rule), half of the skill XP you earn goes to friends within 30 m.
+[*][b]Together[/b]: sleep / wait only when everyone is ready, group fast travel (F8 to follow), give money and items (F7).
+[*][b]Communication[/b]: pings (middle mouse button), friends on the compass, chat (Y), proximity voice.
+[*][b]Sessions[/b]: Steam lobbies (friends-only or public), a short lobby code, joining mid-game, F7 co-op menu, votes on the host's rules, kick / ban.
+[/list]
+
+[size=3][b]Install[/b][/size]
+[list=1]
+[*]Download the zip, unzip it anywhere.
+[*]Run [b]install.bat[/b] (it finds the game through Steam).
+[*]Start the game from Steam. Press [b]F7[/b] in game for the co-op menu.
+[/list]
+Everyone needs the same mod version. Tested on game version 1.5.6 (Steam). Uninstall: [b]uninstall.bat[/b] — your saves are not touched.
+
+[size=3][b]Bug reports[/b][/size]
+The mod sends a short crash / error report (no personal data) so problems can be fixed fast. Turn it off with [b]send_reports=0[/b] in [i]Bin\Win64MasterMasterSteamPGO\co_deliverance.ini[/i]. Found a bug? Write in the Posts tab — what you did and what happened.
+
+[size=4][b]Русский[/b][/size]
+
+Исследуйте Богемию вместе с друзьями. Это первая открытая бета: можно путешествовать, сражаться и собирать добычу бок о бок. [b]Квесты, диалоги и сохранения пока не синхронизируются[/b], поэтому сюжет вместе пройти пока нельзя — это следующий шаг.
+
+[b]Что работает[/b]: игроки видят друг друга (ходьба, бег, присед, прыжки, верховая езда, своя одежда); бой с повтором стоек, ударов и блоков, огонь по своим (настройка хоста), упавшего поднимает друг; общие NPC и животные рядом, общее время; общая добыча из сундуков и тел, половина опыта навыков друзьям рядом; сон/ожидание и быстрое перемещение группой (F8), передача денег и вещей (F7); метки (средняя кнопка мыши), друзья на компасе, чат (Y), голос рядом; лобби Steam, короткий код, вход посреди игры, меню F7, голосования, кик/бан.
+
+[b]Установка[/b]: распакуйте zip, запустите [b]install.bat[/b], запускайте игру из Steam, в игре — [b]F7[/b]. Версия мода у всех одна. Игра 1.5.6. Удаление — [b]uninstall.bat[/b], сохранения не трогаются. Отчёты о вылетах отключаются строкой [b]send_reports=0[/b] в [i]co_deliverance.ini[/i].
+
+[size=4][b]Polski[/b][/size]
+
+Zwiedzajcie Czechy razem z przyjaciółmi. To pierwsza publiczna beta: można podróżować, walczyć i zbierać łupy ramię w ramię. [b]Zadania, dialogi i zapisy nie są jeszcze synchronizowane[/b], więc fabuły nie da się jeszcze przejść razem — to następny krok.
+
+[b]Co działa[/b]: gracze widzą się nawzajem (chodzenie, bieg, skradanie, skoki, jazda konna, własne ubrania); walka z powtarzaniem postaw, ciosów i bloków, ogień sojuszniczy (ustawienie hosta), powalonego podnosi przyjaciel; wspólne NPC i zwierzęta w pobliżu, wspólny czas; wspólny łup ze skrzyń i ciał, połowa doświadczenia umiejętności dla przyjaciół obok; sen/czekanie i szybka podróż grupowo (F8), przekazywanie pieniędzy i przedmiotów (F7); znaczniki (środkowy przycisk myszy), przyjaciele na kompasie, czat (Y), głos z bliska; lobby Steam, krótki kod, dołączanie w trakcie gry, menu F7, głosowania, wyrzucanie/ban.
+
+[b]Instalacja[/b]: rozpakuj zip, uruchom [b]install.bat[/b], uruchom grę ze Steam, w grze — [b]F7[/b]. Wszyscy potrzebują tej samej wersji moda. Gra 1.5.6. Odinstalowanie — [b]uninstall.bat[/b], zapisy nie są ruszane. Raporty awarii wyłącza [b]send_reports=0[/b] w [i]co_deliverance.ini[/i].
+
+[size=3][b]License[/b][/size]
+© 2026 ImmortalSouull. All rights reserved — not open source. Official downloads only: this page and [url=https://github.com/ImmortalSouull/kcd2-coop]GitHub[/url]. Videos and streams are welcome if you name the mod, its author and link the page you got it from. Re-uploads and modified versions need my permission (Discord: immortal_souul).
+
+[i]Unofficial fan mod, made with the help of AI (Claude). Not affiliated with Warhorse Studios or Deep Silver.[/i]
