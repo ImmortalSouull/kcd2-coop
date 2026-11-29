@@ -1,0 +1,55 @@
+[English](README.md) | [Русский](README.ru.md) | **Polski**
+
+# Kingdom Come: Co-Deliverance
+
+Kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
+
+> **Beta (v0.1.0) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
+> skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu
+> są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie
+> i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie
+> są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7
+> albo komentarz na stronie Nexus.
+
+## Co będzie
+- Do 4 graczy. Dołączanie przez zaproszenie Steam, krótki kod lobby lub publiczną listę lobby, także w trakcie gry.
+- Gra jako kopia Henryka, własna postać albo towarzysz z fabuły.
+- Cała fabuła razem: wybory w dialogach przez głosowanie, przed przerywnikami odliczanie na pozostałych graczy.
+- Migracja hosta: gdy host wyjdzie, jego rolę przejmuje inny gracz.
+- Realistyczny HUD: bez pasków zdrowia nad przyjaciółmi, imiona widoczne tylko z bliska.
+- Uczciwa gra: przedmioty i pieniądze „znikąd” są sprawdzane.
+- Osobny slot zapisu kooperacji: zapisy z gry solo pozostają nietknięte.
+
+## Instalacja
+1. Pobierz najnowsze wydanie i rozpakuj w dowolnym miejscu.
+2. Uruchom `install.bat` (sam znajdzie grę przez Steam).
+3. Uruchamiaj grę ze Steam jak zwykle.
+
+Odinstalowanie: `uninstall.bat`. Zapisy nie są ruszane.
+
+## Jak grać (na razie)
+Otwórz konsolę klawiszem `~`:
+- `coop_host` tworzy sesję dla znajomych (`coop_host public` na publiczną listę), `coop_invite` otwiera zaproszenia Steam.
+- `coop_join KOD` dołącza z kodem, który widzi host.
+- `coop_status` · `coop_leave`.
+
+Menu co-op: **F7** (utwórz grę, zaproś, dołącz kodem, wyjdź, głos).
+Ping: **środkowy przycisk myszy** zaznacza dla wszystkich to, na co patrzysz. Dalecy towarzysze są widoczni pod kompasem.
+Sen / czekanie (**T** lub łóżko): czas mija tylko, gdy potwierdzą wszyscy; ostatni potwierdzający uruchamia go dla wszystkich.
+Szybka podróż: towarzysze stojący obok mogą w ciągu 30 s nacisnąć **F8**, aby podążyć za tobą.
+
+Czat: naciśnij **Y**, wpisz wiadomość, **Enter** wysyła, **Esc** anuluje.
+
+## Raporty błędów
+Po awarii lub błędzie mod wysyła raport (stos wywołań, wersje gry i moda, bez danych osobowych),
+żeby dało się go naprawić. Aby to wyłączyć, utwórz `Bin\Win64MasterMasterSteamPGO\co_deliverance.ini`:
+```
+[telemetry]
+send_reports=0
+```
+
+## Wymagania
+Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą mieć tę samą wersję moda.
+
+## Licencja
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod **nie jest open source**. Publikuję go tylko tutaj, na GitHubie, i na [Nexus Mods](https://www.nexusmods.com/profile/ImmortalSouull/mods). Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: **immortal_souul**. Pełne warunki: [LICENSE](LICENSE); komponenty innych autorów: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

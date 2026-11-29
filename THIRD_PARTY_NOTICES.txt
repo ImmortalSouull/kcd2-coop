@@ -1,0 +1,5 @@
+THIRD-PARTY NOTICES for Kingdom Come: Co-Deliverance
+============================================================
+
+No third-party code is shipped. The mod uses the game's own Steam API at runtime.
+Kingdom Come: Deliverance II is (c) Warhorse Studios / Deep Silver; the mod contains no game files.

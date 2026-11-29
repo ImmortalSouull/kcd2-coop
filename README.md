@@ -1,0 +1,57 @@
+**English** | [Русский](README.ru.md) | [Polski](README.pl.md)
+
+# Kingdom Come: Co-Deliverance
+
+Co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
+
+> **Beta (v0.1.0) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
+> ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
+> loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a
+> group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the
+> story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.
+
+## What it will do
+- Up to 4 players. Join through a Steam invite, a short lobby code, or the public lobby list, also in the middle of a game.
+- Play as a copy of Henry, your own character, or a story companion.
+- The whole story together: dialogue choices by vote, cutscenes with a "wait for everyone" timer.
+- Host migration: if the host leaves, another player takes over.
+- Realistic HUD: no health bars over friends, names only up close.
+- Fair play: items and money that appear from nowhere are checked.
+- A separate co-op save slot: your single-player saves are never touched.
+
+## Install
+1. Download the latest release and unzip it anywhere.
+2. Run `install.bat` (it finds the game through Steam).
+3. Start the game from Steam as usual.
+
+Uninstall: `uninstall.bat`. Your saves are not touched.
+
+## How to play (for now)
+Open the console with `~`:
+- `coop_host` creates a friends-only session (`coop_host public` for the public list), `coop_invite` opens the Steam invite dialog.
+- `coop_join CODE` joins with the code the host sees.
+- `coop_status` · `coop_leave`.
+
+Co-op menu: press **F7** (host, invite, join with a code, leave, voice).
+Ping: **middle mouse button** marks what you look at for everyone. Partners far away show under the compass.
+Sleep / wait (**T** or a bed): time only skips when everyone confirms; the last one to confirm starts it for all.
+Fast travel: partners who were next to you can press **F8** within 30 s to follow.
+
+Chat: press **Y**, type, **Enter** sends, **Esc** cancels.
+
+## Crash reports
+When the mod crashes or hits an error, it sends a report (stack trace, game and mod version, no personal data)
+so it can be fixed. To turn this off, put this in `Bin\Win64MasterMasterSteamPGO\co_deliverance.ini`:
+```
+[telemetry]
+send_reports=0
+```
+
+## Requirements
+Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the same mod version.
+
+## Building from source
+LLVM-MinGW (`winget install MartinStorsjo.LLVM-MinGW.UCRT`), Python 3. `tools/build.sh`, then `python tools/deploy.py`.
+
+## License
+© 2026 ImmortalSouull. All rights reserved — this mod is **not open source**. It is published only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/profile/ImmortalSouull/mods). You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: **immortal_souul**. Full terms: [LICENSE](LICENSE); third-party parts: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

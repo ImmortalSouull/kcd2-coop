@@ -1,0 +1,52 @@
+# Changelog
+
+## 0.1.0 beta (30 Nov 2026)
+### World
+- Group fast travel: partners who stood within 30 m of a player who fast-travelled can press F8 within 30 s to
+  follow them (everyone chooses for themselves).
+- Clock: a client whose time jumps ahead (fast travel takes hours) now moves everybody's time forward instead of
+  running slowly for a long while.
+- Sleep / wait together: time only skips when everybody rests. Confirming sleep or wait (T or a bed) while someone
+  isn't ready makes you "ready" (2 minutes, until you walk away or fight) and tells the others; when the last
+  player confirms, everybody's game opens the wait dialog by itself and skips the same hours.
+- Mods check on join: a player with a mod the host doesn't run (and that is not on the cosmetic/UI white list)
+  is removed with the list of mods to take out.
+- Chat messages and co-op notices now appear in the game's own notification list with the game's fonts:
+  Russian, Polish, Czech and other letters display correctly (long lines are split).
+- Fast travel notice: when a player fast-travels, everyone sees who went where (nearest settlement).
+- Ping: the middle mouse button marks the spot, person, chest or horse you look at for everyone (12 s; "enemy!"
+  in red for someone in combat with you; off-screen pings show on the compass line).
+- Partners further than 8 m show under the compass with their name and distance (an arrow at the edge when they
+  are behind you).
+- Shared experience: when you gain skill or stat XP, every other player within 30 m gets half of it.
+- Shared loot (host rule, default on): what one player takes from a chest or a body, or puts into it, is gone from
+  (added to) the same chest or body for everyone. "Personal" loot keeps every player's own copy. F7 menu toggle (a vote
+  when others are in the session).
+- NPCs and animals near players are shared; each one is run by the nearest player's game: positions, health and deaths are shared; damage you do
+  to an NPC counts for everyone (first version).
+- Other players appear as characters that follow you smoothly: walk, run and crouch in every direction, jump,
+  look up and down where the player looks, wear the clothes the player actually wears.
+- Horses: a mounted player rides a horse on everybody else's screen (walk, trot, canter, gallop), mounts and dismounts.
+- Name above a player only up close and while you look at them.
+- Shared world clock: the host's time of day is used by everybody.
+
+### Combat
+- Fists and weapons: the other player's guard stance, attacks and blocks are mirrored.
+- In co-op you are not killed outright: lethal damage knocks you down, a friend standing next to you for 5 s helps
+  you up; after 60 s alone you die. Friends see when someone dies.
+- Friendly fire with full damage (host setting, on by default). Hits on a friend count only when you swung at them.
+
+### Session
+- Give money or any carried item to a friend standing next to you (F7); they accept or decline.
+- Co-op menu on F7: host, invite friends, join with a lobby code, go to a friend, kick / ban and AFK kick after 10 / 30 min (host),
+  leave, voice,
+  friendly fire.
+- In-game chat: press Y to type (any keyboard layout), Enter to send.
+- The host's rules (friendly fire, saves, loot, hardcore...) apply to everybody in the session; changing them
+  mid-game takes a vote of all players (F7). Players who are not the host can start a vote to kick someone.
+- A connected guest cannot save (the host's world is the shared one; a separate co-op save slot comes later).
+- Our helper characters and horses are never written into save games.
+
+## 0.0.1
+- First build: the mod loads into the Steam game, Steam lobbies (invite, code, public list), chat, proximity voice,
+  host migration, crash reports.
