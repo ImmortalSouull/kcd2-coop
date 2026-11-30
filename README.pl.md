@@ -1,6 +1,16 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="kcd2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/kcd2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/kcd2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Kingdom%20Come:%20Deliverance%20II-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
 [English](README.md) | [Русский](README.ru.md) | **Polski**
 
-# Kingdom Come: Co-Deliverance
 
 Kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
 

@@ -1,50 +1,161 @@
-[center][size=6][b]Kingdom Come: Co-Deliverance[/b][/size]
-[size=4]Co-op for Kingdom Come: Deliverance II — up to 4 players[/size]
-[b][color=#e06c5a]PUBLIC BETA (v0.1.0) — expect bugs[/color][/b][/center]
+[center][img]https://raw.githubusercontent.com/ImmortalSouull/kcd2-coop/main/docs/images/banner.png[/img][/center]
 
-[size=4][b]English[/b][/size]
+Co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
 
-Explore Bohemia together with your friends. This is the first public beta: you can travel, fight and loot side by side. [b]Quests, dialogue and saves are not synced yet[/b], so the story cannot be played together yet — that is what comes next.
+[color=#9a948e][b]Beta (v0.1.0) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch,[/color]
+[color=#9a948e]ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,[/color]
+[color=#9a948e]loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a[/color]
+[color=#9a948e]group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the[/color]
+[color=#9a948e]story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
 
-[size=3][b]What works[/b][/size]
+[size=4][b][color=#c0473a]What it will do[/color][/b][/size]
 [list]
-[*][b]See each other[/b]: walking, running, crouching, jumping, riding, looking around — wearing the clothes the player really wears.
-[*][b]Combat[/b]: guard stances, attacks and blocks are mirrored. Friendly fire (host setting). Lethal damage knocks you down — a friend has 60 s to help you up.
-[*][b]Shared world[/b]: NPCs and animals near players are shared (positions, health, deaths, damage), the world clock is shared.
-[*][b]Loot and XP[/b]: chests and bodies can be shared (host rule), half of the skill XP you earn goes to friends within 30 m.
-[*][b]Together[/b]: sleep / wait only when everyone is ready, group fast travel (F8 to follow), give money and items (F7).
-[*][b]Communication[/b]: pings (middle mouse button), friends on the compass, chat (Y), proximity voice.
-[*][b]Sessions[/b]: Steam lobbies (friends-only or public), a short lobby code, joining mid-game, F7 co-op menu, votes on the host's rules, kick / ban.
+[*]Up to 4 players. Join through a Steam invite, a short lobby code, or the public lobby list, also in the middle of a game.
+[*]Play as a copy of Henry, your own character, or a story companion.
+[*]The whole story together: dialogue choices by vote, cutscenes with a "wait for everyone" timer.
+[*]Host migration: if the host leaves, another player takes over.
+[*]Realistic HUD: no health bars over friends, names only up close.
+[*]Fair play: items and money that appear from nowhere are checked.
+[*]A separate co-op save slot: your single-player saves are never touched.
 [/list]
 
-[size=3][b]Install[/b][/size]
+[size=4][b][color=#c0473a]Install[/color][/b][/size]
 [list=1]
-[*]Download the zip, unzip it anywhere.
-[*]Run [b]install.bat[/b] (it finds the game through Steam).
-[*]Start the game from Steam. Press [b]F7[/b] in game for the co-op menu.
+[*]Download the latest release and unzip it anywhere.
+[*]Run [font=Courier New]install.bat[/font] (it finds the game through Steam).
+[*]Start the game from Steam as usual.
 [/list]
-Everyone needs the same mod version. Tested on game version 1.5.6 (Steam). Uninstall: [b]uninstall.bat[/b] — your saves are not touched.
 
-[size=3][b]Bug reports[/b][/size]
-The mod sends a short crash / error report (no personal data) so problems can be fixed fast. Turn it off with [b]send_reports=0[/b] in [i]Bin\Win64MasterMasterSteamPGO\co_deliverance.ini[/i]. Found a bug? Write in the Posts tab — what you did and what happened.
+Uninstall: [font=Courier New]uninstall.bat[/font]. Your saves are not touched.
 
-[size=4][b]Русский[/b][/size]
+[size=4][b][color=#c0473a]How to play (for now)[/color][/b][/size]
+Open the console with [font=Courier New]~[/font]:
+[list]
+[*][font=Courier New]coop_host[/font] creates a friends-only session ([font=Courier New]coop_host public[/font] for the public list), [font=Courier New]coop_invite[/font] opens the Steam invite dialog.
+[*][font=Courier New]coop_join CODE[/font] joins with the code the host sees.
+[*][font=Courier New]coop_status[/font] · [font=Courier New]coop_leave[/font].
+[/list]
 
-Исследуйте Богемию вместе с друзьями. Это первая открытая бета: можно путешествовать, сражаться и собирать добычу бок о бок. [b]Квесты, диалоги и сохранения пока не синхронизируются[/b], поэтому сюжет вместе пройти пока нельзя — это следующий шаг.
+Co-op menu: press [b]F7[/b] (host, invite, join with a code, leave, voice). Ping: [b]middle mouse button[/b] marks what you look at for everyone. Partners far away show under the compass. Sleep / wait ([b]T[/b] or a bed): time only skips when everyone confirms; the last one to confirm starts it for all. Fast travel: partners who were next to you can press [b]F8[/b] within 30 s to follow.
 
-[b]Что работает[/b]: игроки видят друг друга (ходьба, бег, присед, прыжки, верховая езда, своя одежда); бой с повтором стоек, ударов и блоков, огонь по своим (настройка хоста), упавшего поднимает друг; общие NPC и животные рядом, общее время; общая добыча из сундуков и тел, половина опыта навыков друзьям рядом; сон/ожидание и быстрое перемещение группой (F8), передача денег и вещей (F7); метки (средняя кнопка мыши), друзья на компасе, чат (Y), голос рядом; лобби Steam, короткий код, вход посреди игры, меню F7, голосования, кик/бан.
+Chat: press [b]Y[/b], type, [b]Enter[/b] sends, [b]Esc[/b] cancels.
 
-[b]Установка[/b]: распакуйте zip, запустите [b]install.bat[/b], запускайте игру из Steam, в игре — [b]F7[/b]. Версия мода у всех одна. Игра 1.5.6. Удаление — [b]uninstall.bat[/b], сохранения не трогаются. Отчёты о вылетах отключаются строкой [b]send_reports=0[/b] в [i]co_deliverance.ini[/i].
+[size=4][b][color=#c0473a]Crash reports[/color][/b][/size]
+When the mod crashes or hits an error, it sends a report (stack trace, game and mod version, no personal data) so it can be fixed. To turn this off, put this in [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
 
-[size=4][b]Polski[/b][/size]
+[size=4][b][color=#c0473a]Requirements[/color][/b][/size]
+Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the same mod version.
 
-Zwiedzajcie Czechy razem z przyjaciółmi. To pierwsza publiczna beta: można podróżować, walczyć i zbierać łupy ramię w ramię. [b]Zadania, dialogi i zapisy nie są jeszcze synchronizowane[/b], więc fabuły nie da się jeszcze przejść razem — to następny krok.
+[size=4][b][color=#c0473a]Building from source[/color][/b][/size]
+LLVM-MinGW ([font=Courier New]winget install MartinStorsjo.LLVM-MinGW.UCRT[/font]), Python 3. [font=Courier New]tools/build.sh[/font], then [font=Courier New]python tools/deploy.py[/font].
 
-[b]Co działa[/b]: gracze widzą się nawzajem (chodzenie, bieg, skradanie, skoki, jazda konna, własne ubrania); walka z powtarzaniem postaw, ciosów i bloków, ogień sojuszniczy (ustawienie hosta), powalonego podnosi przyjaciel; wspólne NPC i zwierzęta w pobliżu, wspólny czas; wspólny łup ze skrzyń i ciał, połowa doświadczenia umiejętności dla przyjaciół obok; sen/czekanie i szybka podróż grupowo (F8), przekazywanie pieniędzy i przedmiotów (F7); znaczniki (środkowy przycisk myszy), przyjaciele na kompasie, czat (Y), głos z bliska; lobby Steam, krótki kod, dołączanie w trakcie gry, menu F7, głosowania, wyrzucanie/ban.
+[size=4][b][color=#c0473a]License[/color][/b][/size]
+© 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
-[b]Instalacja[/b]: rozpakuj zip, uruchom [b]install.bat[/b], uruchom grę ze Steam, w grze — [b]F7[/b]. Wszyscy potrzebują tej samej wersji moda. Gra 1.5.6. Odinstalowanie — [b]uninstall.bat[/b], zapisy nie są ruszane. Raporty awarii wyłącza [b]send_reports=0[/b] w [i]co_deliverance.ini[/i].
+[spoiler=Русский]
+Кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
 
-[size=3][b]License[/b][/size]
-© 2026 ImmortalSouull. All rights reserved — not open source. Official downloads only: this page and [url=https://github.com/ImmortalSouull/kcd2-coop]GitHub[/url]. Videos and streams are welcome if you name the mod, its author and link the page you got it from. Re-uploads and modified versions need my permission (Discord: immortal_souul).
+[color=#9a948e][b]Бета (v0.1.0) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает,[/color]
+[color=#9a948e]крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие,[/color]
+[color=#9a948e]добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение —[/color]
+[color=#9a948e]группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому[/color]
+[color=#9a948e]сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
 
-[i]Unofficial fan mod, made with the help of AI (Claude). Not affiliated with Warhorse Studios or Deep Silver.[/i]
+[size=4][b][color=#c0473a]Что будет[/color][/b][/size]
+[list]
+[*]До 4 игроков. Вход по приглашению Steam, по короткому коду лобби или через список публичных лобби, в том числе посреди игры.
+[*]Играть можно за копию Генри, за своего персонажа или за сюжетного компаньона.
+[*]Весь сюжет вместе: реплики выбираются голосованием, перед катсценами таймер ожидания остальных.
+[*]Смена хоста: если хост вышел, его место занимает другой игрок.
+[*]Реалистичный HUD: никаких полосок здоровья над друзьями, имена видны только вблизи.
+[*]Честная игра: предметы и деньги «из ниоткуда» проверяются.
+[*]Отдельный слот кооп-сохранения: ваши одиночные сохранения не трогаются.
+[/list]
+
+[size=4][b][color=#c0473a]Установка[/color][/b][/size]
+[list=1]
+[*]Скачайте последний релиз и распакуйте куда угодно.
+[*]Запустите [font=Courier New]install.bat[/font] (он сам найдёт игру через Steam).
+[*]Запускайте игру из Steam как обычно.
+[/list]
+
+Удаление: [font=Courier New]uninstall.bat[/font]. Сохранения не трогаются.
+
+[size=4][b][color=#c0473a]Как играть (пока)[/color][/b][/size]
+Откройте консоль клавишей [font=Courier New]~[/font]:
+[list]
+[*][font=Courier New]coop_host[/font] создаёт сессию для друзей ([font=Courier New]coop_host public[/font] — в публичный список), [font=Courier New]coop_invite[/font] открывает приглашение Steam.
+[*][font=Courier New]coop_join КОД[/font] — подключиться по коду, который видит хост.
+[*][font=Courier New]coop_status[/font] · [font=Courier New]coop_leave[/font].
+[/list]
+
+Меню коопа: [b]F7[/b] (создать игру, пригласить, войти по коду, выйти, голос). Пинг: [b]средняя кнопка мыши[/b] отмечает для всех то, на что ты смотришь. Далёкие напарники видны под компасом. Сон / ожидание ([b]T[/b] или кровать): время идёт, только когда подтвердили все; последний подтвердивший запускает его для всех. Быстрое перемещение: напарники, стоявшие рядом, могут нажать [b]F8[/b] в течение 30 с, чтобы последовать за тобой.
+
+Чат: нажмите [b]Y[/b], напишите сообщение, [b]Enter[/b] — отправить, [b]Esc[/b] — отмена.
+
+[size=4][b][color=#c0473a]Отчёты об ошибках[/color][/b][/size]
+При краше или ошибке мод отправляет отчёт (стек вызовов, версии игры и мода, без личных данных), чтобы ошибку можно было исправить. Чтобы выключить, создайте [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+
+[size=4][b][color=#c0473a]Требования[/color][/b][/size]
+Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех игроков должна быть одна версия мода.
+
+[size=4][b][color=#c0473a]Лицензия[/color][/b][/size]
+© 2026 ImmortalSouull. Все права защищены — это [b]не open source[/b]. Мод публикуется только здесь, на GitHub, и на [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. Можно играть, показывать мод в видео и стримах (указав название мода, автора ImmortalSouull и ссылку на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полный текст: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; чужие компоненты: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Polski]
+Kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
+
+[color=#9a948e][b]Beta (v0.1.0) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,[/color]
+[color=#9a948e]skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu[/color]
+[color=#9a948e]są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie[/color]
+[color=#9a948e]i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie[/color]
+[color=#9a948e]są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7[/color]
+[color=#9a948e]albo komentarz na stronie Nexus.[/color]
+
+[size=4][b][color=#c0473a]Co będzie[/color][/b][/size]
+[list]
+[*]Do 4 graczy. Dołączanie przez zaproszenie Steam, krótki kod lobby lub publiczną listę lobby, także w trakcie gry.
+[*]Gra jako kopia Henryka, własna postać albo towarzysz z fabuły.
+[*]Cała fabuła razem: wybory w dialogach przez głosowanie, przed przerywnikami odliczanie na pozostałych graczy.
+[*]Migracja hosta: gdy host wyjdzie, jego rolę przejmuje inny gracz.
+[*]Realistyczny HUD: bez pasków zdrowia nad przyjaciółmi, imiona widoczne tylko z bliska.
+[*]Uczciwa gra: przedmioty i pieniądze „znikąd” są sprawdzane.
+[*]Osobny slot zapisu kooperacji: zapisy z gry solo pozostają nietknięte.
+[/list]
+
+[size=4][b][color=#c0473a]Instalacja[/color][/b][/size]
+[list=1]
+[*]Pobierz najnowsze wydanie i rozpakuj w dowolnym miejscu.
+[*]Uruchom [font=Courier New]install.bat[/font] (sam znajdzie grę przez Steam).
+[*]Uruchamiaj grę ze Steam jak zwykle.
+[/list]
+
+Odinstalowanie: [font=Courier New]uninstall.bat[/font]. Zapisy nie są ruszane.
+
+[size=4][b][color=#c0473a]Jak grać (na razie)[/color][/b][/size]
+Otwórz konsolę klawiszem [font=Courier New]~[/font]:
+[list]
+[*][font=Courier New]coop_host[/font] tworzy sesję dla znajomych ([font=Courier New]coop_host public[/font] na publiczną listę), [font=Courier New]coop_invite[/font] otwiera zaproszenia Steam.
+[*][font=Courier New]coop_join KOD[/font] dołącza z kodem, który widzi host.
+[*][font=Courier New]coop_status[/font] · [font=Courier New]coop_leave[/font].
+[/list]
+
+Menu co-op: [b]F7[/b] (utwórz grę, zaproś, dołącz kodem, wyjdź, głos). Ping: [b]środkowy przycisk myszy[/b] zaznacza dla wszystkich to, na co patrzysz. Dalecy towarzysze są widoczni pod kompasem. Sen / czekanie ([b]T[/b] lub łóżko): czas mija tylko, gdy potwierdzą wszyscy; ostatni potwierdzający uruchamia go dla wszystkich. Szybka podróż: towarzysze stojący obok mogą w ciągu 30 s nacisnąć [b]F8[/b], aby podążyć za tobą.
+
+Czat: naciśnij [b]Y[/b], wpisz wiadomość, [b]Enter[/b] wysyła, [b]Esc[/b] anuluje.
+
+[size=4][b][color=#c0473a]Raporty błędów[/color][/b][/size]
+Po awarii lub błędzie mod wysyła raport (stos wywołań, wersje gry i moda, bez danych osobowych), żeby dało się go naprawić. Aby to wyłączyć, utwórz [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.ini[/font]:
+[telemetry] send_reports=0
+
+[size=4][b][color=#c0473a]Wymagania[/color][/b][/size]
+Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą mieć tę samą wersję moda.
+
+[size=4][b][color=#c0473a]Licencja[/color][/b][/size]
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[center][color=#9a948e]Official pages: [url=https://github.com/ImmortalSouull/kcd2-coop]GitHub[/url] · [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url] · more mods: [url=https://www.nexusmods.com/profile/ImmortalSouull/mods]ImmortalSouull[/url][/color][/center]
