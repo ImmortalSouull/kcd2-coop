@@ -1,5 +1,3 @@
-[center][img]https://raw.githubusercontent.com/ImmortalSouull/kcd2-coop/main/docs/images/banner.png[/img][/center]
-
 Co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
 
 [color=#9a948e][b]Beta (v0.1.0) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch,[/color]
