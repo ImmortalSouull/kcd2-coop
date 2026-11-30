@@ -1,4 +1,4 @@
-Co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
+[b]Kingdom Come Co-Deliverance 2[/b] — co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
 
 [color=#9a948e][b]Beta (v0.1.0) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
 
@@ -48,7 +48,7 @@ LLVM-MinGW ([font=Courier New]winget install MartinStorsjo.LLVM-MinGW.UCRT[/font
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
-Кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
+[b]Kingdom Come Co-Deliverance 2[/b] — кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
 
 [color=#9a948e][b]Бета (v0.1.0) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
 
@@ -96,7 +96,7 @@ Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех
 [/spoiler]
 
 [spoiler=Polski]
-Kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
+[b]Kingdom Come Co-Deliverance 2[/b] — kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
 
 [color=#9a948e][b]Beta (v0.1.0) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
 

@@ -1,4 +1,4 @@
-THIRD-PARTY NOTICES for Kingdom Come: Co-Deliverance
+THIRD-PARTY NOTICES for Kingdom Come Co-Deliverance 2
 ============================================================
 
 No third-party code is shipped. The mod uses the game's own Steam API at runtime.

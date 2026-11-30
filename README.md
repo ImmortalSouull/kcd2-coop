@@ -12,7 +12,7 @@
 **English** | [Русский](README.ru.md) | [Polski](README.pl.md)
 
 
-Co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
+**Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
 > **Beta (v0.1.0) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
 > ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
