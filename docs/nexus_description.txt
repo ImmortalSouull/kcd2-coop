@@ -1,10 +1,6 @@
 Co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
 
-[color=#9a948e][b]Beta (v0.1.0) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch,[/color]
-[color=#9a948e]ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,[/color]
-[color=#9a948e]loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a[/color]
-[color=#9a948e]group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the[/color]
-[color=#9a948e]story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
+[color=#9a948e][b]Beta (v0.1.0) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
 
 [size=4][b][color=#c0473a]What it will do[/color][/b][/size]
 [list]
@@ -54,11 +50,7 @@ LLVM-MinGW ([font=Courier New]winget install MartinStorsjo.LLVM-MinGW.UCRT[/font
 [spoiler=Русский]
 Кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
 
-[color=#9a948e][b]Бета (v0.1.0) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает,[/color]
-[color=#9a948e]крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие,[/color]
-[color=#9a948e]добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение —[/color]
-[color=#9a948e]группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому[/color]
-[color=#9a948e]сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
+[color=#9a948e][b]Бета (v0.1.0) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
 
 [size=4][b][color=#c0473a]Что будет[/color][/b][/size]
 [list]
@@ -106,12 +98,7 @@ Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех
 [spoiler=Polski]
 Kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
 
-[color=#9a948e][b]Beta (v0.1.0) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,[/color]
-[color=#9a948e]skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu[/color]
-[color=#9a948e]są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie[/color]
-[color=#9a948e]i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie[/color]
-[color=#9a948e]są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7[/color]
-[color=#9a948e]albo komentarz na stronie Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.0) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
 
 [size=4][b][color=#c0473a]Co będzie[/color][/b][/size]
 [list]
