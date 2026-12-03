@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
 
-> **Beta (v0.1.1) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
+> **Beta (v0.1.2) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
 > cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
 > compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
 > dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões,
@@ -46,6 +46,8 @@ Menu cooperativo: aperte **F7** (hospedar, convidar, entrar com código, sair, v
 Marcação: o **botão do meio do mouse** marca para todos o que você está olhando. Parceiros distantes aparecem sob a bússola.
 Dormir / esperar (**T** ou uma cama): o tempo só avança quando todos confirmam; o último a confirmar inicia para todos.
 Viagem rápida: parceiros que estavam ao seu lado podem apertar **F8** em até 30 s para seguir.
+Dados: fique ao lado de um parceiro, **F7** → "Jogar dados com ..." (regras do jogo, aposta opcional).
+Conversas: enquanto um jogador fala com um NPC, os outros veem e não podem iniciar o mesmo diálogo.
 
 Chat: aperte **Y**, digite, **Enter** envia, **Esc** cancela.
 

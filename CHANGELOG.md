@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.1.2 (3 Dec 2026)
+- The mod does nothing when another program (an injector, a launcher) loads its dinput8.dll outside the game; crash
+  reports no longer show the Windows account name in file paths.
+- Notices in the game's language: Russian, Polish, German and Czech (other languages keep English; the log stays English).
+- **Who talks to whom:** when a player starts a dialogue, the others see "<name> talks to:" with the NPC's name in their
+  own game language, and that NPC can't be talked to in their games until the dialogue ends (so two players never run
+  the same quest dialogue at once). Released when the player leaves or the session ends. Ported from the KCD1 mod;
+  tested in the game with 1 to 3 fake partners (tools/talk_test.ps1).
+- **Dice between players** (F7, a partner next to you: "Play dice with ..."): the game's rules (Farkle: 1 = 100, 5 = 50,
+  three of a kind, straights), 1500 / 3000 / 4000 points to win, no stake or 10 / 50 / 100 groschen. Stakes are taken when
+  the game starts and the winner gets both; a game that breaks off (someone leaves) gives everyone their own back.
+  Ported from the KCD1 mod; tests/test_dice.py and tools/dice_test.ps1 (1 to 3 partners) pass.
+
 ## 0.1.1 (3 Dec 2026)
 - **Joining over Steam:** the host now accepts the players in its lobby. Before, it waited for a new player's first
   message, which could only arrive after it had accepted them, so joining could not work. Not yet tested with two accounts.

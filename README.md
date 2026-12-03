@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
-> **Beta (v0.1.1) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
+> **Beta (v0.1.2) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
 > ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
 > loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a
 > group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the
@@ -45,6 +45,8 @@ Co-op menu: press **F7** (host, invite, join with a code, leave, voice).
 Ping: **middle mouse button** marks what you look at for everyone. Partners far away show under the compass.
 Sleep / wait (**T** or a bed): time only skips when everyone confirms; the last one to confirm starts it for all.
 Fast travel: partners who were next to you can press **F8** within 30 s to follow.
+Dice: stand next to a partner, **F7** → "Play dice with ..." (the game's rules, optional stake).
+Talking: while a player talks to an NPC, the others see it and can't start the same dialogue.
 
 Chat: press **Y**, type, **Enter** sends, **Esc** cancels.
 

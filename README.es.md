@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: juega la historia con hasta 4 amigos.
 
-> **Beta (v0.1.1) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse,
+> **Beta (v0.1.2) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse,
 > montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos,
 > el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el
 > viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y
@@ -46,6 +46,8 @@ Menú cooperativo: pulsa **F7** (crear, invitar, unirse con código, salir, voz)
 Marca: el **botón central del ratón** marca para todos lo que miras. Los compañeros lejanos aparecen bajo la brújula.
 Dormir / esperar (**T** o una cama): el tiempo solo avanza cuando todos confirman; el último en confirmar lo inicia para todos.
 Viaje rápido: los compañeros que estaban a tu lado pueden pulsar **F8** en 30 s para seguirte.
+Dados: ponte junto a un compañero, **F7** → «Jugar a los dados con ...» (reglas del juego, apuesta opcional).
+Conversaciones: mientras un jugador habla con un PNJ, los demás lo ven y no pueden iniciar el mismo diálogo.
 
 Chat: pulsa **Y**, escribe, **Enter** envía, **Esc** cancela.
 

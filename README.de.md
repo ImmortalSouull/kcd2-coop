@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
 
-> **Beta (v0.1.1) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
+> **Beta (v0.1.2) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
 > schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer
 > Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt,
 > Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind.
@@ -46,6 +46,8 @@ Koop-Menü: **F7** (hosten, einladen, mit Code beitreten, verlassen, Sprachchat)
 Markierung: die **mittlere Maustaste** markiert für alle, worauf ihr schaut. Weit entfernte Partner erscheinen unter dem Kompass.
 Schlafen / Warten (**T** oder ein Bett): die Zeit springt erst, wenn alle bestätigen; wer zuletzt bestätigt, startet es für alle.
 Schnellreise: Partner, die neben euch standen, können innerhalb von 30 s **F8** drücken, um zu folgen.
+Würfel: stellt euch neben einen Partner, **F7** → „Würfeln mit ...“ (Regeln des Spiels, Einsatz optional).
+Gespräche: Während ein Spieler mit einem NPC spricht, sehen es die anderen und können dasselbe Gespräch nicht beginnen.
 
 Chat: **Y** drücken, tippen, **Enter** sendet, **Esc** bricht ab.
 
