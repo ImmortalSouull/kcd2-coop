@@ -1,0 +1,64 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="kcd2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/kcd2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/kcd2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Kingdom%20Come:%20Deliverance%20II-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · **Español** · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+
+**Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: juega la historia con hasta 4 amigos.
+
+> **Beta (v0.1.1) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse,
+> montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos,
+> el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el
+> viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y
+> las partidas guardadas aún no se sincronizan, así que la historia todavía no se puede jugar juntos. Los informes de la
+> beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.
+
+## Lo que hará
+- Hasta 4 jugadores. Únete con una invitación de Steam, un código corto de sala o la lista pública de salas, también a mitad de partida.
+- Juega como una copia de Henry, con tu propio personaje o como un compañero de la historia.
+- Toda la historia juntos: elecciones de diálogo por votación, escenas con un temporizador de «esperar a todos».
+- Migración de anfitrión: si el anfitrión se va, otro jugador toma el relevo.
+- HUD realista: sin barras de vida sobre los amigos, nombres solo de cerca.
+- Juego limpio: se comprueban los objetos y el dinero que aparecen de la nada.
+- Una ranura de guardado cooperativa aparte: tus partidas de un jugador nunca se tocan.
+
+## Instalación
+1. Descarga la última versión y descomprímela en cualquier lugar.
+2. Ejecuta `install.bat` (encuentra el juego a través de Steam).
+3. Inicia el juego desde Steam como siempre.
+
+Desinstalar: `uninstall.bat`. Tus partidas guardadas no se tocan.
+
+## Cómo jugar (por ahora)
+Abre la consola con `~`:
+- `coop_host` crea una sesión solo para amigos (`coop_host public` para la lista pública), `coop_invite` abre el diálogo de invitación de Steam.
+- `coop_join CÓDIGO` se une con el código que ve el anfitrión.
+- `coop_status` · `coop_leave`.
+
+Menú cooperativo: pulsa **F7** (crear, invitar, unirse con código, salir, voz).
+Marca: el **botón central del ratón** marca para todos lo que miras. Los compañeros lejanos aparecen bajo la brújula.
+Dormir / esperar (**T** o una cama): el tiempo solo avanza cuando todos confirman; el último en confirmar lo inicia para todos.
+Viaje rápido: los compañeros que estaban a tu lado pueden pulsar **F8** en 30 s para seguirte.
+
+Chat: pulsa **Y**, escribe, **Enter** envía, **Esc** cancela.
+
+## Informes de errores
+Cuando el mod falla o encuentra un error, envía un informe (traza de la pila, versión del juego y del mod, sin datos
+personales) para poder corregirlo. Para desactivarlo, pon esto en `Bin\Win64MasterMasterSteamPGO\co_deliverance.ini`:
+```
+[telemetry]
+send_reports=0
+```
+
+## Requisitos
+Kingdom Come: Deliverance II en Steam (versión del juego 1.5.6). Todos necesitan la misma versión del mod.
+
+## Licencia
+© 2026 ImmortalSouull. Todos los derechos reservados — este mod **no es de código abierto**. Solo se publica aquí en GitHub y en [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073). Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de la que lo descargaste, con un enlace) y añadirlo a colecciones de Nexus. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: **immortal_souul**. Términos completos: [LICENSE](LICENSE); partes de terceros: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

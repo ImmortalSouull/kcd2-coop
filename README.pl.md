@@ -9,8 +9,7 @@
 </p>
 <!-- header:end -->
 
-[English](README.md) | [Русский](README.ru.md) | **Polski**
-
+[English](README.md) · [Русский](README.ru.md) · **Polski** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 **Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
 

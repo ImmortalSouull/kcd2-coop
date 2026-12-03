@@ -1,0 +1,64 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="kcd2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/kcd2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/kcd2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Kingdom%20Come:%20Deliverance%20II-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português (BR)** · [简体中文](README.zh-CN.md)
+
+**Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
+
+> **Beta (v0.1.1) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
+> cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
+> compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
+> dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões,
+> diálogos e saves ainda não são sincronizados, então a história ainda não pode ser jogada junto. Relatos da beta ajudam
+> muito: aperte F7 ou escreva na página do Nexus.
+
+## O que vai ter
+- Até 4 jogadores. Entre por convite da Steam, um código curto de lobby ou a lista pública de lobbies, inclusive no meio da partida.
+- Jogue como uma cópia do Henry, com seu próprio personagem ou como um companheiro da história.
+- A história inteira juntos: escolhas de diálogo por votação, cenas com um cronômetro de "esperar todos".
+- Migração de host: se o host sair, outro jogador assume.
+- HUD realista: sem barras de vida sobre os amigos, nomes só de perto.
+- Jogo justo: itens e dinheiro que aparecem do nada são verificados.
+- Um espaço de save cooperativo separado: seus saves de um jogador nunca são tocados.
+
+## Instalação
+1. Baixe a versão mais recente e descompacte em qualquer lugar.
+2. Execute `install.bat` (ele encontra o jogo pela Steam).
+3. Inicie o jogo pela Steam normalmente.
+
+Desinstalar: `uninstall.bat`. Seus saves não são tocados.
+
+## Como jogar (por enquanto)
+Abra o console com `~`:
+- `coop_host` cria uma sessão só para amigos (`coop_host public` para a lista pública), `coop_invite` abre a janela de convite da Steam.
+- `coop_join CÓDIGO` entra com o código que o host vê.
+- `coop_status` · `coop_leave`.
+
+Menu cooperativo: aperte **F7** (hospedar, convidar, entrar com código, sair, voz).
+Marcação: o **botão do meio do mouse** marca para todos o que você está olhando. Parceiros distantes aparecem sob a bússola.
+Dormir / esperar (**T** ou uma cama): o tempo só avança quando todos confirmam; o último a confirmar inicia para todos.
+Viagem rápida: parceiros que estavam ao seu lado podem apertar **F8** em até 30 s para seguir.
+
+Chat: aperte **Y**, digite, **Enter** envia, **Esc** cancela.
+
+## Relatórios de erros
+Quando o mod trava ou encontra um erro, ele envia um relatório (pilha de chamadas, versão do jogo e do mod, sem dados
+pessoais) para que possa ser corrigido. Para desligar, coloque isto em `Bin\Win64MasterMasterSteamPGO\co_deliverance.ini`:
+```
+[telemetry]
+send_reports=0
+```
+
+## Requisitos
+Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da mesma versão do mod.
+
+## Licença
+© 2026 ImmortalSouull. Todos os direitos reservados — este mod **não é de código aberto**. Ele é publicado só aqui no GitHub e no [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073). Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, seu autor ImmortalSouull e a página de onde o baixou, com link) e adicioná-lo a coleções do Nexus. Reenvios, versões modificadas, traduções e reutilização do código precisam da minha permissão — Discord: **immortal_souul**. Termos completos: [LICENSE](LICENSE); partes de terceiros: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

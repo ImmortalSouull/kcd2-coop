@@ -1,0 +1,62 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="kcd2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/kcd2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/kcd2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Kingdom%20Come:%20Deliverance%20II-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · **简体中文**
+
+**Kingdom Come Co-Deliverance 2** — **《天国：拯救2》**的合作模组：与最多 4 位好友一起游玩剧情。
+
+> **测试版（v0.1.1）— 可能有 bug。** 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步），
+> 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队
+> 方式进行，标记和指南针会显示好友的位置。任务、对话和存档尚未同步，因此暂时还不能一起推进剧情。测试版的反馈非常有帮助：
+> 按 F7 或在 Nexus 页面留言。
+
+## 计划中的功能
+- 最多 4 名玩家。可通过 Steam 邀请、简短的房间代码或公开房间列表加入，游戏中途也可以。
+- 以 Henry 的副本、你自己的角色或剧情中的同伴身份游玩。
+- 一起完成整个剧情：对话选项投票决定，过场动画带有"等待所有人"计时器。
+- 主机迁移：主机离开时，由另一名玩家接管。
+- 写实 HUD：好友头上没有血条，只有靠近时才显示名字。
+- 公平游戏：凭空出现的物品和金钱会被检查。
+- 独立的合作存档位：你的单人存档永远不会被改动。
+
+## 安装
+1. 下载最新版本并解压到任意位置。
+2. 运行 `install.bat`（它会通过 Steam 找到游戏）。
+3. 像平常一样从 Steam 启动游戏。
+
+卸载：`uninstall.bat`。你的存档不会被改动。
+
+## 怎么玩（目前）
+用 `~` 打开控制台：
+- `coop_host` 创建仅限好友的会话（`coop_host public` 加入公开列表），`coop_invite` 打开 Steam 邀请窗口。
+- `coop_join 代码` 使用主机看到的代码加入。
+- `coop_status` · `coop_leave`。
+
+合作菜单：按 **F7**（创建、邀请、用代码加入、离开、语音）。
+标记：**鼠标中键** 为所有人标记你正在看的东西。距离较远的队友显示在指南针下方。
+睡觉 / 等待（**T** 或床）：所有人都确认后时间才会跳过；最后一个确认的人为所有人开始。
+快速旅行：在你身边的队友可以在 30 秒内按 **F8** 跟随。
+
+聊天：按 **Y**，输入文字，**Enter** 发送，**Esc** 取消。
+
+## 崩溃报告
+当模组崩溃或出错时，它会发送一份报告（调用栈、游戏和模组版本，不含个人数据），以便修复问题。要关闭此功能，请在
+`Bin\Win64MasterMasterSteamPGO\co_deliverance.ini` 中写入：
+```
+[telemetry]
+send_reports=0
+```
+
+## 需求
+Steam 版《天国：拯救2》（游戏版本 1.5.6）。所有人需要使用相同的模组版本。
+
+## 许可
+© 2026 ImmortalSouull。保留所有权利 — 本模组**不是开源软件**。它只发布在 GitHub 和 [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073) 上。你可以游玩它，在视频和直播中展示它（请注明模组名称、作者 ImmortalSouull 以及你下载它的页面并附上链接），也可以把它加入 Nexus 合集。重新上传、修改版本、翻译和复用代码需要获得我的许可 — Discord：**immortal_souul**。完整条款：[LICENSE](LICENSE)；第三方部分：[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。

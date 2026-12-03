@@ -9,8 +9,7 @@
 </p>
 <!-- header:end -->
 
-[English](README.md) | **Русский** | [Polski](README.pl.md)
-
+[English](README.md) · **Русский** · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 **Kingdom Come Co-Deliverance 2** — кооператив для **Kingdom Come: Deliverance II**: проходите сюжет вместе, до 4 игроков.
 

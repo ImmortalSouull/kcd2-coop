@@ -1,0 +1,64 @@
+<!-- header:start -->
+<p align="center"><img src="docs/images/banner.png" alt="kcd2-coop" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/ImmortalSouull/kcd2-coop/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ImmortalSouull/kcd2-coop?style=for-the-badge&color=7a2420&label=version"></a>
+  <img alt="Game" src="https://img.shields.io/badge/game-Kingdom%20Come:%20Deliverance%20II-26262c?style=for-the-badge">
+  <a href="https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus-Mods-26262c?style=for-the-badge"></a>
+  <a href="https://github.com/ImmortalSouull"><img alt="Author" src="https://img.shields.io/badge/by-ImmortalSouull-26262c?style=for-the-badge"></a>
+</p>
+<!-- header:end -->
+
+[English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **Deutsch** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
+
+**Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
+
+> **Beta (v0.1.1) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
+> schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer
+> Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt,
+> Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind.
+> Quests, Dialoge und Spielstände werden noch nicht synchronisiert, die Geschichte ist also noch nicht gemeinsam spielbar.
+> Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.
+
+## Was geplant ist
+- Bis zu 4 Spieler. Beitritt per Steam-Einladung, kurzem Lobby-Code oder öffentlicher Lobby-Liste, auch mitten im Spiel.
+- Spielt als Kopie von Henry, als eigener Charakter oder als Begleiter aus der Geschichte.
+- Die ganze Geschichte gemeinsam: Dialogentscheidungen per Abstimmung, Zwischensequenzen mit „auf alle warten“-Timer.
+- Host-Wechsel: verlässt der Host das Spiel, übernimmt ein anderer Spieler.
+- Realistisches HUD: keine Lebensbalken über Freunden, Namen nur aus der Nähe.
+- Faires Spiel: Gegenstände und Geld, die aus dem Nichts auftauchen, werden geprüft.
+- Ein eigener Koop-Speicherplatz: eure Einzelspieler-Spielstände werden nie angerührt.
+
+## Installation
+1. Ladet das neueste Release herunter und entpackt es an einen beliebigen Ort.
+2. Startet `install.bat` (es findet das Spiel über Steam).
+3. Startet das Spiel wie gewohnt über Steam.
+
+Deinstallation: `uninstall.bat`. Eure Spielstände bleiben unberührt.
+
+## So wird gespielt (vorerst)
+Öffnet die Konsole mit `~`:
+- `coop_host` erstellt eine Sitzung nur für Freunde (`coop_host public` für die öffentliche Liste), `coop_invite` öffnet den Steam-Einladungsdialog.
+- `coop_join CODE` tritt mit dem Code bei, den der Host sieht.
+- `coop_status` · `coop_leave`.
+
+Koop-Menü: **F7** (hosten, einladen, mit Code beitreten, verlassen, Sprachchat).
+Markierung: die **mittlere Maustaste** markiert für alle, worauf ihr schaut. Weit entfernte Partner erscheinen unter dem Kompass.
+Schlafen / Warten (**T** oder ein Bett): die Zeit springt erst, wenn alle bestätigen; wer zuletzt bestätigt, startet es für alle.
+Schnellreise: Partner, die neben euch standen, können innerhalb von 30 s **F8** drücken, um zu folgen.
+
+Chat: **Y** drücken, tippen, **Enter** sendet, **Esc** bricht ab.
+
+## Absturzberichte
+Stürzt die Mod ab oder tritt ein Fehler auf, sendet sie einen Bericht (Stacktrace, Spiel- und Mod-Version, keine persönlichen
+Daten), damit er behoben werden kann. Zum Abschalten tragt dies in `Bin\Win64MasterMasterSteamPGO\co_deliverance.ini` ein:
+```
+[telemetry]
+send_reports=0
+```
+
+## Voraussetzungen
+Kingdom Come: Deliverance II auf Steam (Spielversion 1.5.6). Alle brauchen dieselbe Mod-Version.
+
+## Lizenz
+© 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist **nicht Open Source**. Sie wird nur hier auf GitHub und auf [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073) veröffentlicht. Ihr dürft sie spielen, in Videos und Streams zeigen (nennt die Mod, ihren Autor ImmortalSouull und die Seite, von der ihr sie habt, mit Link) und zu Nexus-Collections hinzufügen. Erneutes Hochladen, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes nur mit meiner Erlaubnis — Discord: **immortal_souul**. Vollständige Bedingungen: [LICENSE](LICENSE); Teile Dritter: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

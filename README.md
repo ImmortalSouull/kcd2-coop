@@ -9,8 +9,7 @@
 </p>
 <!-- header:end -->
 
-**English** | [Русский](README.ru.md) | [Polski](README.pl.md)
-
+**English** · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
@@ -59,9 +58,6 @@ send_reports=0
 
 ## Requirements
 Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the same mod version.
-
-## Building from source
-LLVM-MinGW (`winget install MartinStorsjo.LLVM-MinGW.UCRT`), Python 3. `tools/build.sh`, then `python tools/deploy.py`.
 
 ## License
 © 2026 ImmortalSouull. All rights reserved — this mod is **not open source**. It is published only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073). You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: **immortal_souul**. Full terms: [LICENSE](LICENSE); third-party parts: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
