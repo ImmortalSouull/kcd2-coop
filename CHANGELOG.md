@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.3 (3 Dec 2026)
+- **Dialogue choices by vote:** when a player talks to someone with partners within 30 m, everyone near chooses the
+  answer: the co-op menu (F7) shows the choices in each player's game language, the one who talks can also press 1-9.
+  When everyone voted (or the lobby's vote time is up) the most votes win (a tie: random among the tied; no votes: the
+  answer that is selected), and the talker's game takes it. Ported from the KCD1 mod; KCD2 has no dialogue events for
+  mods, so the mod reads the game's choice list itself. Tested in the game with 1 to 3 fake partners
+  (tools/dialogvote_test.ps1).
+- Our own injected keys now pass the mod's keyboard block (needed by the vote; real keys stay blocked).
+
 ## 0.1.2 (3 Dec 2026)
 - The mod does nothing when another program (an injector, a launcher) loads its dinput8.dll outside the game; crash
   reports no longer show the Windows account name in file paths.

@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
 
-> **Beta (v0.1.2) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
+> **Beta (v0.1.3) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
 > skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu
 > są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie
 > i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie
@@ -48,6 +48,7 @@ Sen / czekanie (**T** lub łóżko): czas mija tylko, gdy potwierdzą wszyscy; o
 Szybka podróż: towarzysze stojący obok mogą w ciągu 30 s nacisnąć **F8**, aby podążyć za tobą.
 Kości: stań obok towarzysza, **F7** → „Zagraj w kości z ...” (zasady z gry, stawka opcjonalna).
 Rozmowy: gdy gracz rozmawia z NPC, inni to widzą i nie mogą zacząć tej samej rozmowy.
+Odpowiedzi w rozmowach: towarzysze w promieniu 30 m głosują na odpowiedź (**F7**, rozmawiający może też nacisnąć **1-9**); wygrywa większość.
 
 Czat: naciśnij **Y**, wpisz wiadomość, **Enter** wysyła, **Esc** anuluje.
 
