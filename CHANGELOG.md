@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.1 (3 Dec 2026)
+- **Joining over Steam:** the host now accepts the players in its lobby. Before, it waited for a new player's first
+  message, which could only arrive after it had accepted them, so joining could not work. Not yet tested with two accounts.
+- **NPCs with different saves:** an NPC that was already dead in one player's save could be killed in another player's
+  game, where a host could save it. Names are now compared too, and only deaths that happen during the session count.
+- Clock: the host follows a client whose time jumped ahead again (the trade messages had replaced that handler).
+- A downed player gets up when nobody is left who could help, instead of staying down and dying.
+- Tested in the game with 1 to 3 fake partners: NPC names in the NPC sync, wrong-name damage ignored, a death from
+  another save not passed on, the clock catch-up, getting up alone.
+
 ## 0.1.0 beta (30 Nov 2026)
 ### World
 - Group fast travel: partners who stood within 30 m of a player who fast-travelled can press F8 within 30 s to
