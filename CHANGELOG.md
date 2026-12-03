@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4 (3 Dec 2026)
+- **Votes shown at the dialogue choices:** during a dialogue vote the talker's own list of answers shows who chose
+  what, right next to each answer ("Хочу сходить в баньку.  [Anna, Bara]"), and it updates with every vote. Partners
+  see the same names in their F7 list. (Native: the choice labels are swapped for the mod's own text only while the
+  game copies the list into the HUD; the selection is put back after each update.)
+
 ## 0.1.3 (3 Dec 2026)
 - **Dialogue choices by vote:** when a player talks to someone with partners within 30 m, everyone near chooses the
   answer: the co-op menu (F7) shows the choices in each player's game language, the one who talks can also press 1-9.
