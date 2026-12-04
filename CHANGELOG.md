@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.5 (4 Dec 2026)
+- **Race with a friend** (ported from the KCD1 mod): F7 -> "Race with ..." next to a partner: on foot or on horseback, to
+  one of the nearest villages or a remembered place, no stake / 10 / 50 / 100 groschen. Countdown, false start, the finish
+  under the compass (markers.extra), the inviter is the referee and compares each player's own time. tests/test_race.py,
+  tools/race_test.ps1 (1 to 3 fake partners: win, lose, false start) pass.
+- **Money in real groschen:** the groschen item counts tenths (59825 pieces = 5982.5 groschen in inventory:GetMoney()),
+  so dice stakes and "Give N groschen" moved a tenth of the amount. trade.lua: T.UNIT = 10, T.raw(), T.money() whole
+  groschen.
+- **No puppets after a session:** "T" messages still queued when we left re-created the old players' puppets, which held
+  every slot; the next session's players got none and "no free puppet slot" was logged every frame (a test game crashed
+  after a million lines). net.lua drops data while idle, world.lua spawns puppets only in a session and logs the slot
+  warning once per 10 s.
+- tools/fake_peer.py: --race; --mirror echoes only the host's position (several fakes echoed each other in a loop).
+
 ## 0.1.4 (3 Dec 2026)
 - **Votes shown at the dialogue choices:** during a dialogue vote the talker's own list of answers shows who chose
   what, right next to each answer ("Хочу сходить в баньку.  [Anna, Bara]"), and it updates with every vote. Partners
