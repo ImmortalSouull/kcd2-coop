@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.7 (4 Dec 2026)
+- **Talk to a friend** (ported from the KCD1 mod, friendtalk.lua): the game's own "Talk" prompt appears on a partner's
+  figure (our GetActions on the puppet, as BasicAIActions does for NPCs; KCD2's Action() has no npcName()), E opens the
+  co-op menu on that friend's page: give money / an item, dice, race, their invitations, "End the conversation".
+- menu.lua: the item list for "Give an item" is a page of its own (the session entries no longer show above it);
+  M.partnerEntries() is shared by the main page and the conversation.
+- tools/friendtalk_test.ps1 (1 to 3 fake partners) passes; a real E press opens the conversation; dice, race, talk and
+  dialogvote tests pass again with 1 and 3 partners.
+
 ## 0.1.6 (4 Dec 2026)
 - **The mod loads next to other mod managers:** when `Mods\mod_order.txt` exists (Vortex and other managers write it)
   the game enables ONLY the mods listed there ("[Mod] 0 mods enabled"), so the co-op Lua never loaded and `coop_host`
