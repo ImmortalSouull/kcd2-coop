@@ -1,6 +1,6 @@
 [b]Kingdom Come Co-Deliverance 2[/b] — co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
 
-[color=#9a948e][b]Beta (v0.1.5) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
+[color=#9a948e][b]Beta (v0.1.6) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
 
 [size=4][b][color=#c0473a]What it will do[/color][/b][/size]
 [list]
@@ -47,7 +47,7 @@ Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the s
 [spoiler=Русский]
 [b]Kingdom Come Co-Deliverance 2[/b] — кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
 
-[color=#9a948e][b]Бета (v0.1.5) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
+[color=#9a948e][b]Бета (v0.1.6) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
 
 [size=4][b][color=#c0473a]Что будет[/color][/b][/size]
 [list]
@@ -95,7 +95,7 @@ Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех
 [spoiler=Polski]
 [b]Kingdom Come Co-Deliverance 2[/b] — kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
 
-[color=#9a948e][b]Beta (v0.1.5) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.6) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
 
 [size=4][b][color=#c0473a]Co będzie[/color][/b][/size]
 [list]
@@ -143,7 +143,7 @@ Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą 
 [spoiler=Deutsch]
 [b]Kingdom Come Co-Deliverance 2[/b] — Koop für [b]Kingdom Come: Deliverance II[/b]: spielt die Geschichte mit bis zu 4 Freunden.
 
-[color=#9a948e][b]Beta (v0.1.5) — mit Fehlern ist zu rechnen.[/b] Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind. Quests, Dialoge und Spielstände werden noch nicht synchronisiert, die Geschichte ist also noch nicht gemeinsam spielbar. Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.[/color]
+[color=#9a948e][b]Beta (v0.1.6) — mit Fehlern ist zu rechnen.[/b] Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind. Quests, Dialoge und Spielstände werden noch nicht synchronisiert, die Geschichte ist also noch nicht gemeinsam spielbar. Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.[/color]
 
 [size=4][b][color=#c0473a]Was geplant ist[/color][/b][/size]
 [list]
@@ -191,7 +191,7 @@ Kingdom Come: Deliverance II auf Steam (Spielversion 1.5.6). Alle brauchen diese
 [spoiler=Español]
 [b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: juega la historia con hasta 4 amigos.
 
-[color=#9a948e][b]Beta (v0.1.5) — puede haber errores.[/b] Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y las partidas guardadas aún no se sincronizan, así que la historia todavía no se puede jugar juntos. Los informes de la beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.6) — puede haber errores.[/b] Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y las partidas guardadas aún no se sincronizan, así que la historia todavía no se puede jugar juntos. Los informes de la beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.[/color]
 
 [size=4][b][color=#c0473a]Lo que hará[/color][/b][/size]
 [list]
@@ -239,7 +239,7 @@ Kingdom Come: Deliverance II en Steam (versión del juego 1.5.6). Todos necesita
 [spoiler=Português (BR)]
 [b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: jogue a história com até 4 amigos.
 
-[color=#9a948e][b]Beta (v0.1.5) — pode ter bugs.[/b] Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos, dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões, diálogos e saves ainda não são sincronizados, então a história ainda não pode ser jogada junto. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.6) — pode ter bugs.[/b] Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos, dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões, diálogos e saves ainda não são sincronizados, então a história ainda não pode ser jogada junto. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.[/color]
 
 [size=4][b][color=#c0473a]O que vai ter[/color][/b][/size]
 [list]
@@ -287,7 +287,7 @@ Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da
 [spoiler=简体中文]
 [b]Kingdom Come Co-Deliverance 2[/b] — [b]《天国：拯救2》[/b]的合作模组：与最多 4 位好友一起游玩剧情。
 
-[color=#9a948e][b]测试版（v0.1.5）— 可能有 bug。[/b] 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步）， 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队 方式进行，标记和指南针会显示好友的位置。任务、对话和存档尚未同步，因此暂时还不能一起推进剧情。测试版的反馈非常有帮助： 按 F7 或在 Nexus 页面留言。[/color]
+[color=#9a948e][b]测试版（v0.1.6）— 可能有 bug。[/b] 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步）， 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队 方式进行，标记和指南针会显示好友的位置。任务、对话和存档尚未同步，因此暂时还不能一起推进剧情。测试版的反馈非常有帮助： 按 F7 或在 Nexus 页面留言。[/color]
 
 [size=4][b][color=#c0473a]计划中的功能[/color][/b][/size]
 [list]

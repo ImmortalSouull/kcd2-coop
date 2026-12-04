@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
 
-> **Beta (v0.1.5) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
+> **Beta (v0.1.6) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
 > cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
 > compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
 > dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões,

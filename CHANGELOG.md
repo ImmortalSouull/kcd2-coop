@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.6 (4 Dec 2026)
+- **The mod loads next to other mod managers:** when `Mods\mod_order.txt` exists (Vortex and other managers write it)
+  the game enables ONLY the mods listed there ("[Mod] 0 mods enabled"), so the co-op Lua never loaded and `coop_host`
+  was an "unknown command" (Nexus report). dinput8.dll runs before the engine reads that file and adds
+  `co_deliverance` to it; install.ps1 does the same. Tested in the game: list without us -> "1 mods enabled" on the
+  first start. Console commands are not case-sensitive (`Coop_Status` works).
+
 ## 0.1.5 (4 Dec 2026)
 - **Race with a friend** (ported from the KCD1 mod): F7 -> "Race with ..." next to a partner: on foot or on horseback, to
   one of the nearest villages or a remembered place, no stake / 10 / 50 / 100 groschen. Countdown, false start, the finish
