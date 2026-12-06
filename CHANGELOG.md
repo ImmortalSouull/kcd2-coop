@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8 (6 Dec 2026)
+- **`coop_host` works on its own again:** typed without a word after it, the console answered "not enough arguments"
+  (Nexus report): the command passed `%1`, which the engine requires. `coop_host`, `coop_voice` and `coop_voicetest`
+  now take `%line`, so `coop_host` = private lobby (friends), `coop_host public` = anyone with the code.
+
 ## 0.1.7 (4 Dec 2026)
 - **Talk to a friend** (ported from the KCD1 mod, friendtalk.lua): the game's own "Talk" prompt appears on a partner's
   figure (our GetActions on the puppet, as BasicAIActions does for NPCs; KCD2's Action() has no npcName()), E opens the
