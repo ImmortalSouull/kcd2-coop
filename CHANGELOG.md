@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.9 (9 Dec 2026)
+- **Team perks, the "Fellowship" branch** (ported from the KCD1 mod, team.lua): a perk branch of its own that grows only
+  by playing together: fighting with a friend near, dice and races with friends, helping a friend up, time spent together.
+  8 levels, a perk point for each; perks are picked in the co-op menu (F7 > "Fellowship"): Shoulder to Shoulder, Quick
+  Hands, Field Medic, Second Wind, Shared Pot, Rallying Cry, Leave No One Behind, Brothers in Arms. Notices in RU / PL /
+  DE / CZ too. tests/test_team.py (2 to 4 players); tools/team_test.ps1 in the game with 1 to 3 fake friends.
+- **Fast travel together:** a new lobby rule (F7 menu, host; with other players it goes to a vote): "Fast travel:
+  together". When someone travels from the map, the players who stood within 30 m of them come along at once, no F8.
+  Riding or knocked down, the usual "F8 to follow" offer stays. Default "alone", as before. The travel notice now
+  comes 4 s after arriving. Not checked in the game with two players yet.
+
 ## 0.1.8 (6 Dec 2026)
 - **`coop_host` works on its own again:** typed without a word after it, the console answered "not enough arguments"
   (Nexus report): the command passed `%1`, which the engine requires. `coop_host`, `coop_voice` and `coop_voicetest`
