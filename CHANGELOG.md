@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.10 (9 Dec 2026)
+- **Archery against a friend** (ported from the KCD1 mod, archery.lua): at one of the game's shooting ranges (Zikmund's
+  camp, the Bylany range near Kuttenberg, ...; the huntsman range near Trosky has targets only during its quest) F7 / talk to a friend ->
+  "Archery with ...": on foot or on horseback, 5 or 10 arrows each, no stake / 10 / 50 / 100 groschen. Countdown, then
+  every player's own arrows are scored by the game's own archery contest rules: 5 points in the centre (under 15 cm), 2 in
+  the inner ring (30 cm), 1 for the rest of the board; a straw dummy or a bird of the horse archery tracks gives 5. More
+  points win both stakes, a draw gives them back; a played match counts for the Fellowship. Bows and arrows are known by
+  their item class (the game's item tables), not by name. Notices in RU / PL / DE / CZ too. tests/test_archery.py (2 to 4
+  players), tools/archery_test.ps1 in the game with 1 to 3 fake friends (real arrows fired from the test).
+- A hit's distance from the centre is measured in the board's plane (the hit point lies on the board's front face).
+
 ## 0.1.9 (9 Dec 2026)
 - **Team perks, the "Fellowship" branch** (ported from the KCD1 mod, team.lua): a perk branch of its own that grows only
   by playing together: fighting with a friend near, dice and races with friends, helping a friend up, time spent together.

@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
 
-> **Beta (v0.1.9) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
+> **Beta (v0.1.10) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
 > schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer
 > Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt,
 > Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind.
@@ -50,6 +50,7 @@ Würfel: stellt euch neben einen Partner, **F7** → „Würfeln mit ...“ (Reg
 Rennen: stellt euch neben einen Partner, **F7** → „Rennen mit ...“ (zu Fuß oder zu Pferd, zu einem nahen Dorf oder einem gemerkten Ort, Einsatz optional; das Ziel steht unter dem Kompass).
 Mit Freunden reden: geht zu einem Partner und drückt **E** beim „Reden“-Hinweis des Spiels: direkt aus dem Gespräch Geld oder Gegenstände geben, würfeln oder ein Rennen starten.
 Team-Perks: ein Zweig „Kameradschaft“, der nur durch gemeinsames Spielen wächst (Kämpfe mit einem Freund in der Nähe, Würfeln und Rennen, einem Partner aufhelfen, gemeinsame Zeit): 8 Stufen, je ein Perk, gewählt unter **F7** → „Fellowship“. Gemeinsame Schnellreise: eine Host-Regel in **F7** („Fast travel: together“, mit anderen Spielern per Abstimmung) nimmt alle im Umkreis von 30 m sofort mit.
+Bogenschießen: an einem Schießstand (Zikmunds Lager, Bylany bei Kuttenberg, ...) stellt euch neben einen Partner, **F7** → „Archery with ...“ (zu Fuß oder zu Pferd, 5 oder 10 Pfeile, Einsatz optional; Wertung wie beim Wettbewerb des Spiels: 5 für die Mitte, 2 für den inneren Ring, 1 für die Scheibe).
 Gespräche: Während ein Spieler mit einem NPC spricht, sehen es die anderen und können dasselbe Gespräch nicht beginnen.
 Antworten im Gespräch: Partner im Umkreis von 30 m stimmen über die Antwort ab (**F7**, wer spricht, kann auch **1-9** drücken); die meisten Stimmen gewinnen. Neben jeder Antwort steht, wer sie gewählt hat.
 

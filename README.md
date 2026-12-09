@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
-> **Beta (v0.1.9) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
+> **Beta (v0.1.10) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
 > ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
 > loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a
 > group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the
@@ -49,6 +49,7 @@ Dice: stand next to a partner, **F7** → "Play dice with ..." (the game's rules
 Race: stand next to a partner, **F7** → "Race with ..." (on foot or on horseback, to a nearby village or a place you remembered, optional stake; the finish shows under the compass).
 Talk to a friend: walk up to a partner and press **E** at the game's own "Talk" prompt: give money or an item, play dice or race right from the conversation.
 Team perks: a "Fellowship" branch that grows only by playing together (fights with a friend near, dice and races, helping a friend up, time together): 8 levels, a perk for each, picked in **F7** → "Fellowship". Fast travel together: a host rule in **F7** ("Fast travel: together", voted on when others are in) takes everyone within 30 m along at once.
+Archery: at a shooting range (Zikmund's camp, Bylany near Kuttenberg, ...) stand next to a partner, **F7** → "Archery with ..." (on foot or on horseback, 5 or 10 arrows, optional stake; the game's contest scoring: 5 for the centre, 2 for the inner ring, 1 for the board).
 Talking: while a player talks to an NPC, the others see it and can't start the same dialogue.
 Dialogue choices: partners within 30 m vote on the answer (**F7**, the one who talks can also press **1-9**); the most votes win. Each answer shows who picked it.
 
