@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — **《天国：拯救2》**的合作模组：与最多 4 位好友一起游玩剧情。
 
-> **测试版（v0.1.10）— 可能有 bug。** 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步），
+> **测试版（v0.1.11）— 可能有 bug。** 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步），
 > 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队
 > 方式进行，标记和指南针会显示好友的位置。任务、对话和存档尚未同步，因此暂时还不能一起推进剧情。测试版的反馈非常有帮助：
 > 按 F7 或在 Nexus 页面留言。
@@ -64,6 +64,7 @@ send_reports=0
 
 ## 需求
 Steam 版《天国：拯救2》（游戏版本 1.5.6）。所有人需要使用相同的模组版本。
+不支持旧版游戏（例如 1.5.0）：请更新游戏。如果 `coop_host` 回答模组未激活，说明缺少 `dinput8.dll` 或游戏版本不匹配：请查看 `Bin\Win64MasterMasterSteamPGO\co_deliverance.log`。
 
 ## 许可
 © 2026 ImmortalSouull。保留所有权利 — 本模组**不是开源软件**。它只发布在 GitHub 和 [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073) 上。你可以游玩它，在视频和直播中展示它（请注明模组名称、作者 ImmortalSouull 以及你下载它的页面并附上链接），也可以把它加入 Nexus 合集。重新上传、修改版本、翻译和复用代码需要获得我的许可 — Discord：**immortal_souul**。完整条款：[LICENSE](LICENSE)；第三方部分：[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。

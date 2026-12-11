@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
-> **Beta (v0.1.10) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
+> **Beta (v0.1.11) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
 > ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
 > loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a
 > group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the
@@ -65,6 +65,7 @@ send_reports=0
 
 ## Requirements
 Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the same mod version.
+Older game builds (e.g. 1.5.0) are not supported: update the game. If `coop_host` answers that the mod is not active, `dinput8.dll` is missing or the game version doesn't fit: see `Bin\Win64MasterMasterSteamPGO\co_deliverance.log`.
 
 ## License
 © 2026 ImmortalSouull. All rights reserved — this mod is **not open source**. It is published only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073). You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: **immortal_souul**. Full terms: [LICENSE](LICENSE); third-party parts: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).

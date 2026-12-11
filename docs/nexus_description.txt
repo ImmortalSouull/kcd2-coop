@@ -1,6 +1,6 @@
 [b]Kingdom Come Co-Deliverance 2[/b] — co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
 
-[color=#9a948e][b]Beta (v0.1.10) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
+[color=#9a948e][b]Beta (v0.1.11) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the story is not playable together yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
 
 [size=4][b][color=#c0473a]What it will do[/color][/b][/size]
 [list]
@@ -39,7 +39,7 @@ When the mod crashes or hits an error, it sends a report (stack trace, game and 
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]Requirements[/color][/b][/size]
-Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the same mod version.
+Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the same mod version. Older game builds (e.g. 1.5.0) are not supported: update the game. If [font=Courier New]coop_host[/font] answers that the mod is not active, [font=Courier New]dinput8.dll[/font] is missing or the game version doesn't fit: see [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font].
 
 [size=4][b][color=#c0473a]License[/color][/b][/size]
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -47,7 +47,7 @@ Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the s
 [spoiler=Русский]
 [b]Kingdom Come Co-Deliverance 2[/b] — кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
 
-[color=#9a948e][b]Бета (v0.1.10) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
+[color=#9a948e][b]Бета (v0.1.11) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Квесты, диалоги и сохранения пока не синхронизируются, поэтому сюжет вместе пройти пока нельзя. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
 
 [size=4][b][color=#c0473a]Что будет[/color][/b][/size]
 [list]
@@ -86,7 +86,7 @@ Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the s
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]Требования[/color][/b][/size]
-Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех игроков должна быть одна версия мода.
+Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех игроков должна быть одна версия мода. Старые версии игры (например, 1.5.0) не поддерживаются: обновите игру. Если [font=Courier New]coop_host[/font] отвечает, что мод не активен, — нет [font=Courier New]dinput8.dll[/font] или не подходит версия игры: смотрите [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font].
 
 [size=4][b][color=#c0473a]Лицензия[/color][/b][/size]
 © 2026 ImmortalSouull. Все права защищены — это [b]не open source[/b]. Мод публикуется только здесь, на GitHub, и на [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. Можно играть, показывать мод в видео и стримах (указав название мода, автора ImmortalSouull и ссылку на страницу, откуда он скачан) и добавлять его в коллекции Nexus. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полный текст: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; чужие компоненты: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -95,7 +95,7 @@ Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех
 [spoiler=Polski]
 [b]Kingdom Come Co-Deliverance 2[/b] — kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
 
-[color=#9a948e][b]Beta (v0.1.10) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.11) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
 
 [size=4][b][color=#c0473a]Co będzie[/color][/b][/size]
 [list]
@@ -134,7 +134,7 @@ Po awarii lub błędzie mod wysyła raport (stos wywołań, wersje gry i moda, b
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]Wymagania[/color][/b][/size]
-Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą mieć tę samą wersję moda.
+Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą mieć tę samą wersję moda. Starsze wersje gry (np. 1.5.0) nie są obsługiwane: zaktualizuj grę. Jeśli [font=Courier New]coop_host[/font] odpowiada, że mod nie jest aktywny, brakuje [font=Courier New]dinput8.dll[/font] albo wersja gry nie pasuje: zajrzyj do [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font].
 
 [size=4][b][color=#c0473a]Licencja[/color][/b][/size]
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod [b]nie jest open source[/b]. Publikuję go tylko tutaj, na GitHubie, i na [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; komponenty innych autorów: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -143,7 +143,7 @@ Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą 
 [spoiler=Deutsch]
 [b]Kingdom Come Co-Deliverance 2[/b] — Koop für [b]Kingdom Come: Deliverance II[/b]: spielt die Geschichte mit bis zu 4 Freunden.
 
-[color=#9a948e][b]Beta (v0.1.10) — mit Fehlern ist zu rechnen.[/b] Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind. Quests, Dialoge und Spielstände werden noch nicht synchronisiert, die Geschichte ist also noch nicht gemeinsam spielbar. Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.[/color]
+[color=#9a948e][b]Beta (v0.1.11) — mit Fehlern ist zu rechnen.[/b] Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind. Quests, Dialoge und Spielstände werden noch nicht synchronisiert, die Geschichte ist also noch nicht gemeinsam spielbar. Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.[/color]
 
 [size=4][b][color=#c0473a]Was geplant ist[/color][/b][/size]
 [list]
@@ -182,7 +182,7 @@ Stürzt die Mod ab oder tritt ein Fehler auf, sendet sie einen Bericht (Stacktra
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]Voraussetzungen[/color][/b][/size]
-Kingdom Come: Deliverance II auf Steam (Spielversion 1.5.6). Alle brauchen dieselbe Mod-Version.
+Kingdom Come: Deliverance II auf Steam (Spielversion 1.5.6). Alle brauchen dieselbe Mod-Version. Ältere Spielversionen (z. B. 1.5.0) werden nicht unterstützt: aktualisiere das Spiel. Antwortet [font=Courier New]coop_host[/font], dass die Mod nicht aktiv ist, fehlt [font=Courier New]dinput8.dll[/font] oder die Spielversion passt nicht: siehe [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font].
 
 [size=4][b][color=#c0473a]Lizenz[/color][/b][/size]
 © 2026 ImmortalSouull. Alle Rechte vorbehalten — diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf GitHub und auf [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url] veröffentlicht. Ihr dürft sie spielen, in Videos und Streams zeigen (nennt die Mod, ihren Autor ImmortalSouull und die Seite, von der ihr sie habt, mit Link) und zu Nexus-Collections hinzufügen. Erneutes Hochladen, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes nur mit meiner Erlaubnis — Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; Teile Dritter: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -191,7 +191,7 @@ Kingdom Come: Deliverance II auf Steam (Spielversion 1.5.6). Alle brauchen diese
 [spoiler=Español]
 [b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: juega la historia con hasta 4 amigos.
 
-[color=#9a948e][b]Beta (v0.1.10) — puede haber errores.[/b] Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y las partidas guardadas aún no se sincronizan, así que la historia todavía no se puede jugar juntos. Los informes de la beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.11) — puede haber errores.[/b] Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y las partidas guardadas aún no se sincronizan, así que la historia todavía no se puede jugar juntos. Los informes de la beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.[/color]
 
 [size=4][b][color=#c0473a]Lo que hará[/color][/b][/size]
 [list]
@@ -230,7 +230,7 @@ Cuando el mod falla o encuentra un error, envía un informe (traza de la pila, v
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
-Kingdom Come: Deliverance II en Steam (versión del juego 1.5.6). Todos necesitan la misma versión del mod.
+Kingdom Come: Deliverance II en Steam (versión del juego 1.5.6). Todos necesitan la misma versión del mod. Las versiones antiguas del juego (p. ej. 1.5.0) no son compatibles: actualiza el juego. Si [font=Courier New]coop_host[/font] responde que el mod no está activo, falta [font=Courier New]dinput8.dll[/font] o la versión del juego no encaja: mira [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font].
 
 [size=4][b][color=#c0473a]Licencia[/color][/b][/size]
 © 2026 ImmortalSouull. Todos los derechos reservados — este mod [b]no es de código abierto[/b]. Solo se publica aquí en GitHub y en [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indica el mod, su autor ImmortalSouull y la página de la que lo descargaste, con un enlace) y añadirlo a colecciones de Nexus. Volver a subirlo, versiones modificadas, traducciones y reutilizar el código requieren mi permiso — Discord: [b]immortal_souul[/b]. Términos completos: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceros: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -239,7 +239,7 @@ Kingdom Come: Deliverance II en Steam (versión del juego 1.5.6). Todos necesita
 [spoiler=Português (BR)]
 [b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: jogue a história com até 4 amigos.
 
-[color=#9a948e][b]Beta (v0.1.10) — pode ter bugs.[/b] Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos, dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões, diálogos e saves ainda não são sincronizados, então a história ainda não pode ser jogada junto. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.[/color]
+[color=#9a948e][b]Beta (v0.1.11) — pode ter bugs.[/b] Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos, dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões, diálogos e saves ainda não são sincronizados, então a história ainda não pode ser jogada junto. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.[/color]
 
 [size=4][b][color=#c0473a]O que vai ter[/color][/b][/size]
 [list]
@@ -278,7 +278,7 @@ Quando o mod trava ou encontra um erro, ele envia um relatório (pilha de chamad
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]Requisitos[/color][/b][/size]
-Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da mesma versão do mod.
+Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da mesma versão do mod. Versões antigas do jogo (ex.: 1.5.0) não são suportadas: atualize o jogo. Se [font=Courier New]coop_host[/font] responder que o mod não está ativo, falta o [font=Courier New]dinput8.dll[/font] ou a versão do jogo não serve: veja [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font].
 
 [size=4][b][color=#c0473a]Licença[/color][/b][/size]
 © 2026 ImmortalSouull. Todos os direitos reservados — este mod [b]não é de código aberto[/b]. Ele é publicado só aqui no GitHub e no [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. Você pode jogá-lo, mostrá-lo em vídeos e lives (cite o mod, seu autor ImmortalSouull e a página de onde o baixou, com link) e adicioná-lo a coleções do Nexus. Reenvios, versões modificadas, traduções e reutilização do código precisam da minha permissão — Discord: [b]immortal_souul[/b]. Termos completos: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; partes de terceiros: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
@@ -287,7 +287,7 @@ Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da
 [spoiler=简体中文]
 [b]Kingdom Come Co-Deliverance 2[/b] — [b]《天国：拯救2》[/b]的合作模组：与最多 4 位好友一起游玩剧情。
 
-[color=#9a948e][b]测试版（v0.1.10）— 可能有 bug。[/b] 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步）， 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队 方式进行，标记和指南针会显示好友的位置。任务、对话和存档尚未同步，因此暂时还不能一起推进剧情。测试版的反馈非常有帮助： 按 F7 或在 Nexus 页面留言。[/color]
+[color=#9a948e][b]测试版（v0.1.11）— 可能有 bug。[/b] 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步）， 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队 方式进行，标记和指南针会显示好友的位置。任务、对话和存档尚未同步，因此暂时还不能一起推进剧情。测试版的反馈非常有帮助： 按 F7 或在 Nexus 页面留言。[/color]
 
 [size=4][b][color=#c0473a]计划中的功能[/color][/b][/size]
 [list]
@@ -317,7 +317,7 @@ Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da
 [*][font=Courier New]coop_status[/font] · [font=Courier New]coop_leave[/font]。
 [/list]
 
-合作菜单：按 [b]F7[/b]（创建、邀请、用代码加入、离开、语音）。 标记：[b]鼠标中键[/b] 为所有人标记你正在看的东西。距离较远的队友显示在指南针下方。 睡觉 / 等待（[b]T[/b] 或床）：所有人都确认后时间才会跳过；最后一个确认的人为所有人开始。 快速旅行：在你身边的队友可以在 30 秒内按 [b]F8[/b] 跟随。 骰子：站在队友旁边，按 [b]F7[/b] →「与……玩骰子」（游戏规则，可选赌注）。赛跑：站在队友旁边，按 [b]F7[/b] →「与……赛跑」（步行或骑马，终点是附近的村庄或你记下的地点，可选赌注；终点显示在罗盘下方）。与好友交谈：走到队友身边，在游戏自带的「交谈」提示上按 [b]E[/b]：在对话中就能直接给钱或物品、玩骰子或赛跑。 团队专长：「同袍」分支只会通过一起游戏成长（好友在旁时战斗、骰子和赛跑、扶起倒地的队友、共同度过的时间）：共 8 级，每级可在 [b]F7[/b] →「Fellowship」中选一个专长。一起快速旅行：主机在 [b]F7[/b] 中的规则（「Fast travel: together」，有其他玩家时投票）会把 30 米内的所有人一起带走。 射箭：在靶场（齐克蒙德的营地、库特纳霍拉附近的比拉尼等）站在队友旁边，按 [b]F7[/b] →「Archery with ...」（步行或骑马，5 或 10 支箭，可选赌注；按游戏比赛规则计分：靶心 5 分，内环 2 分，靶上其他位置 1 分）。 对话：当一名玩家与 NPC 交谈时，其他人会看到，并且无法开始同一段对话。 对话选项：30 米内的同伴投票选择回答（[b]F7[/b]，正在对话的玩家也可按 [b]1-9[/b]）；票数最多者胜出。每个回答旁都会显示谁选了它。
+合作菜单：按 [b]F7[/b]（创建、邀请、用代码加入、离开、语音）。 标记：[b]鼠标中键[/b] 为所有人标记你正在看的东西。距离较远的队友显示在指南针下方。 睡觉 / 等待（[b]T[/b] 或床）：所有人都确认后时间才会跳过；最后一个确认的人为所有人开始。 快速旅行：在你身边的队友可以在 30 秒内按 [b]F8[/b] 跟随。 骰子：站在队友旁边，按 [b]F7[/b] →「与……玩骰子」（游戏规则，可选赌注）。 赛跑：站在队友旁边，按 [b]F7[/b] →「与……赛跑」（步行或骑马，终点是附近的村庄或你记下的地点，可选赌注；终点显示在罗盘下方）。 与好友交谈：走到队友身边，在游戏自带的「交谈」提示上按 [b]E[/b]：在对话中就能直接给钱或物品、玩骰子或赛跑。 团队专长：「同袍」分支只会通过一起游戏成长（好友在旁时战斗、骰子和赛跑、扶起倒地的队友、共同度过的时间）：共 8 级，每级可在 [b]F7[/b] →「Fellowship」中选一个专长。一起快速旅行：主机在 [b]F7[/b] 中的规则（「Fast travel: together」，有其他玩家时投票）会把 30 米内的所有人一起带走。 射箭：在靶场（齐克蒙德的营地、库特纳霍拉附近的比拉尼等）站在队友旁边，按 [b]F7[/b] →「Archery with ...」（步行或骑马，5 或 10 支箭，可选赌注；按游戏比赛规则计分：靶心 5 分，内环 2 分，靶上其他位置 1 分）。 对话：当一名玩家与 NPC 交谈时，其他人会看到，并且无法开始同一段对话。 对话选项：30 米内的同伴投票选择回答（[b]F7[/b]，正在对话的玩家也可按 [b]1-9[/b]）；票数最多者胜出。每个回答旁都会显示谁选了它。
 
 聊天：按 [b]Y[/b]，输入文字，[b]Enter[/b] 发送，[b]Esc[/b] 取消。
 
@@ -326,7 +326,7 @@ Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da
 [telemetry] send_reports=0
 
 [size=4][b][color=#c0473a]需求[/color][/b][/size]
-Steam 版《天国：拯救2》（游戏版本 1.5.6）。所有人需要使用相同的模组版本。
+Steam 版《天国：拯救2》（游戏版本 1.5.6）。所有人需要使用相同的模组版本。 不支持旧版游戏（例如 1.5.0）：请更新游戏。如果 [font=Courier New]coop_host[/font] 回答模组未激活，说明缺少 [font=Courier New]dinput8.dll[/font] 或游戏版本不匹配：请查看 [font=Courier New]Bin\Win64MasterMasterSteamPGO\co_deliverance.log[/font]。
 
 [size=4][b][color=#c0473a]许可[/color][/b][/size]
 © 2026 ImmortalSouull。保留所有权利 — 本模组[b]不是开源软件[/b]。它只发布在 GitHub 和 [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url] 上。你可以游玩它，在视频和直播中展示它（请注明模组名称、作者 ImmortalSouull 以及你下载它的页面并附上链接），也可以把它加入 Nexus 合集。重新上传、修改版本、翻译和复用代码需要获得我的许可 — Discord：[b]immortal_souul[/b]。完整条款：[url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]；第三方部分：[url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url]。

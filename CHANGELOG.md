@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.11 (11 Dec 2026)
+- **A clear answer when the mod can't start:** with an older game build (crash reports showed players on game 1.5.0;
+  the mod is made for 1.5.6, the current Steam version) or without `dinput8.dll` in `Bin\Win64MasterMasterSteamPGO`
+  (some mod managers copy only the Mods folder), the co-op stayed off silently and `coop_host` did nothing useful. Now
+  the console says why when the game starts and on every co-op command (`coop_host`, `coop_join`, ...): update the game
+  / install with `install.bat`, details in `co_deliverance.log`.
+- Error reports for an unsupported game build now name the engine functions that were not found, the game's Bin folder
+  and the build stamp of WHGame.dll (so a new game patch can be told apart from an old or non-Steam copy).
+- Horse archery against a friend (0.1.10) checked in the game on horseback with 1 to 3 fake friends: invitation while
+  mounted, countdown, stake, arrows shot from the saddle counted, the stake given back when the match is called off.
+
 ## 0.1.10 (9 Dec 2026)
 - **Archery against a friend** (ported from the KCD1 mod, archery.lua): at one of the game's shooting ranges (Zikmund's
   camp, the Bylany range near Kuttenberg, ...; the huntsman range near Trosky has targets only during its quest) F7 / talk to a friend ->

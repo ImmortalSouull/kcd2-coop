@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
 
-> **Beta (v0.1.10) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
+> **Beta (v0.1.11) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
 > skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu
 > są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie
 > i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie
@@ -66,6 +66,7 @@ send_reports=0
 
 ## Wymagania
 Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą mieć tę samą wersję moda.
+Starsze wersje gry (np. 1.5.0) nie są obsługiwane: zaktualizuj grę. Jeśli `coop_host` odpowiada, że mod nie jest aktywny, brakuje `dinput8.dll` albo wersja gry nie pasuje: zajrzyj do `Bin\Win64MasterMasterSteamPGO\co_deliverance.log`.
 
 ## Licencja
 © 2026 ImmortalSouull. Wszelkie prawa zastrzeżone — ten mod **nie jest open source**. Publikuję go tylko tutaj, na GitHubie, i na [Nexus Mods](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073). Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, autora ImmortalSouull i link do strony, z której go pobrano) oraz dodawać go do kolekcji Nexus. Ponowne wrzucanie, zmienione wersje, tłumaczenia i używanie kodu wymagają mojej zgody — Discord: **immortal_souul**. Pełne warunki: [LICENSE](LICENSE); komponenty innych autorów: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
