@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
-> **Beta (v0.1.11) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
+> **Beta (v0.1.12) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
 > ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
 > loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a
 > group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the
@@ -52,6 +52,7 @@ Team perks: a "Fellowship" branch that grows only by playing together (fights wi
 Archery: at a shooting range (Zikmund's camp, Bylany near Kuttenberg, ...) stand next to a partner, **F7** → "Archery with ..." (on foot or on horseback, 5 or 10 arrows, optional stake; the game's contest scoring: 5 for the centre, 2 for the inner ring, 1 for the board).
 Talking: while a player talks to an NPC, the others see it and can't start the same dialogue.
 Dialogue choices: partners within 30 m vote on the answer (**F7**, the one who talks can also press **1-9**); the most votes win. Each answer shows who picked it.
+Knocked-out NPCs: an NPC knocked out in a friend's game lies unconscious in yours too and gets up with theirs; one you knock out near a friend is knocked out in their game as well.
 
 Chat: press **Y**, type, **Enter** sends, **Esc** cancels.
 

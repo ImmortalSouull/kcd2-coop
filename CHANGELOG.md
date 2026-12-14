@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.12 (14 Dec 2026)
+- **Knocked-out NPCs in co-op** (ported from the KCD1 mod, friends' list "stunning NPCs together"): every NPC belongs to
+  the game of the nearest player. While the owner's NPC is unconscious, the friends' copies lie unconscious too (the
+  game's own non-saved unconsciousness) and get up with it, or when the session ends. Knocking out an NPC a friend's
+  game owns knocks it out in the friend's game too (the game's own knockout). NPCs that can't be knocked out (some
+  quest people) are left alone after three tries. Checked in the game with 1, 2 and 3 fake friends
+  (tools/npc_ko_test.ps1); tests/test_npc.py +15 cases (now part of the package build).
+- **Fix: stutter while in a session.** Every 2 s the mod checks which items you wear (so friends see your clothes); the
+  memory check behind it took ~16 ms per item on the test PC, so with 232 items in the inventory the game stood still
+  for ~3.7 s every 2 s while friends were connected (the game ran at under 1 frame a second). Now the whole check takes
+  under a millisecond; the same items are found.
+
 ## 0.1.11 (11 Dec 2026)
 - **A clear answer when the mod can't start:** with an older game build (crash reports showed players on game 1.5.0;
   the mod is made for 1.5.6, the current Steam version) or without `dinput8.dll` in `Bin\Win64MasterMasterSteamPGO`

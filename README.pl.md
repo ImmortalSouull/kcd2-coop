@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
 
-> **Beta (v0.1.11) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
+> **Beta (v0.1.12) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
 > skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu
 > są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie
 > i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie
@@ -53,6 +53,7 @@ Perki drużynowe: gałąź „Braterstwo” rośnie tylko od wspólnej gry (walk
 Łucznictwo: na strzelnicy (obóz Zikmunda, Bylany koło Kutnej Hory, ...) stań obok towarzysza, **F7** → „Archery with ...” (pieszo lub konno, 5 lub 10 strzał, stawka opcjonalna; punkty jak w zawodach z gry: 5 za środek, 2 za wewnętrzny pierścień, 1 za tarczę).
 Rozmowy: gdy gracz rozmawia z NPC, inni to widzą i nie mogą zacząć tej samej rozmowy.
 Odpowiedzi w rozmowach: towarzysze w promieniu 30 m głosują na odpowiedź (**F7**, rozmawiający może też nacisnąć **1-9**); wygrywa większość. Przy każdej odpowiedzi widać, kto ją wybrał.
+Ogłuszeni NPC: NPC ogłuszony w grze przyjaciela leży nieprzytomny także u ciebie i wstaje razem z nim; NPC, którego ogłuszysz przy przyjacielu, pada też w jego grze.
 
 Czat: naciśnij **Y**, wpisz wiadomość, **Enter** wysyła, **Esc** anuluje.
 
