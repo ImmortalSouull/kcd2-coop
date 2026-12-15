@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.1.18 (15 Dec 2026)
+Loot fixes and a fairer split of enemies. Tested with two real game copies at the treasure hunters' camp near
+Kuttenberg and with 4 players (2 fake friends).
+- **One item of every body and chest was skipped.** The game counts inventory slots from 0 and the mod read them from
+  1: the first item of a body was never synced or removed, item counts were one short, and a friend's figure could
+  miss one piece of worn gear. All inventory reads fixed (body lists now identical on both screens, first item
+  included; also with 4 players).
+- **Keys and quest items stay with their owner.** 486 items from the game's own tables (quest items, keys, quest
+  props) are never shared: taking one doesn't take it from your friends' bodies and chests, and the host's body list
+  never adds or removes one in another game. Everybody keeps his own story items.
+- **Fairer split of enemies.** When a fight starts in a friend's game, the same enemies in your game are now sent at
+  the nearest player who still has room (about enemies / players each), not all at the nearest one. A friend's
+  figure with more than its share of enemies while another player in the fight has room is left alone for a moment,
+  so its extra enemies pick someone else. A hit by a friend on a calm enemy also puts the friend's figure in the
+  fight in your game.
+- Known: a calm enemy in your game sent at a friend far away may only walk over without fighting; the "left alone
+  for a moment" rule was not seen acting in our tests (it only acts when one figure draws more than its share).
+
 ## 0.1.17 (15 Dec 2026)
 Co-op fights, part three: enemies go for your friends. Tested with two real game copies at the treasure hunters' camp
 near Kuttenberg (4 bandits from the save) and with 4 players (2 fake friends).
