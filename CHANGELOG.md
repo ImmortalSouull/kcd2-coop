@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.1.16 (15 Dec 2026)
+Co-op fights, part two. Same test as 0.1.15: two real game copies at the treasure hunters' camp near Kuttenberg
+(4 bandits from the save), 4 players with 2 fake friends.
+- **Down = no more hits that count.** While you are down, enemies' hits no longer take health (the game's own
+  "no health loss" effect, kept on while down), so they can't knock you out again and again: 22 s and 30 s down among
+  4 fighting bandits, no extra knockout (0.1.15: 2-15 per down). The enemies still stand around and swing at you: the
+  game's AI can't be told from a script to leave a player alone.
+- **5 s of protection after getting up:** health held 4.9 s after a revive in the middle of the fight (before: the
+  first hit after getting up counted).
+- **One loot for every body:** part of an NPC's gear is rolled by each game on its own, so the same bandit carried
+  different items in different games (2 of 4 in our test). Now the host's game sends every body's inventory 2 s after
+  the death and the other games make theirs the same: identical lists on both screens after the kill (also with 4
+  players). Together with the shared loot from 0.1.0, what one player takes is gone for everybody. Bodies farther
+  than 40 m from the host keep their own items.
+- Investigated, not possible from a script: making the enemies fight the friend's figure in the host's game (the
+  figure has no game ID the AI could target) and making every game run one fight. Next step is native work.
+- Friend's swings at an enemy already fighting were parried in our test: that's the enemy's own block in the friend's
+  game (every game runs its own fight); the hits that land count everywhere.
+
 ## 0.1.15 (15 Dec 2026)
 Co-op fights, first part. Measured with two real game copies fighting the treasure hunters' camp near Kuttenberg
 (4 bandits from the save), 3 and 4 players with fake friends.
