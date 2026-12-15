@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.1.13 (15 Dec 2026)
+- **Fix: NPCs teleporting, resetting and changing animations with friends nearby** (player report on 0.1.12). Every NPC
+  belonged to the game of the nearest player, but each game judged "nearest" with its own copy of the NPC, and the
+  copies are never in the same place (each game runs the NPC's own plans). So two games often both ran the same NPC,
+  and each put it back where the other had it, several times a second. Now the host's game leads: an NPC near the host
+  is run by the host's game; a friend's game only runs NPCs that no higher-ranked player is near. The other games put
+  an NPC back only when it is more than 3 m off AND out of sight (behind you, off-screen or over 35 m away), at most
+  once per update, and less often (4 s up to 60 s) when it keeps walking off. Measured in Kutna Hora with 2, 3 and 4
+  players: the host's game moves no NPC any more (was 1100-1600 times a minute), a friend's game ~75 times a minute,
+  out of sight only (was 2100-2500 times a minute, in sight too). An NPC the game itself puts back (it glides it back
+  ~2 s after a correction) is left to the game.
+- **Fix: a friend's figure shaking / turning when the friend looked sideways** (free look on a horse, right after a
+  teleport): it turned toward where the friend's camera looked and was turned back every frame. It now only tilts the
+  head up / down.
+- **Fix: your own horse could be moved onto your friend's horse.** Both games load the same horse from the save, so it
+  was synced like an NPC and ended up inside the friend's horse; the friend's figure then could not get off and turned
+  with the horse. Your own horse is never synced now; a friend's figure stuck on its horse is taken off it.
+- **Not fixed yet:** a friend's figure can still slowly turn round while standing (20-30 degrees a second in the
+  test). The game turns the puppet's internal facing between our frames (our SetWorldAngles is undone before it is
+  drawn), also with 0.1.12 and with the look turned off. Next update.
+
 ## 0.1.12 (14 Dec 2026)
 - **Knocked-out NPCs in co-op** (ported from the KCD1 mod, friends' list "stunning NPCs together"): every NPC belongs to
   the game of the nearest player. While the owner's NPC is unconscious, the friends' copies lie unconscious too (the
