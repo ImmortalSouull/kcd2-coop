@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
 
-> **Beta (v0.1.16) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
+> **Beta (v0.1.17) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
 > cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
 > compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
 > dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões,
@@ -54,7 +54,7 @@ Arco e flecha: num campo de tiro (o acampamento de Zikmund, Bylany perto de Kutn
 Conversas: enquanto um jogador fala com um NPC, os outros veem e não podem iniciar o mesmo diálogo.
 Respostas nos diálogos: parceiros a até 30 m votam na resposta (**F7**; quem fala também pode apertar **1-9**); vence a maioria. Cada resposta mostra quem a escolheu.
 NPCs desacordados: um NPC nocauteado no jogo de um amigo também fica desacordado no seu e se levanta junto; se você nocautear um NPC perto de um amigo, ele cai no jogo dele também.
-Lutas: os golpes de um amigo num inimigo contam no jogo de todos, um inimigo morto por um jogador cai morto no mesmo lugar em todas as telas, e um corpo tem o mesmo saque para todos. Se você for derrubado: fica fora de combate por 60 s, os golpes não te ferem mais e um amigo ao lado pode te levantar (depois, 5 s de proteção). Ainda não compartilhado: o jogo de cada jogador roda a sua própria luta, então os inimigos podem estar em lugares diferentes e na sua tela atacar só você.
+Lutas: os golpes de um amigo num inimigo contam no jogo de todos, um inimigo morto por um jogador cai morto no mesmo lugar em todas as telas, e um corpo tem o mesmo saque para todos. Se você for derrubado: fica fora de combate por 60 s, os golpes não te ferem mais e um amigo ao lado pode te levantar (depois, 5 s de proteção). Os inimigos agora também atacam seus amigos: numa luta eles se dividem entre todos os jogadores que estão de pé, e uma luta no jogo de um jogador começa também no dos outros. Ainda não compartilhado: o jogo de cada jogador continua rodando a sua própria luta, então os inimigos podem estar em lugares diferentes em cada tela.
 
 Chat: aperte **Y**, digite, **Enter** envia, **Esc** cancela.
 

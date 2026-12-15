@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
-> **Beta (v0.1.16) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
+> **Beta (v0.1.17) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch,
 > ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared,
 > loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a
 > group, pings and a compass show where your friends are. Quests, dialogue and saves are not synced yet, so the
@@ -53,7 +53,7 @@ Archery: at a shooting range (Zikmund's camp, Bylany near Kuttenberg, ...) stand
 Talking: while a player talks to an NPC, the others see it and can't start the same dialogue.
 Dialogue choices: partners within 30 m vote on the answer (**F7**, the one who talks can also press **1-9**); the most votes win. Each answer shows who picked it.
 Knocked-out NPCs: an NPC knocked out in a friend's game lies unconscious in yours too and gets up with theirs; one you knock out near a friend is knocked out in their game as well.
-Fights: a friend's hits on an enemy count in everyone's game, an enemy killed by one player falls dead in the same spot on every screen, and a body holds the same loot for everyone. Knocked down: you are down for 60 s, hits no longer hurt you, and a friend next to you helps you up (then 5 s of protection). Not shared yet: each player's game runs its own fight, so enemies may stand in different places and attack only you on your screen.
+Fights: a friend's hits on an enemy count in everyone's game, an enemy killed by one player falls dead in the same spot on every screen, and a body holds the same loot for everyone. Knocked down: you are down for 60 s, hits no longer hurt you, and a friend next to you helps you up (then 5 s of protection). Enemies now also go for your friends: in a fight they spread over all players who are up, and a fight in one player's game starts in the others' too. Not shared yet: each player's game still runs its own fight, so enemies may stand in different places on each screen.
 
 Chat: press **Y**, type, **Enter** sends, **Esc** cancels.
 

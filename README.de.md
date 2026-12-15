@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
 
-> **Beta (v0.1.16) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
+> **Beta (v0.1.17) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
 > schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer
 > Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt,
 > Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind.
@@ -54,7 +54,7 @@ Bogenschießen: an einem Schießstand (Zikmunds Lager, Bylany bei Kuttenberg, ..
 Gespräche: Während ein Spieler mit einem NPC spricht, sehen es die anderen und können dasselbe Gespräch nicht beginnen.
 Antworten im Gespräch: Partner im Umkreis von 30 m stimmen über die Antwort ab (**F7**, wer spricht, kann auch **1-9** drücken); die meisten Stimmen gewinnen. Neben jeder Antwort steht, wer sie gewählt hat.
 Bewusstlose NPCs: Ein NPC, der im Spiel eines Freundes bewusstlos geschlagen wurde, liegt auch bei dir bewusstlos und steht mit ihm wieder auf; schlägst du einen NPC neben einem Freund bewusstlos, geht er auch in dessen Spiel zu Boden.
-Kämpfe: Treffer eines Freundes gegen einen Gegner zählen im Spiel aller, ein von einem Spieler getöteter Gegner fällt auf jedem Bildschirm an derselben Stelle tot um, und eine Leiche trägt für alle dieselbe Beute. Niedergeschlagen: Du bist 60 s außer Gefecht, Treffer verletzen dich nicht mehr, und ein Freund neben dir hilft dir auf (danach 5 s Schutz). Noch nicht geteilt: Jedes Spiel führt seinen eigenen Kampf, Gegner können also an verschiedenen Stellen stehen und auf deinem Bildschirm nur dich angreifen.
+Kämpfe: Treffer eines Freundes gegen einen Gegner zählen im Spiel aller, ein von einem Spieler getöteter Gegner fällt auf jedem Bildschirm an derselben Stelle tot um, und eine Leiche trägt für alle dieselbe Beute. Niedergeschlagen: Du bist 60 s außer Gefecht, Treffer verletzen dich nicht mehr, und ein Freund neben dir hilft dir auf (danach 5 s Schutz). Gegner greifen jetzt auch deine Freunde an: Im Kampf verteilen sie sich auf alle Spieler, die noch stehen, und ein Kampf im Spiel eines Spielers beginnt auch bei den anderen. Noch nicht geteilt: Jedes Spiel führt weiterhin seinen eigenen Kampf, Gegner können also auf jedem Bildschirm an anderen Stellen stehen.
 
 Chat: **Y** drücken, tippen, **Enter** sendet, **Esc** bricht ab.
 

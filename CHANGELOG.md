@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.17 (15 Dec 2026)
+Co-op fights, part three: enemies go for your friends. Tested with two real game copies at the treasure hunters' camp
+near Kuttenberg (4 bandits from the save) and with 4 players (2 fake friends).
+- **Enemies fight your friends' figures.** The friends' figures are now real NPCs the game's AI can address (native
+  spawn with a WUID). While a fight is on, each figure of a player who is up takes a faction the enemies hate (the
+  travellers of random events, hated by the bandits of both regions, liked by everyone else) and joins the fight of
+  every fighting enemy near it, so the game's own targeting spreads the enemies over all players. Host's screen: 2 of
+  4 bandits on the friend's figure after the fight started on the host, later 4 of 4 when the friend stood in the
+  middle of the camp; 73 enemy hits on the friend's figure in 90 s (0.1.16: 0).
+- **A fight in one game starts in the others':** fighting enemies are announced, and a calm copy of them in another
+  game is sent at the nearest player who is up (the friend's copy joined in, 31 hits on the host's figure there).
+- **Downed player's figure:** back to its own faction, the enemies turn away from it on the other screens.
+- After the fight (6 s without fighting enemies) the figures get their own faction back. Saves made during a co-op
+  fight load solo with no figure and no errors.
+
 ## 0.1.16 (15 Dec 2026)
 Co-op fights, part two. Same test as 0.1.15: two real game copies at the treasure hunters' camp near Kuttenberg
 (4 bandits from the save), 4 players with 2 fake friends.

@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: juega la historia con hasta 4 amigos.
 
-> **Beta (v0.1.16) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse,
+> **Beta (v0.1.17) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse,
 > montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos,
 > el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el
 > viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y
@@ -54,7 +54,7 @@ Tiro con arco: en un campo de tiro (el campamento de Zikmund, Bylany cerca de Ku
 Conversaciones: mientras un jugador habla con un PNJ, los demás lo ven y no pueden iniciar el mismo diálogo.
 Respuestas en diálogos: los compañeros a menos de 30 m votan la respuesta (**F7**; quien habla también puede pulsar **1-9**); gana la mayoría. Junto a cada respuesta se ve quién la eligió.
 PNJ inconscientes: un PNJ noqueado en la partida de un amigo también queda inconsciente en la tuya y se levanta a la vez; si noqueas a un PNJ junto a un amigo, también cae en su partida.
-Combates: los golpes de un amigo a un enemigo cuentan en la partida de todos, un enemigo muerto por un jugador cae muerto en el mismo sitio en todas las pantallas, y un cuerpo tiene el mismo botín para todos. Si te derriban: quedas fuera de combate 60 s, los golpes ya no te hieren y un amigo a tu lado puede levantarte (después, 5 s de protección). Aún no compartido: la partida de cada jugador lleva su propio combate, así que los enemigos pueden estar en sitios distintos y en tu pantalla atacarte solo a ti.
+Combates: los golpes de un amigo a un enemigo cuentan en la partida de todos, un enemigo muerto por un jugador cae muerto en el mismo sitio en todas las pantallas, y un cuerpo tiene el mismo botín para todos. Si te derriban: quedas fuera de combate 60 s, los golpes ya no te hieren y un amigo a tu lado puede levantarte (después, 5 s de protección). Los enemigos ahora también van a por tus amigos: en un combate se reparten entre todos los jugadores que siguen en pie, y un combate en la partida de un jugador empieza también en la de los demás. Aún no compartido: la partida de cada jugador sigue llevando su propio combate, así que los enemigos pueden estar en sitios distintos en cada pantalla.
 
 Chat: pulsa **Y**, escribe, **Enter** envía, **Esc** cancela.
 
