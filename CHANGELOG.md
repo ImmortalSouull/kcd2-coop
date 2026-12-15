@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.1.15 (15 Dec 2026)
+Co-op fights, first part. Measured with two real game copies fighting the treasure hunters' camp near Kuttenberg
+(4 bandits from the save), 3 and 4 players with fake friends.
+- **Fix: going down in a fight ended the game ("killed while unconscious").** With the mod's downed state (health kept
+  at 1) a lethal hit made the game knock the player out, and the enemies then finished him off: the native game over
+  ~35 s after going down, with no chance for a friend to help. Now the mod lifts the game's unconsciousness at once
+  (the player still lies down) and counts it as "down": 25 s and 55 s down in the middle of the fight, no game over;
+  a friend next to you gets you up (auto revive and getUp both checked); alone for 60 s -> the normal "you died".
+  Before, a player who stayed down 60 s lay unconscious forever instead of dying.
+- **Fix: enemies' battle cries counted as a conversation:** "X talks to: <bandit>" notices and the bandits' dialogue
+  locked in the middle of a fight (10 in 18 s). Now no conversation during combat, and one has to last 2 s before it
+  counts. Next fight: none.
+- **Fix: a killed enemy lay in a different place in each game** (4.7 m apart; 9 m in a staged test). When the owner's
+  game reports the death, the body is put where it fell there: 0.4 m; 0.2-1.4 m for all 4 bodies of a fight.
+- **Friend's jumps:** the figure now lands with the game's own falling / landing animation (before it kept walking in
+  the air). The take-off is not shown yet.
+- **Fix: getting off a horse:** the figure's dismount animation is no longer cut (the mod took the body over in the
+  middle of it: 3-12 dropped animation starts per dismount, 0 now).
+- Checked: a friend's hits on an enemy count in the host's game (-20 -> 80 on both; with 3 and 4 players 90 -> 80 ->
+  70), the enemy's health follows the host's, deaths sync.
+- Not yet (0.1.16): every game still runs its own fight (the same bandit can stand in different places and fight a
+  different player in each game), enemies never pick the friend's figure, each game has its own loot on a body.
+
 ## 0.1.14 (15 Dec 2026)
 - **Fix: a friend's figure slowly turning round while standing** (player report on 0.1.12, open in 0.1.13). The game's
   animation system (Mannequin) kept the figure in its "turn on the spot" state and restarted the idle-turn blendspace

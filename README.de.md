@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
 
-> **Beta (v0.1.14) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
+> **Beta (v0.1.15) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
 > schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer
 > Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt,
 > Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind.
@@ -54,6 +54,7 @@ Bogenschießen: an einem Schießstand (Zikmunds Lager, Bylany bei Kuttenberg, ..
 Gespräche: Während ein Spieler mit einem NPC spricht, sehen es die anderen und können dasselbe Gespräch nicht beginnen.
 Antworten im Gespräch: Partner im Umkreis von 30 m stimmen über die Antwort ab (**F7**, wer spricht, kann auch **1-9** drücken); die meisten Stimmen gewinnen. Neben jeder Antwort steht, wer sie gewählt hat.
 Bewusstlose NPCs: Ein NPC, der im Spiel eines Freundes bewusstlos geschlagen wurde, liegt auch bei dir bewusstlos und steht mit ihm wieder auf; schlägst du einen NPC neben einem Freund bewusstlos, geht er auch in dessen Spiel zu Boden.
+Kämpfe: Treffer eines Freundes gegen einen Gegner zählen im Spiel aller, und ein von einem Spieler getöteter Gegner fällt auf jedem Bildschirm an derselben Stelle tot um. Niedergeschlagen: Du liegst 60 s am Boden, und ein Freund neben dir hilft dir auf (das Spiel endet nicht mehr mit „getötet, während du bewusstlos warst“). Noch nicht geteilt: Jedes Spiel führt seinen eigenen Kampf, Gegner können also an verschiedenen Stellen stehen und auf deinem Bildschirm nur dich angreifen, und jeder findet an einer Leiche seine eigene Beute.
 
 Chat: **Y** drücken, tippen, **Enter** sendet, **Esc** bricht ab.
 
