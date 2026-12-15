@@ -1,5 +1,26 @@
 # Changelog
 
+## 0.1.14 (15 Dec 2026)
+- **Fix: a friend's figure slowly turning round while standing** (player report on 0.1.12, open in 0.1.13). The game's
+  animation system (Mannequin) kept the figure in its "turn on the spot" state and restarted the idle-turn blendspace
+  on its body layer every ~2 s; the blendspace's root motion turned the body ~0.9 degrees a frame, and while it ran
+  the character never took the yaw the mod set. Now the figure's body animations belong to the mod while it is on foot
+  (CoopNative.animOwn: the engine's layer-0 starts and layer 0-2 stops on that skeleton are dropped), so it faces the
+  friend's direction. Measured in Kutna Hora, 90 s, both game copies: the friend's figure turned 21-35 deg/s (net up
+  to 1800 deg) with 0.1.13, 2.1-2.2 deg/s idle sway with net 0-5 deg now, at 2, 3 and 4 players; a 60 s yaw log on every
+  screen: 0 frames more than 5 degrees off the friend's yaw. Turning (+90 / -135 degrees), walking and running sync as
+  before. Not owned while riding or getting off a horse (those animations stay the game's).
+- **The idle is the game's real one** (`relaxed_idle_both`, the clip the game's own idle plays): "relaxed_idle" is no
+  clip (length 0) - what was seen was the turn blendspace. The Mannequin's restarts also stopped the combat legs layer
+  every 2 s; no more.
+- **Rejoin without rebuilding the figure:** the look (always the local player's) is copied once per pooled figure, not
+  on every rejoin, and a freshly copied figure is left alone (position only) for 1.5 s. The two game crashes in the
+  0.1.13 tests (Mannequin action controller, worker thread) came about a second after such a rebuild. 80 rejoins with
+  0.1.13 (80 look copies) and 80 with 0.1.14 (3 look copies per game): no crash either way.
+- NPC sync unchanged; re-measured with 2 players (per minute, 0.1.13 -> 0.1.14): host jumps 72.9 -> 2.0, client jumps
+  158 -> 42.6 (second run 26.5), client corrections 75 -> 31, in sight 1.3 -> 0 (host) / 1.3 -> 2.0 (client, 3 events
+  vs 2; second run 0).
+
 ## 0.1.13 (15 Dec 2026)
 - **Fix: NPCs teleporting, resetting and changing animations with friends nearby** (player report on 0.1.12). Every NPC
   belonged to the game of the nearest player, but each game judged "nearest" with its own copy of the NPC, and the
