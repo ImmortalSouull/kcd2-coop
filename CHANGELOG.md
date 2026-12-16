@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.1.19 (17 Dec 2026)
+Weapons in your friends' hands and calm enemies that fight. Tested with two real game copies (treasure hunters' camp
+near Kuttenberg, the Kuttenberg market) and with 3 and 4 players (fake friends).
+- **Bows and crossbows are visible in a friend's hands** (player report: no crossbow in the Prologue wall fight). The
+  sender's weapon kind now knows the 57 missile weapons (8 bow, 9 crossbow, 10 gun); the figure draws its ranged set
+  (the game's "draw weapon" only draws melee) and plays the loaded bow / crossbow idle and walk. 2 copies: crossbow,
+  bow, sword, sword and shield, polearm, holster all right; 3 and 4 players: crossbow / bow / sword / holster cycle
+  right on every figure.
+- **Story weapons and armour shown with a stand-in:** the game refuses quest items on an NPC, so the figure now gets a
+  non-quest item with the same model (47 items, e.g. Radzig's sword -> Henry's longsword).
+- **Gear changes swap only what changed** (no more naked figure for a moment on a weapon switch).
+- **A friend's figure can no longer die on your screen:** it gets the game's immortality effect, and a figure found
+  dead is drawn again on a new entity (before: dead for the session, enemies ignored that friend). 0 deaths in 125
+  enemy hits in the tests.
+- **Calm enemies sent at a friend fight him:** after a friend's hit the figure kept the hated faction only 6 s while
+  the enemy was still walking over, so it arrived at a figure it no longer hated and stood. The fight now stays on
+  while a sent enemy walks over (up to 45 s). Camp test with the figure 3 m away: fights 3 of 3 (first hit 10-16 s),
+  0.1.18 logic 1 of 3. 3 players: all 4 bandits fought, 2 on each figure; 4 players: 4 bandits on 2 of 3 figures.
+- Checked, no change needed: a friend calling his horse shows one horse with him on it, no ghost horse; NPC jumps in
+  sight in the Kuttenberg market 0 / min (host) and 2 / min (friend).
+- Known: a calm enemy 25 m or more from the figure is still not drawn in (0 of 3, also with the native skirmish join);
+  a torch in a friend's hand is not visible.
+
 ## 0.1.18 (15 Dec 2026)
 Loot fixes and a fairer split of enemies. Tested with two real game copies at the treasure hunters' camp near
 Kuttenberg and with 4 players (2 fake friends).
