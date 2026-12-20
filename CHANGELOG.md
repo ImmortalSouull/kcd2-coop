@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.20 (20 Dec 2026)
+Far calm enemies join a friend's fight, torches in friends' hands. Tested at the treasure hunters' camp near Kuttenberg
+with fake friends (1, 2 and 3) and two real game copies for the torch.
+- **Calm enemies far from a figure are brought over** (0.1.19 known issue): a calm NPC sent at a figure 25+ m away
+  never paths there (stimulus, combat sound, AI messages, StartFollow, skirmish join, a real hated NPC: no movement).
+  An enemy sent at a figure from farther than 6 m is now put 2.5 m from it, on its own side, facing it, only while
+  neither spot is in our view, then told again (aggro.lua A.BRING). Camp: 25 m 2 of 3, 50 m 2 of 2 fought (0.1.19:
+  0 of 3); 3 and 4 players: 10 brought, 8 fought the right figure within 8 s (1 faced it without fighting in the test
+  window, 1 put back by the game).
+- **Put back by the game -> brought again:** 3 s after a move, an enemy that is calm, alive and far from the figure
+  again is brought again, also from beyond 150 m, 3 moves at most (A.BRING_CHECK / A.BRING_TRIES; offline tests).
+- **Friend's torch shown on the figure** (world flag 1024): torch model at the left hand, flame particles, the
+  torch-holding arm clip (not on a horse); no light (the game's attachment light washed the screen white).
+- **"EF" sends calm copies at the reporting partner's figure first** (A.REPORTER, from KCD1 0.4.5).
+- Known: nothing is moved while the figure or the enemy is in our view.
+
 ## 0.1.19 (17 Dec 2026)
 Weapons in your friends' hands and calm enemies that fight. Tested with two real game copies (treasure hunters' camp
 near Kuttenberg, the Kuttenberg market) and with 3 and 4 players (fake friends).
