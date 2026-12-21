@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.27 (21 Dec 2026)
+Enemies from a camp fight on your screen too.
+- **An enemy that fights you in a friend's game now attacks you in yours.** Until now a calm camp enemy stood by the fire on your
+  screen until you struck first (tests: with 2 and 4 players: attacked in 0 of 6 tries before, in 5 of 6 now; in the sixth all four were on their way).
+  An enemy that goes for a friend can still calm down on your screen.
+
 ## 0.1.26 (21 Dec 2026)
 The co-op menu looks like the game's own, the mod speaks your language.
 - **F7 is a page of the game's own menu now:** its letters, its look, the mouse works, a scrollbar and hints at the bottom. In the
