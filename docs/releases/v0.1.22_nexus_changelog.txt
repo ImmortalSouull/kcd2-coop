@@ -1,0 +1,5 @@
+0.1.22 - torch crash fixed, please update from 0.1.21
+- Fixed: the game could freeze, fill up the memory and crash when friends had torches in their hands (only in 0.1.21).
+- A friend on horseback holds the torch up; before, it hung down into the horse's neck.
+- A friend without a torch no longer gets a torch left over from another friend who had just left.
+- Tested with 1, 2 and 3 simulated friends on one PC. Everyone needs the same mod version.

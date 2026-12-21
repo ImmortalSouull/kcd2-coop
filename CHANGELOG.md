@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.1.22 (21 Dec 2026)
+Crash fix for 0.1.21: update if you play with torches.
+- **Fixed: the game could freeze, fill all memory and crash when friends had torches in their hands** (0.1.21 only).
+  The torch light was a character attachment (SetAttachmentLight); the engine updates attachments in parallel jobs and
+  its octree list of lights could become a ring, the next query of all lights never ended (dump: COctreeNode, node type
+  3, a 3.4 GB array). The light is now a light slot of the figure (LoadLight, slot 20) moved to the hand every frame
+  from Lua. Stress test, 3 friends, torches taken away and given back 20 times a second: 0.1.21 code hung after 16 s
+  with the same call stack, 0.1.22 ran 240 s (4364 rounds) with flat memory.
+- **A friend on horseback holds the torch up** (it hung from the reins hand into the horse's neck): the game's own horse
+  arm clips; walking and running use their own arm clips too.
+- **A friend without a torch no longer gets the torch of the friend who used that figure before.**
+- tools/deploy.py stops when version.h, core.lua, mod.manifest and the built dll do not agree.
+
 ## 0.1.21 (21 Dec 2026)
 Torchlight. Tested at night at a graveyard with 1, 2 and 3 fake friends (tools/torch_test.ps1), one game copy.
 - **A friend's torch gives light on your screen** (0.1.20 known issue): the game's own torch light

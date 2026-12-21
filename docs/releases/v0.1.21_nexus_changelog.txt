@@ -1,0 +1,4 @@
+0.1.21 - your friend's torch lights the night
+- A friend's torch now gives light on your screen: the same warm light as the game's own torch, moving with your friend's hand (0.1.20 had only the flame).
+- The torch sits properly in the fist: the shaft no longer floats above the hand.
+- Tested at night with 1, 2 and 3 simulated friends on one PC. Everyone needs the same mod version.
