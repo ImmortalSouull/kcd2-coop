@@ -13,12 +13,12 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
 
-> **Beta (v0.1.22) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar,
-> cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
+> **Beta (v0.1.23) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr,
+> agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
 > compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
-> dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. Missões,
-> diálogos e saves ainda não são sincronizados, então a história ainda não pode ser jogada junto. Relatos da beta ajudam
-> muito: aperte F7 ou escreva na página do Nexus.
+> dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. As missões
+> secundárias do anfitrião podem avançar também no seu jogo (novo, desligado até você ligar no F7); a história principal
+> e os saves ainda não são compartilhados. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.
 
 ## O que vai ter
 - Até 4 jogadores. Entre por convite da Steam, um código curto de lobby ou a lista pública de lobbies, inclusive no meio da partida.
@@ -54,6 +54,7 @@ Arco e flecha: num campo de tiro (o acampamento de Zikmund, Bylany perto de Kutn
 Conversas: enquanto um jogador fala com um NPC, os outros veem e não podem iniciar o mesmo diálogo.
 Respostas nos diálogos: parceiros a até 30 m votam na resposta (**F7**; quem fala também pode apertar **1-9**); vence a maioria. Cada resposta mostra quem a escolheu.
 NPCs desacordados: um NPC nocauteado no jogo de um amigo também fica desacordado no seu e se levanta junto; se você nocautear um NPC perto de um amigo, ele cai no jogo dele também.
+Missões secundárias do anfitrião: ligue no **F7** "Host's side quests in my game" e as missões secundárias do anfitrião começam, avançam e terminam também no seu jogo, com os avisos e o diário do próprio jogo. O que você já terminou continua terminado. Seus saves continuam seus: depois disso não dá para salvar até carregar um save. Sem a opção, e na história principal, você vê avisos curtos do que o anfitrião faz.
 Lutas: os golpes de um amigo num inimigo contam no jogo de todos, um inimigo morto por um jogador cai morto no mesmo lugar em todas as telas, e um corpo tem o mesmo saque para todos. Se você for derrubado: fica fora de combate por 60 s, os golpes não te ferem mais e um amigo ao lado pode te levantar (depois, 5 s de proteção). Os inimigos agora também atacam seus amigos: numa luta eles se dividem entre todos os jogadores que estão de pé, e uma luta no jogo de um jogador começa também no dos outros. Ainda não compartilhado: o jogo de cada jogador continua rodando a sua própria luta, então os inimigos podem estar em lugares diferentes em cada tela.
 
 Chat: aperte **Y**, digite, **Enter** envia, **Esc** cancela.

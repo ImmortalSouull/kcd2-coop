@@ -13,12 +13,13 @@
 
 **Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
 
-> **Beta (v0.1.22) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen,
-> schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer
-> Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt,
-> Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind.
-> Quests, Dialoge und Spielstände werden noch nicht synchronisiert, die Geschichte ist also noch nicht gemeinsam spielbar.
-> Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.
+> **Beta (v0.1.23) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen,
+> laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und
+> Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in
+> der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo
+> eure Freunde sind. Die Nebenquests des Hosts können auch in deinem Spiel weiterlaufen (neu, aus, bis du es in F7
+> einschaltest); Hauptgeschichte und Spielstände werden noch nicht geteilt. Meldungen aus der Beta helfen sehr: drückt
+> F7 oder schreibt auf der Nexus-Seite.
 
 ## Was geplant ist
 - Bis zu 4 Spieler. Beitritt per Steam-Einladung, kurzem Lobby-Code oder öffentlicher Lobby-Liste, auch mitten im Spiel.
@@ -54,6 +55,7 @@ Bogenschießen: an einem Schießstand (Zikmunds Lager, Bylany bei Kuttenberg, ..
 Gespräche: Während ein Spieler mit einem NPC spricht, sehen es die anderen und können dasselbe Gespräch nicht beginnen.
 Antworten im Gespräch: Partner im Umkreis von 30 m stimmen über die Antwort ab (**F7**, wer spricht, kann auch **1-9** drücken); die meisten Stimmen gewinnen. Neben jeder Antwort steht, wer sie gewählt hat.
 Bewusstlose NPCs: Ein NPC, der im Spiel eines Freundes bewusstlos geschlagen wurde, liegt auch bei dir bewusstlos und steht mit ihm wieder auf; schlägst du einen NPC neben einem Freund bewusstlos, geht er auch in dessen Spiel zu Boden.
+Nebenquests des Hosts: Schalte in **F7** "Host's side quests in my game" ein, dann beginnen, laufen und enden die Nebenquests des Hosts auch in deinem Spiel, mit den Meldungen und dem Tagebuch des Spiels. Was du abgeschlossen hast, bleibt abgeschlossen. Deine Spielstände bleiben deine: Danach ist Speichern gesperrt, bis du einen Spielstand lädst. Ohne die Option und bei der Hauptgeschichte siehst du kurze Meldungen, was der Host tut.
 Kämpfe: Treffer eines Freundes gegen einen Gegner zählen im Spiel aller, ein von einem Spieler getöteter Gegner fällt auf jedem Bildschirm an derselben Stelle tot um, und eine Leiche trägt für alle dieselbe Beute. Niedergeschlagen: Du bist 60 s außer Gefecht, Treffer verletzen dich nicht mehr, und ein Freund neben dir hilft dir auf (danach 5 s Schutz). Gegner greifen jetzt auch deine Freunde an: Im Kampf verteilen sie sich auf alle Spieler, die noch stehen, und ein Kampf im Spiel eines Spielers beginnt auch bei den anderen. Noch nicht geteilt: Jedes Spiel führt weiterhin seinen eigenen Kampf, Gegner können also auf jedem Bildschirm an anderen Stellen stehen.
 
 Chat: **Y** drücken, tippen, **Enter** sendet, **Esc** bricht ab.

@@ -13,12 +13,12 @@
 
 **Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
 
-> **Beta (v0.1.22) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają,
-> skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu
-> są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie
-> i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania, dialogi i zapisy nie
-> są jeszcze synchronizowane, więc fabuły nie da się jeszcze przejść razem. Zgłoszenia z bety bardzo pomagają: F7
-> albo komentarz na stronie Nexus.
+> **Beta (v0.1.23) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają
+> się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne,
+> łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż
+> działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania poboczne gospodarza mogą toczyć się też w
+> twojej grze (nowość, wyłączone, dopóki nie włączysz w F7); główny wątek i zapisy nie są jeszcze wspólne. Zgłoszenia z
+> bety bardzo pomagają: F7 albo komentarz na stronie Nexus.
 
 ## Co będzie
 - Do 4 graczy. Dołączanie przez zaproszenie Steam, krótki kod lobby lub publiczną listę lobby, także w trakcie gry.
@@ -54,6 +54,7 @@ Perki drużynowe: gałąź „Braterstwo” rośnie tylko od wspólnej gry (walk
 Rozmowy: gdy gracz rozmawia z NPC, inni to widzą i nie mogą zacząć tej samej rozmowy.
 Odpowiedzi w rozmowach: towarzysze w promieniu 30 m głosują na odpowiedź (**F7**, rozmawiający może też nacisnąć **1-9**); wygrywa większość. Przy każdej odpowiedzi widać, kto ją wybrał.
 Ogłuszeni NPC: NPC ogłuszony w grze przyjaciela leży nieprzytomny także u ciebie i wstaje razem z nim; NPC, którego ogłuszysz przy przyjacielu, pada też w jego grze.
+Zadania poboczne gospodarza: włącz w **F7** "Host's side quests in my game", a zadania poboczne gospodarza zaczną się, potoczą i zakończą także w twojej grze, z komunikatami i dziennikiem gry. To, co już masz ukończone, zostaje ukończone. Twoje zapisy pozostają twoje: potem zapis jest zablokowany, dopóki nie wczytasz gry. Bez tej opcji, i przy głównym wątku, widzisz krótkie wiadomości o tym, co robi gospodarz.
 Walki: ciosy przyjaciela w przeciwnika liczą się w grze u wszystkich, przeciwnik zabity przez jednego gracza pada martwy w tym samym miejscu na każdym ekranie, a łup z ciała jest dla wszystkich ten sam. Powalenie: jesteś powalony przez 60 s, ciosy już cię nie ranią, a przyjaciel obok może cię podnieść (potem 5 s ochrony). Przeciwnicy atakują teraz także przyjaciół: w walce rozdzielają się na wszystkich graczy, którzy stoją na nogach, a walka w grze jednego gracza zaczyna się też u pozostałych. Jeszcze nie wspólne: gra każdego gracza nadal prowadzi własną walkę, więc przeciwnicy mogą stać w różnych miejscach na każdym ekranie.
 
 Czat: naciśnij **Y**, wpisz wiadomość, **Enter** wysyła, **Esc** anuluje.

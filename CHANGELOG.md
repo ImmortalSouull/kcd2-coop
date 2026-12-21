@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.23 (21 Dec 2026)
+Shared quests, first version. Tested with 1, 2 and 3 fake friends (tools/quest_test.ps1) and two real game copies.
+- **The host's side quests go on in a friend's game** (F7 -> "Host's side quests in my game", off by default): start, every
+  objective, end, set in the game's own quest graph, so banner, journal and quest scripts are the game's. A friend who joins
+  gets the running ones. Forward only. Main story quests and "malir" (begins with a scene) are never set.
+- **News:** what the host starts and finishes, in all notice languages, for everything that is not set in your own game.
+- **Save lock** stays after a session that put host quests into the game, until a save is loaded.
+- **A loaded save is noticed now** (saves.lua): the old check compared the player's id, which is always the same in KCD2.
+  An unsaved marker entity that a load removes is the sign. The lock and the shared meal perk (team.lua) use it.
+- Fellowship XP for a side quest done (T.questDone was there without a caller).
+- 100 side quests started one after another without a crash (tools/quest_scenes.ps1).
+
 ## 0.1.22 (21 Dec 2026)
 Crash fix for 0.1.21: update if you play with torches.
 - **Fixed: the game could freeze, fill all memory and crash when friends had torches in their hands** (0.1.21 only).

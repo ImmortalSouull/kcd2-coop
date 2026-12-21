@@ -13,12 +13,13 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: juega la historia con hasta 4 amigos.
 
-> **Beta (v0.1.22) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse,
-> montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos,
-> el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el
-> viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones, los diálogos y
-> las partidas guardadas aún no se sincronizan, así que la historia todavía no se puede jugar juntos. Los informes de la
-> beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.
+> **Beta (v0.1.23) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr,
+> agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos
+> son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos,
+> dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las
+> misiones secundarias del anfitrión pueden avanzar también en tu partida (nuevo, desactivado hasta que lo actives en
+> F7); la historia principal y las partidas guardadas aún no se comparten. Los informes de la beta ayudan mucho: pulsa
+> F7 o escribe en la página de Nexus.
 
 ## Lo que hará
 - Hasta 4 jugadores. Únete con una invitación de Steam, un código corto de sala o la lista pública de salas, también a mitad de partida.
@@ -54,6 +55,7 @@ Tiro con arco: en un campo de tiro (el campamento de Zikmund, Bylany cerca de Ku
 Conversaciones: mientras un jugador habla con un PNJ, los demás lo ven y no pueden iniciar el mismo diálogo.
 Respuestas en diálogos: los compañeros a menos de 30 m votan la respuesta (**F7**; quien habla también puede pulsar **1-9**); gana la mayoría. Junto a cada respuesta se ve quién la eligió.
 PNJ inconscientes: un PNJ noqueado en la partida de un amigo también queda inconsciente en la tuya y se levanta a la vez; si noqueas a un PNJ junto a un amigo, también cae en su partida.
+Misiones secundarias del anfitrión: activa en **F7** "Host's side quests in my game" y las misiones secundarias del anfitrión empezarán, avanzarán y terminarán también en tu partida, con los avisos y el diario del juego. Lo que ya has terminado sigue terminado. Tus partidas guardadas siguen siendo tuyas: después no se puede guardar hasta que cargues una partida. Sin la opción, y en la historia principal, ves breves avisos de lo que hace el anfitrión.
 Combates: los golpes de un amigo a un enemigo cuentan en la partida de todos, un enemigo muerto por un jugador cae muerto en el mismo sitio en todas las pantallas, y un cuerpo tiene el mismo botín para todos. Si te derriban: quedas fuera de combate 60 s, los golpes ya no te hieren y un amigo a tu lado puede levantarte (después, 5 s de protección). Los enemigos ahora también van a por tus amigos: en un combate se reparten entre todos los jugadores que siguen en pie, y un combate en la partida de un jugador empieza también en la de los demás. Aún no compartido: la partida de cada jugador sigue llevando su propio combate, así que los enemigos pueden estar en sitios distintos en cada pantalla.
 
 Chat: pulsa **Y**, escribe, **Enter** envía, **Esc** cancela.
