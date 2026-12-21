@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
 
-> **Beta (v0.1.24) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride,
+> **Beta (v0.1.25) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride,
 > fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from
 > chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings
 > and a compass show where your friends are. The host's side quests can go on in your game too (new, off until you turn
@@ -48,14 +48,14 @@ Sleep / wait (**T** or a bed): time only skips when everyone confirms; the last 
 Fast travel: partners who were next to you can press **F8** within 30 s to follow.
 Dice: stand next to a partner, **F7** → "Play dice with ..." (the game's rules, optional stake).
 Race: stand next to a partner, **F7** → "Race with ..." (on foot or on horseback, to a nearby village or a place you remembered, optional stake; the finish shows under the compass).
-Talk to a friend: walk up to a partner and press **E** at the game's own "Talk" prompt: give money or an item, play dice or race right from the conversation.
+Talk to a friend: walk up to a partner and press **E** at the game's own "Talk" prompt: give money or an item, play dice or race right from the conversation. Trade: "Trade with ..." (from the conversation or **F7**): both put things and money on offer, both agree, then they change hands.
 Team perks: a "Fellowship" branch that grows only by playing together (fights with a friend near, dice and races, helping a friend up, time together): 8 levels, a perk for each, picked in **F7** → "Fellowship". Fast travel together: a host rule in **F7** ("Fast travel: together", voted on when others are in) takes everyone within 30 m along at once.
 Archery: at a shooting range (Zikmund's camp, Bylany near Kuttenberg, ...) stand next to a partner, **F7** → "Archery with ..." (on foot or on horseback, 5 or 10 arrows, optional stake; the game's contest scoring: 5 for the centre, 2 for the inner ring, 1 for the board).
 Talking: while a player talks to an NPC, the others see it and can't start the same dialogue.
 Dialogue choices: partners within 30 m vote on the answer (**F7**, the one who talks can also press **1-9**); the most votes win. Each answer shows who picked it.
 Knocked-out NPCs: an NPC knocked out in a friend's game lies unconscious in yours too and gets up with theirs; one you knock out near a friend is knocked out in their game as well.
-Host's side quests: turn on **F7** → "Host's side quests in my game" and the side quests of the host start, advance and end in your game too, with the game's own banners and journal. What you have finished stays finished. Your saves stay your own: after that, saving is locked until you load a save. Without it, and for the main story, you see short news of what the host does.
-Fights: a friend's hits on an enemy count in everyone's game, an enemy killed by one player falls dead in the same spot on every screen, and a body holds the same loot for everyone. Knocked down: you are down for 60 s, hits no longer hurt you, and a friend next to you helps you up (then 5 s of protection). Enemies now also go for your friends: in a fight they spread over all players who are up, and a fight in one player's game starts in the others' too. Not shared yet: each player's game still runs its own fight, so enemies may stand in different places on each screen.
+Host's side quests: turn on **F7** → "Host's side quests in my game" and the side quests of the host start, advance and end in your game too, with the game's own banners and journal. What you have finished stays finished. Your saves stay your own: after that, saving is locked until you load a save. Without it, and for the main story, you see short news of what the host does. When a quest pays, the host finds "Reward share" in **F7** and can give every friend standing next to them an equal part.
+Fights: a friend's hits on an enemy count in everyone's game, an enemy killed by one player falls dead in the same spot on every screen, and a body holds the same loot for everyone. Knocked down: you are down for 60 s, hits no longer hurt you, and a friend next to you helps you up (then 5 s of protection). Enemies now also go for your friends: in a fight they spread over all players who are up, and a fight in one player's game starts in the others' too. Enemies mostly fight the same player on every screen, so they also stand in about the same place for everyone; an enemy from a camp can still calm down on one screen while it fights on another. Not shared yet: the single blows, each player's game still plays its own.
 
 Chat: press **Y**, type, **Enter** sends, **Esc** cancels.
 

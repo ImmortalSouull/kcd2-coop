@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.1.25 (21 Dec 2026)
+Fights on the same enemies, trading, quest rewards.
+- **Enemies go for the same player on every screen much more often** (tests: 75 % of the looks instead of 0-35 %). One game
+  decides, the others follow, so they also stand in about the same place for everyone. The single blows are still each game's own.
+  Known: an enemy from a camp can calm down on a friend's screen while it still fights on yours.
+- **Trading with a friend** (F7 or the conversation -> "Trade with ..."): both put things and money on offer, both agree, then
+  they change hands. A changed offer needs a new "Agree"; nothing is lost when an offer changes, somebody walks away or leaves.
+- **Reward share:** when one of the host's quests pays, F7 shows "Reward share for ...": an equal part for every friend next to
+  the host.
+- Keys and quest things can't be given away or traded: without them a quest can't go on.
+- A gift arrives only when you accepted it, and only once.
+- **Fixed: shared experience out of nothing.** When a temporary effect of one player began or ended (tiredness, a wound, a
+  potion), also in the middle of a fight, the others got hundreds of points for it. Now only real experience is shared.
+
 ## 0.1.24 (21 Dec 2026)
 Privacy of the automatic reports. Nothing changes in the game itself.
 - Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC, Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every text before it is sent.

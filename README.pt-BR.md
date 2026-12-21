@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
 
-> **Beta (v0.1.24) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr,
+> **Beta (v0.1.25) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr,
 > agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
 > compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
 > dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. As missões
@@ -48,14 +48,14 @@ Dormir / esperar (**T** ou uma cama): o tempo só avança quando todos confirmam
 Viagem rápida: parceiros que estavam ao seu lado podem apertar **F8** em até 30 s para seguir.
 Dados: fique ao lado de um parceiro, **F7** → "Jogar dados com ..." (regras do jogo, aposta opcional).
 Corrida: fique ao lado de um parceiro, **F7** → "Corrida com ..." (a pé ou a cavalo, até uma vila próxima ou um lugar que você marcou, aposta opcional; a chegada aparece sob a bússola).
-Conversar com um amigo: chegue perto de um parceiro e aperte **E** no aviso "Conversar" do jogo: direto da conversa dá para dar dinheiro ou um item, jogar dados ou apostar uma corrida.
+Conversar com um amigo: chegue perto de um parceiro e aperte **E** no aviso "Conversar" do jogo: direto da conversa dá para dar dinheiro ou um item, jogar dados ou apostar uma corrida. Troca: "Trade with ..." (na conversa ou no **F7**): os dois oferecem itens e dinheiro, os dois concordam e tudo troca de mãos.
 Vantagens de equipe: um ramo "Companheirismo" que só cresce jogando juntos (lutar com um amigo perto, dados e corridas, levantar um parceiro, tempo juntos): 8 níveis, uma vantagem por nível, escolhida em **F7** → "Fellowship". Viagem rápida juntos: uma regra do anfitrião em **F7** ("Fast travel: together", com votação se houver outros jogadores) leva junto todos a até 30 m.
 Arco e flecha: num campo de tiro (o acampamento de Zikmund, Bylany perto de Kutná Hora, ...) fique ao lado de um parceiro, **F7** → "Archery with ..." (a pé ou a cavalo, 5 ou 10 flechas, aposta opcional; pontuação do torneio do jogo: 5 no centro, 2 no anel interno, 1 no alvo).
 Conversas: enquanto um jogador fala com um NPC, os outros veem e não podem iniciar o mesmo diálogo.
 Respostas nos diálogos: parceiros a até 30 m votam na resposta (**F7**; quem fala também pode apertar **1-9**); vence a maioria. Cada resposta mostra quem a escolheu.
 NPCs desacordados: um NPC nocauteado no jogo de um amigo também fica desacordado no seu e se levanta junto; se você nocautear um NPC perto de um amigo, ele cai no jogo dele também.
-Missões secundárias do anfitrião: ligue no **F7** "Host's side quests in my game" e as missões secundárias do anfitrião começam, avançam e terminam também no seu jogo, com os avisos e o diário do próprio jogo. O que você já terminou continua terminado. Seus saves continuam seus: depois disso não dá para salvar até carregar um save. Sem a opção, e na história principal, você vê avisos curtos do que o anfitrião faz.
-Lutas: os golpes de um amigo num inimigo contam no jogo de todos, um inimigo morto por um jogador cai morto no mesmo lugar em todas as telas, e um corpo tem o mesmo saque para todos. Se você for derrubado: fica fora de combate por 60 s, os golpes não te ferem mais e um amigo ao lado pode te levantar (depois, 5 s de proteção). Os inimigos agora também atacam seus amigos: numa luta eles se dividem entre todos os jogadores que estão de pé, e uma luta no jogo de um jogador começa também no dos outros. Ainda não compartilhado: o jogo de cada jogador continua rodando a sua própria luta, então os inimigos podem estar em lugares diferentes em cada tela.
+Missões secundárias do anfitrião: ligue no **F7** "Host's side quests in my game" e as missões secundárias do anfitrião começam, avançam e terminam também no seu jogo, com os avisos e o diário do próprio jogo. O que você já terminou continua terminado. Seus saves continuam seus: depois disso não dá para salvar até carregar um save. Sem a opção, e na história principal, você vê avisos curtos do que o anfitrião faz. Quando uma missão paga, o anfitrião encontra no **F7** "Reward share" e pode dar a cada amigo ao seu lado uma parte igual.
+Lutas: os golpes de um amigo num inimigo contam no jogo de todos, um inimigo morto por um jogador cai morto no mesmo lugar em todas as telas, e um corpo tem o mesmo saque para todos. Se você for derrubado: fica fora de combate por 60 s, os golpes não te ferem mais e um amigo ao lado pode te levantar (depois, 5 s de proteção). Os inimigos agora também atacam seus amigos: numa luta eles se dividem entre todos os jogadores que estão de pé, e uma luta no jogo de um jogador começa também no dos outros. Os inimigos geralmente lutam contra o mesmo jogador em todas as telas, então ficam mais ou menos no mesmo lugar para todos; um inimigo de um acampamento ainda pode se acalmar em uma tela enquanto luta em outra. Ainda não compartilhado: os golpes em si, cada jogo mostra os seus.
 
 Chat: aperte **Y**, digite, **Enter** envia, **Esc** cancela.
 
