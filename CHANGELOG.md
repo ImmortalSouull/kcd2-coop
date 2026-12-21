@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.21 (21 Dec 2026)
+Torchlight. Tested at night at a graveyard with 1, 2 and 3 fake friends (tools/torch_test.ps1), one game copy.
+- **A friend's torch gives light on your screen** (0.1.20 known issue): the game's own torch light
+  (player.human:GetTorchLightArchetype -> Light.GetLightDesc, no shadows) on a bone attachment above the flame, so it
+  moves with the hand. The full light description is needed: the short one tried in 0.1.20 washed the screen white.
+- **The torch sits in the fist:** the shaft goes 18 cm down through the hand (it hovered above it); flame and light moved
+  down with it.
+- torchOff removes the light too, and the 1 s check puts it back when the game rebuilds the figure (checked for 1-3).
+
 ## 0.1.20 (20 Dec 2026)
 Far calm enemies join a friend's fight, torches in friends' hands. Tested at the treasure hunters' camp near Kuttenberg
 with fake friends (1, 2 and 3) and two real game copies for the torch.
