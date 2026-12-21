@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.24 (21 Dec 2026)
+Privacy of the automatic reports. Nothing changes in the game itself.
+- Nothing personal in error reports any more, checked in the whole code with made-up players: names (Windows, PC, Steam, nicknames), IP addresses, Steam and other ids, mail addresses and folder paths are taken out of every text before it is sent.
+- No memory dumps are sent, and the report server no longer works out a city from the sender's address.
+- Reports still waiting on your PC from older versions are deleted, not sent.
+- The mod's own log (co_deliverance.log) goes through the same filter, so it is safe to post.
+
 ## 0.1.23 (21 Dec 2026)
 Shared quests, first version. Tested with 1, 2 and 3 fake friends (tools/quest_test.ps1) and two real game copies.
 - **The host's side quests go on in a friend's game** (F7 -> "Host's side quests in my game", off by default): start, every
