@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
 
-> **Beta (v0.1.25) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen,
+> **Beta (v0.1.26) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen,
 > laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und
 > Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in
 > der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo
@@ -43,19 +43,19 @@ Deinstallation: `uninstall.bat`. Eure Spielstände bleiben unberührt.
 - `coop_join CODE` tritt mit dem Code bei, den der Host sieht.
 - `coop_status` · `coop_leave`.
 
-Koop-Menü: **F7** (hosten, einladen, mit Code beitreten, verlassen, Sprachchat).
+Koop-Menü: **F7** (hosten, einladen, mit Code beitreten, verlassen, Sprachchat). Menü und Meldungen folgen der Sprache des Spiels.
 Markierung: die **mittlere Maustaste** markiert für alle, worauf ihr schaut. Weit entfernte Partner erscheinen unter dem Kompass.
 Schlafen / Warten (**T** oder ein Bett): die Zeit springt erst, wenn alle bestätigen; wer zuletzt bestätigt, startet es für alle.
 Schnellreise: Partner, die neben euch standen, können innerhalb von 30 s **F8** drücken, um zu folgen.
 Würfel: stellt euch neben einen Partner, **F7** → „Würfeln mit ...“ (Regeln des Spiels, Einsatz optional).
 Rennen: stellt euch neben einen Partner, **F7** → „Rennen mit ...“ (zu Fuß oder zu Pferd, zu einem nahen Dorf oder einem gemerkten Ort, Einsatz optional; das Ziel steht unter dem Kompass).
-Mit Freunden reden: geht zu einem Partner und drückt **E** beim „Reden“-Hinweis des Spiels: direkt aus dem Gespräch Geld oder Gegenstände geben, würfeln oder ein Rennen starten. Tauschen: "Trade with ..." (aus dem Gespräch oder in **F7**): Beide bieten Gegenstände und Geld an, beide stimmen zu, dann wechselt alles den Besitzer.
-Team-Perks: ein Zweig „Kameradschaft“, der nur durch gemeinsames Spielen wächst (Kämpfe mit einem Freund in der Nähe, Würfeln und Rennen, einem Partner aufhelfen, gemeinsame Zeit): 8 Stufen, je ein Perk, gewählt unter **F7** → „Fellowship“. Gemeinsame Schnellreise: eine Host-Regel in **F7** („Fast travel: together“, mit anderen Spielern per Abstimmung) nimmt alle im Umkreis von 30 m sofort mit.
-Bogenschießen: an einem Schießstand (Zikmunds Lager, Bylany bei Kuttenberg, ...) stellt euch neben einen Partner, **F7** → „Archery with ...“ (zu Fuß oder zu Pferd, 5 oder 10 Pfeile, Einsatz optional; Wertung wie beim Wettbewerb des Spiels: 5 für die Mitte, 2 für den inneren Ring, 1 für die Scheibe).
+Mit Freunden reden: geht zu einem Partner und drückt **E** beim „Reden“-Hinweis des Spiels: direkt aus dem Gespräch Geld oder Gegenstände geben, würfeln oder ein Rennen starten. Tauschen: "Tausch mit ..." (aus dem Gespräch oder in **F7**): Beide bieten Gegenstände und Geld an, beide stimmen zu, dann wechselt alles den Besitzer.
+Team-Perks: ein Zweig „Kameradschaft“, der nur durch gemeinsames Spielen wächst (Kämpfe mit einem Freund in der Nähe, Würfeln und Rennen, einem Partner aufhelfen, gemeinsame Zeit): 8 Stufen, je ein Perk, gewählt unter **F7** → „Kameradschaft“. Gemeinsame Schnellreise: eine Host-Regel in **F7** („Schnellreise: gemeinsam“, mit anderen Spielern per Abstimmung) nimmt alle im Umkreis von 30 m sofort mit.
+Bogenschießen: an einem Schießstand (Zikmunds Lager, Bylany bei Kuttenberg, ...) stellt euch neben einen Partner, **F7** → „Bogenschießen mit ...“ (zu Fuß oder zu Pferd, 5 oder 10 Pfeile, Einsatz optional; Wertung wie beim Wettbewerb des Spiels: 5 für die Mitte, 2 für den inneren Ring, 1 für die Scheibe).
 Gespräche: Während ein Spieler mit einem NPC spricht, sehen es die anderen und können dasselbe Gespräch nicht beginnen.
 Antworten im Gespräch: Partner im Umkreis von 30 m stimmen über die Antwort ab (**F7**, wer spricht, kann auch **1-9** drücken); die meisten Stimmen gewinnen. Neben jeder Antwort steht, wer sie gewählt hat.
 Bewusstlose NPCs: Ein NPC, der im Spiel eines Freundes bewusstlos geschlagen wurde, liegt auch bei dir bewusstlos und steht mit ihm wieder auf; schlägst du einen NPC neben einem Freund bewusstlos, geht er auch in dessen Spiel zu Boden.
-Nebenquests des Hosts: Schalte in **F7** "Host's side quests in my game" ein, dann beginnen, laufen und enden die Nebenquests des Hosts auch in deinem Spiel, mit den Meldungen und dem Tagebuch des Spiels. Was du abgeschlossen hast, bleibt abgeschlossen. Deine Spielstände bleiben deine: Danach ist Speichern gesperrt, bis du einen Spielstand lädst. Ohne die Option und bei der Hauptgeschichte siehst du kurze Meldungen, was der Host tut. Bringt eine Quest Geld, findet der Host in **F7** "Reward share" und kann jedem Freund, der neben ihm steht, einen gleichen Teil geben.
+Nebenquests des Hosts: Schalte in **F7** "Nebenquests des Hosts bei mir" ein, dann beginnen, laufen und enden die Nebenquests des Hosts auch in deinem Spiel, mit den Meldungen und dem Tagebuch des Spiels. Was du abgeschlossen hast, bleibt abgeschlossen. Deine Spielstände bleiben deine: Danach ist Speichern gesperrt, bis du einen Spielstand lädst. Ohne die Option und bei der Hauptgeschichte siehst du kurze Meldungen, was der Host tut. Bringt eine Quest Geld, findet der Host in **F7** "Anteil für ..." und kann jedem Freund, der neben ihm steht, einen gleichen Teil geben.
 Kämpfe: Treffer eines Freundes gegen einen Gegner zählen im Spiel aller, ein von einem Spieler getöteter Gegner fällt auf jedem Bildschirm an derselben Stelle tot um, und eine Leiche trägt für alle dieselbe Beute. Niedergeschlagen: Du bist 60 s außer Gefecht, Treffer verletzen dich nicht mehr, und ein Freund neben dir hilft dir auf (danach 5 s Schutz). Gegner greifen jetzt auch deine Freunde an: Im Kampf verteilen sie sich auf alle Spieler, die noch stehen, und ein Kampf im Spiel eines Spielers beginnt auch bei den anderen. Gegner kämpfen meist auf allen Bildschirmen gegen denselben Spieler und stehen deshalb bei allen ungefähr an derselben Stelle; ein Gegner aus einem Lager kann sich noch auf einem Bildschirm beruhigen, während er auf einem anderen kämpft. Noch nicht geteilt: die einzelnen Hiebe, jedes Spiel zeigt seine eigenen.
 
 Chat: **Y** drücken, tippen, **Enter** sendet, **Esc** bricht ab.

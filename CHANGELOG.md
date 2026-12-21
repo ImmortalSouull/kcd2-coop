@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.26 (21 Dec 2026)
+The co-op menu looks like the game's own, the mod speaks your language.
+- **F7 is a page of the game's own menu now:** its letters, its look, the mouse works, a scrollbar and hints at the bottom. In the
+  pause menu it is still the old small text (the game needs its menu there itself).
+- **Seven languages:** the menu and the notices follow the game's language: English, Russian, Polish, German, Spanish, Brazilian
+  Portuguese, Simplified Chinese; the menu also in Czech. New notices: Spanish, Portuguese, Chinese.
+- **A friend in a cutscene:** the others are told, the menu says so, the "away" rule does not count that time, hits of friends do no
+  harm, a running race, archery match or dice game is called off and the stakes go back. Not seen with a real cutscene yet.
+- Fixed: two votes or duels started at the same moment on two PCs could get the same number.
+
 ## 0.1.25 (21 Dec 2026)
 Fights on the same enemies, trading, quest rewards.
 - **Enemies go for the same player on every screen much more often** (tests: 75 % of the looks instead of 0-35 %). One game
