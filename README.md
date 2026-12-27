@@ -11,7 +11,7 @@
 
 **English** · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
-**Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: play the story with up to 4 friends.
+**Kingdom Come Co-Deliverance 2** — co-op for **Kingdom Come: Deliverance II**: explore Bohemia together, up to 4 players. **The main story is not shared yet:** everyone plays it in their own game.
 
 > **Beta (v0.1.27) — expect bugs.** Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride,
 > fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from
@@ -20,14 +20,22 @@
 > it on in F7); the main story and saves are not shared yet. Reports from the beta help a lot: press F7 or write on the
 > Nexus page.
 
-## What it will do
-- Up to 4 players. Join through a Steam invite, a short lobby code, or the public lobby list, also in the middle of a game.
-- Play as a copy of Henry, your own character, or a story companion.
-- The whole story together: dialogue choices by vote, cutscenes with a "wait for everyone" timer.
-- Host migration: if the host leaves, another player takes over.
+## What works now
+- Up to 4 players. Join through a Steam invite or a short lobby code, also in the middle of a game.
+- One world around you: NPCs, animals, enemies and loot are shared with the friends next to you.
+- The host's side quests can go on in your game too (off until you turn it on in F7).
+- Dialogue choices by vote with the friends standing near.
+- If the host leaves, another player takes over.
 - Realistic HUD: no health bars over friends, names only up close.
-- Fair play: items and money that appear from nowhere are checked.
-- A separate co-op save slot: your single-player saves are never touched.
+- Your own saves are safe: you can't save while you are in a friend's game. To keep what you did there, leave the session first, then save. This doesn't work with the host's side quests turned on: then saving stays locked until you load a save.
+
+## Not there yet, planned
+- A shared main story. Until then every player does the main quests in their own game; you see short news of what the host does.
+- Cutscenes together, with a "wait for everyone" timer.
+- Your own character or a story companion instead of a copy of Henry.
+- A list of public games to pick from.
+- A separate co-op save slot.
+- A check of items and money that appear from nowhere.
 
 ## Install
 1. Download the latest release and unzip it anywhere.

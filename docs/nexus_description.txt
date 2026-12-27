@@ -1,16 +1,26 @@
-[b]Kingdom Come Co-Deliverance 2[/b] — co-op for [b]Kingdom Come: Deliverance II[/b]: play the story with up to 4 friends.
+[b]Kingdom Come Co-Deliverance 2[/b] — co-op for [b]Kingdom Come: Deliverance II[/b]: explore Bohemia together, up to 4 players. [b]The main story is not shared yet:[/b] everyone plays it in their own game.
 
 [color=#9a948e][b]Beta (v0.1.27) — expect bugs.[/b] Explore Bohemia together: up to 4 players see each other walk, run, crouch, ride, fight (attacks and blocks are mirrored) and wear their own clothes. NPCs and animals around you are shared, loot from chests and bodies can be shared, XP is split with friends nearby, sleep/wait and fast travel work as a group, pings and a compass show where your friends are. The host's side quests can go on in your game too (new, off until you turn it on in F7); the main story and saves are not shared yet. Reports from the beta help a lot: press F7 or write on the Nexus page.[/color]
 
-[size=4][b][color=#c0473a]What it will do[/color][/b][/size]
+[size=4][b][color=#c0473a]What works now[/color][/b][/size]
 [list]
-[*]Up to 4 players. Join through a Steam invite, a short lobby code, or the public lobby list, also in the middle of a game.
-[*]Play as a copy of Henry, your own character, or a story companion.
-[*]The whole story together: dialogue choices by vote, cutscenes with a "wait for everyone" timer.
-[*]Host migration: if the host leaves, another player takes over.
+[*]Up to 4 players. Join through a Steam invite or a short lobby code, also in the middle of a game.
+[*]One world around you: NPCs, animals, enemies and loot are shared with the friends next to you.
+[*]The host's side quests can go on in your game too (off until you turn it on in F7).
+[*]Dialogue choices by vote with the friends standing near.
+[*]If the host leaves, another player takes over.
 [*]Realistic HUD: no health bars over friends, names only up close.
-[*]Fair play: items and money that appear from nowhere are checked.
-[*]A separate co-op save slot: your single-player saves are never touched.
+[*]Your own saves are safe: you can't save while you are in a friend's game. To keep what you did there, leave the session first, then save. This doesn't work with the host's side quests turned on: then saving stays locked until you load a save.
+[/list]
+
+[size=4][b][color=#c0473a]Not there yet, planned[/color][/b][/size]
+[list]
+[*]A shared main story. Until then every player does the main quests in their own game; you see short news of what the host does.
+[*]Cutscenes together, with a "wait for everyone" timer.
+[*]Your own character or a story companion instead of a copy of Henry.
+[*]A list of public games to pick from.
+[*]A separate co-op save slot.
+[*]A check of items and money that appear from nowhere.
 [/list]
 
 [size=4][b][color=#c0473a]Install[/color][/b][/size]
@@ -48,19 +58,29 @@ Kingdom Come: Deliverance II on Steam (game version 1.5.6). Everyone needs the s
 © 2026 ImmortalSouull. All rights reserved — this mod is [b]not open source[/b]. It is published only here on GitHub and on [url=https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073]Nexus Mods[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission — Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/kcd2-coop/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
-[b]Kingdom Come Co-Deliverance 2[/b] — кооператив для [b]Kingdom Come: Deliverance II[/b]: проходите сюжет вместе, до 4 игроков.
+[b]Kingdom Come Co-Deliverance 2[/b] — кооператив для [b]Kingdom Come: Deliverance II[/b]: исследуйте Богемию вместе, до 4 игроков. [b]Основной сюжет пока не общий:[/b] каждый проходит его в своей игре.
 
 [color=#9a948e][b]Бета (v0.1.27) — возможны баги.[/b] Исследуйте Богемию вместе: до 4 игроков видят, как друг друга ходит, бегает, крадётся, ездит верхом, дерётся (удары и блоки повторяются) и носит свою одежду. NPC и животные рядом общие, добычу из сундуков и тел можно делить, опыт делится с друзьями рядом, сон/ожидание и быстрое перемещение — группой, метки и компас показывают, где друзья. Побочные задания хоста могут идти и в вашей игре (новое, выключено, пока не включите в F7); основной сюжет и сохранения пока не общие. Отчёты с беты очень помогают: F7 или комментарий на странице Nexus.[/color]
 
-[size=4][b][color=#c0473a]Что будет[/color][/b][/size]
+[size=4][b][color=#c0473a]Что уже работает[/color][/b][/size]
 [list]
-[*]До 4 игроков. Вход по приглашению Steam, по короткому коду лобби или через список публичных лобби, в том числе посреди игры.
-[*]Играть можно за копию Генри, за своего персонажа или за сюжетного компаньона.
-[*]Весь сюжет вместе: реплики выбираются голосованием, перед катсценами таймер ожидания остальных.
-[*]Смена хоста: если хост вышел, его место занимает другой игрок.
+[*]До 4 игроков. Вход по приглашению Steam или по короткому коду лобби, в том числе посреди игры.
+[*]Один мир вокруг вас: NPC, животные, враги и добыча общие с друзьями рядом.
+[*]Побочные задания хоста могут идти и в вашей игре (выключено, пока не включите в F7).
+[*]Реплики в диалогах выбираются голосованием с друзьями, которые стоят рядом.
+[*]Если хост вышел, его место занимает другой игрок.
 [*]Реалистичный HUD: никаких полосок здоровья над друзьями, имена видны только вблизи.
-[*]Честная игра: предметы и деньги «из ниоткуда» проверяются.
-[*]Отдельный слот кооп-сохранения: ваши одиночные сохранения не трогаются.
+[*]Ваши сохранения в безопасности: пока вы в игре друга, сохраняться нельзя. Чтобы не потерять сделанное там, сначала выйдите из сессии, потом сохранитесь. С включёнными побочными заданиями хоста так не выйдет: сохранение останется закрытым, пока вы не загрузите сохранение.
+[/list]
+
+[size=4][b][color=#c0473a]Чего ещё нет, но планируется[/color][/b][/size]
+[list]
+[*]Общий основной сюжет. Пока каждый выполняет сюжетные задания в своей игре, а о том, что делает хост, приходят короткие новости.
+[*]Катсцены вместе, с таймером ожидания остальных.
+[*]Свой персонаж или сюжетный компаньон вместо копии Генри.
+[*]Список публичных игр, из которого можно выбрать.
+[*]Отдельный слот кооп-сохранения.
+[*]Проверка предметов и денег «из ниоткуда».
 [/list]
 
 [size=4][b][color=#c0473a]Установка[/color][/b][/size]
@@ -99,19 +119,29 @@ Kingdom Come: Deliverance II в Steam (версия игры 1.5.6). У всех
 [/spoiler]
 
 [spoiler=Polski]
-[b]Kingdom Come Co-Deliverance 2[/b] — kooperacja w [b]Kingdom Come: Deliverance II[/b]: przejdźcie fabułę razem, do 4 graczy.
+[b]Kingdom Come Co-Deliverance 2[/b] — kooperacja w [b]Kingdom Come: Deliverance II[/b]: zwiedzajcie Czechy razem, do 4 graczy. [b]Główny wątek nie jest jeszcze wspólny:[/b] każdy przechodzi go w swojej grze.
 
 [color=#9a948e][b]Beta (v0.1.27) — możliwe błędy.[/b] Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne, łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania poboczne gospodarza mogą toczyć się też w twojej grze (nowość, wyłączone, dopóki nie włączysz w F7); główny wątek i zapisy nie są jeszcze wspólne. Zgłoszenia z bety bardzo pomagają: F7 albo komentarz na stronie Nexus.[/color]
 
-[size=4][b][color=#c0473a]Co będzie[/color][/b][/size]
+[size=4][b][color=#c0473a]Co już działa[/color][/b][/size]
 [list]
-[*]Do 4 graczy. Dołączanie przez zaproszenie Steam, krótki kod lobby lub publiczną listę lobby, także w trakcie gry.
-[*]Gra jako kopia Henryka, własna postać albo towarzysz z fabuły.
-[*]Cała fabuła razem: wybory w dialogach przez głosowanie, przed przerywnikami odliczanie na pozostałych graczy.
-[*]Migracja hosta: gdy host wyjdzie, jego rolę przejmuje inny gracz.
+[*]Do 4 graczy. Dołączanie przez zaproszenie Steam lub krótki kod lobby, także w trakcie gry.
+[*]Jeden świat wokół was: NPC, zwierzęta, wrogowie i łup są wspólne z przyjaciółmi obok.
+[*]Zadania poboczne gospodarza mogą toczyć się też w twojej grze (wyłączone, dopóki nie włączysz w F7).
+[*]Wybory w dialogach przez głosowanie z przyjaciółmi, którzy stoją obok.
+[*]Gdy host wyjdzie, jego rolę przejmuje inny gracz.
 [*]Realistyczny HUD: bez pasków zdrowia nad przyjaciółmi, imiona widoczne tylko z bliska.
-[*]Uczciwa gra: przedmioty i pieniądze „znikąd” są sprawdzane.
-[*]Osobny slot zapisu kooperacji: zapisy z gry solo pozostają nietknięte.
+[*]Twoje zapisy są bezpieczne: w grze przyjaciela nie można zapisywać. Żeby zachować to, co tam zrobisz, najpierw wyjdź z sesji, potem zapisz grę. Z włączonymi zadaniami pobocznymi gospodarza to nie zadziała: zapis pozostaje zablokowany, dopóki nie wczytasz zapisu.
+[/list]
+
+[size=4][b][color=#c0473a]Czego jeszcze nie ma, ale jest w planach[/color][/b][/size]
+[list]
+[*]Wspólny główny wątek. Na razie każdy robi zadania główne w swojej grze, a o tym, co robi gospodarz, dostajesz krótkie wiadomości.
+[*]Wspólne przerywniki z odliczaniem na pozostałych graczy.
+[*]Własna postać albo towarzysz z fabuły zamiast kopii Henryka.
+[*]Lista publicznych gier do wyboru.
+[*]Osobny slot zapisu kooperacji.
+[*]Sprawdzanie przedmiotów i pieniędzy „znikąd”.
 [/list]
 
 [size=4][b][color=#c0473a]Instalacja[/color][/b][/size]
@@ -150,19 +180,29 @@ Kingdom Come: Deliverance II na Steam (wersja gry 1.5.6). Wszyscy gracze muszą 
 [/spoiler]
 
 [spoiler=Deutsch]
-[b]Kingdom Come Co-Deliverance 2[/b] — Koop für [b]Kingdom Come: Deliverance II[/b]: spielt die Geschichte mit bis zu 4 Freunden.
+[b]Kingdom Come Co-Deliverance 2[/b] — Koop für [b]Kingdom Come: Deliverance II[/b]: erkundet Böhmen gemeinsam, bis zu 4 Spieler. [b]Die Hauptgeschichte wird noch nicht geteilt:[/b] jeder spielt sie in seinem eigenen Spiel.
 
 [color=#9a948e][b]Beta (v0.1.27) — mit Fehlern ist zu rechnen.[/b] Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen, laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und Tiere in eurer Nähe sind gemeinsam, Beute aus Truhen und Leichen kann geteilt werden, Erfahrung wird mit Freunden in der Nähe geteilt, Schlafen/Warten und Schnellreise funktionieren als Gruppe, Markierungen und der Kompass zeigen, wo eure Freunde sind. Die Nebenquests des Hosts können auch in deinem Spiel weiterlaufen (neu, aus, bis du es in F7 einschaltest); Hauptgeschichte und Spielstände werden noch nicht geteilt. Meldungen aus der Beta helfen sehr: drückt F7 oder schreibt auf der Nexus-Seite.[/color]
 
-[size=4][b][color=#c0473a]Was geplant ist[/color][/b][/size]
+[size=4][b][color=#c0473a]Was schon funktioniert[/color][/b][/size]
 [list]
-[*]Bis zu 4 Spieler. Beitritt per Steam-Einladung, kurzem Lobby-Code oder öffentlicher Lobby-Liste, auch mitten im Spiel.
-[*]Spielt als Kopie von Henry, als eigener Charakter oder als Begleiter aus der Geschichte.
-[*]Die ganze Geschichte gemeinsam: Dialogentscheidungen per Abstimmung, Zwischensequenzen mit „auf alle warten“-Timer.
-[*]Host-Wechsel: verlässt der Host das Spiel, übernimmt ein anderer Spieler.
+[*]Bis zu 4 Spieler. Beitritt per Steam-Einladung oder kurzem Lobby-Code, auch mitten im Spiel.
+[*]Eine Welt um euch herum: NPCs, Tiere, Gegner und Beute teilt ihr mit den Freunden in eurer Nähe.
+[*]Die Nebenquests des Hosts können auch in deinem Spiel weiterlaufen (aus, bis du es in F7 einschaltest).
+[*]Dialogentscheidungen per Abstimmung mit den Freunden, die in der Nähe stehen.
+[*]Verlässt der Host das Spiel, übernimmt ein anderer Spieler.
 [*]Realistisches HUD: keine Lebensbalken über Freunden, Namen nur aus der Nähe.
-[*]Faires Spiel: Gegenstände und Geld, die aus dem Nichts auftauchen, werden geprüft.
-[*]Ein eigener Koop-Speicherplatz: eure Einzelspieler-Spielstände werden nie angerührt.
+[*]Deine Spielstände sind sicher: Im Spiel eines Freundes kannst du nicht speichern. Um zu behalten, was du dort getan hast, verlasse erst die Sitzung und speichere dann. Mit eingeschalteten Nebenquests des Hosts geht das nicht: Dann bleibt das Speichern gesperrt, bis du einen Spielstand lädst.
+[/list]
+
+[size=4][b][color=#c0473a]Was noch fehlt, aber geplant ist[/color][/b][/size]
+[list]
+[*]Eine gemeinsame Hauptgeschichte. Bis dahin erledigt jeder die Hauptquests in seinem eigenen Spiel; was der Host tut, siehst du als kurze Nachricht.
+[*]Gemeinsame Zwischensequenzen mit „auf alle warten“-Timer.
+[*]Ein eigener Charakter oder ein Begleiter aus der Geschichte statt einer Kopie von Henry.
+[*]Eine Liste öffentlicher Spiele zum Auswählen.
+[*]Ein eigener Koop-Speicherplatz.
+[*]Eine Prüfung von Gegenständen und Geld, die aus dem Nichts auftauchen.
 [/list]
 
 [size=4][b][color=#c0473a]Installation[/color][/b][/size]
@@ -201,19 +241,29 @@ Kingdom Come: Deliverance II auf Steam (Spielversion 1.5.6). Alle brauchen diese
 [/spoiler]
 
 [spoiler=Español]
-[b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: juega la historia con hasta 4 amigos.
+[b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: explorad Bohemia juntos, hasta 4 jugadores. [b]La historia principal aún no se comparte:[/b] cada uno la juega en su propia partida.
 
 [color=#9a948e][b]Beta (v0.1.27) — puede haber errores.[/b] Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr, agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos, dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las misiones secundarias del anfitrión pueden avanzar también en tu partida (nuevo, desactivado hasta que lo actives en F7); la historia principal y las partidas guardadas aún no se comparten. Los informes de la beta ayudan mucho: pulsa F7 o escribe en la página de Nexus.[/color]
 
-[size=4][b][color=#c0473a]Lo que hará[/color][/b][/size]
+[size=4][b][color=#c0473a]Lo que ya funciona[/color][/b][/size]
 [list]
-[*]Hasta 4 jugadores. Únete con una invitación de Steam, un código corto de sala o la lista pública de salas, también a mitad de partida.
-[*]Juega como una copia de Henry, con tu propio personaje o como un compañero de la historia.
-[*]Toda la historia juntos: elecciones de diálogo por votación, escenas con un temporizador de «esperar a todos».
-[*]Migración de anfitrión: si el anfitrión se va, otro jugador toma el relevo.
+[*]Hasta 4 jugadores. Únete con una invitación de Steam o un código corto de sala, también a mitad de partida.
+[*]Un mismo mundo a vuestro alrededor: los PNJ, los animales, los enemigos y el botín se comparten con los amigos cercanos.
+[*]Las misiones secundarias del anfitrión pueden avanzar también en tu partida (desactivado hasta que lo actives en F7).
+[*]Elecciones de diálogo por votación con los amigos que están cerca.
+[*]Si el anfitrión se va, otro jugador toma el relevo.
 [*]HUD realista: sin barras de vida sobre los amigos, nombres solo de cerca.
-[*]Juego limpio: se comprueban los objetos y el dinero que aparecen de la nada.
-[*]Una ranura de guardado cooperativa aparte: tus partidas de un jugador nunca se tocan.
+[*]Tus partidas guardadas están a salvo: no puedes guardar mientras estás en la partida de un amigo. Para conservar lo que hiciste allí, sal primero de la sesión y luego guarda. Con las misiones secundarias del anfitrión activadas esto no funciona: el guardado sigue bloqueado hasta que cargues una partida.
+[/list]
+
+[size=4][b][color=#c0473a]Lo que aún falta, pero está planeado[/color][/b][/size]
+[list]
+[*]Una historia principal compartida. Hasta entonces, cada jugador hace las misiones principales en su propia partida y ve avisos breves de lo que hace el anfitrión.
+[*]Escenas juntos, con un temporizador de «esperar a todos».
+[*]Tu propio personaje o un compañero de la historia en lugar de una copia de Henry.
+[*]Una lista de partidas públicas para elegir.
+[*]Una ranura de guardado cooperativa aparte.
+[*]Una comprobación de los objetos y el dinero que aparecen de la nada.
 [/list]
 
 [size=4][b][color=#c0473a]Instalación[/color][/b][/size]
@@ -252,19 +302,29 @@ Kingdom Come: Deliverance II en Steam (versión del juego 1.5.6). Todos necesita
 [/spoiler]
 
 [spoiler=Português (BR)]
-[b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: jogue a história com até 4 amigos.
+[b]Kingdom Come Co-Deliverance 2[/b] — cooperativo para [b]Kingdom Come: Deliverance II[/b]: explorem a Boêmia juntos, até 4 jogadores. [b]A história principal ainda não é compartilhada:[/b] cada um joga no seu próprio jogo.
 
 [color=#9a948e][b]Beta (v0.1.27) — pode ter bugs.[/b] Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr, agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos, dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. As missões secundárias do anfitrião podem avançar também no seu jogo (novo, desligado até você ligar no F7); a história principal e os saves ainda não são compartilhados. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.[/color]
 
-[size=4][b][color=#c0473a]O que vai ter[/color][/b][/size]
+[size=4][b][color=#c0473a]O que já funciona[/color][/b][/size]
 [list]
-[*]Até 4 jogadores. Entre por convite da Steam, um código curto de lobby ou a lista pública de lobbies, inclusive no meio da partida.
-[*]Jogue como uma cópia do Henry, com seu próprio personagem ou como um companheiro da história.
-[*]A história inteira juntos: escolhas de diálogo por votação, cenas com um cronômetro de "esperar todos".
-[*]Migração de host: se o host sair, outro jogador assume.
+[*]Até 4 jogadores. Entre por convite da Steam ou por um código curto de lobby, inclusive no meio da partida.
+[*]Um só mundo ao redor de vocês: NPCs, animais, inimigos e saque são compartilhados com os amigos por perto.
+[*]As missões secundárias do anfitrião podem avançar também no seu jogo (desligado até você ligar no F7).
+[*]Escolhas de diálogo por votação com os amigos que estão perto.
+[*]Se o host sair, outro jogador assume.
 [*]HUD realista: sem barras de vida sobre os amigos, nomes só de perto.
-[*]Jogo justo: itens e dinheiro que aparecem do nada são verificados.
-[*]Um espaço de save cooperativo separado: seus saves de um jogador nunca são tocados.
+[*]Seus saves estão seguros: não dá para salvar enquanto você está no jogo de um amigo. Para manter o que fez lá, saia primeiro da sessão e depois salve. Com as missões secundárias do anfitrião ligadas isso não funciona: salvar continua bloqueado até você carregar um save.
+[/list]
+
+[size=4][b][color=#c0473a]O que ainda falta, mas está planejado[/color][/b][/size]
+[list]
+[*]Uma história principal compartilhada. Até lá, cada jogador faz as missões principais no seu próprio jogo e vê avisos curtos do que o anfitrião faz.
+[*]Cenas juntos, com um cronômetro de "esperar todos".
+[*]Seu próprio personagem ou um companheiro da história em vez de uma cópia do Henry.
+[*]Uma lista de jogos públicos para escolher.
+[*]Um espaço de save cooperativo separado.
+[*]Uma verificação de itens e dinheiro que aparecem do nada.
 [/list]
 
 [size=4][b][color=#c0473a]Instalação[/color][/b][/size]
@@ -303,19 +363,29 @@ Kingdom Come: Deliverance II na Steam (versão do jogo 1.5.6). Todos precisam da
 [/spoiler]
 
 [spoiler=简体中文]
-[b]Kingdom Come Co-Deliverance 2[/b] — [b]《天国：拯救2》[/b]的合作模组：与最多 4 位好友一起游玩剧情。
+[b]Kingdom Come Co-Deliverance 2[/b] — [b]《天国：拯救2》[/b]的合作模组：最多 4 名玩家一起探索波希米亚。[b]主线剧情尚未共享：[/b]每个人在自己的游戏中推进主线。
 
 [color=#9a948e][b]测试版（v0.1.27）— 可能有 bug。[/b] 一起探索波希米亚：最多 4 名玩家能看到彼此行走、奔跑、潜行、骑马、战斗（攻击和格挡会同步）， 并穿着自己的衣服。身边的 NPC 和动物是共享的，箱子和尸体里的战利品可以共享，经验会分给附近的好友，睡觉/等待和快速旅行以小队 方式进行，标记和指南针会显示好友的位置。房主的支线任务也可以在你的游戏中推进（新功能，默认关闭，在 F7 中开启）；主线剧情和存档尚未共享。测试版的反馈非常有帮助： 按 F7 或在 Nexus 页面留言。[/color]
 
-[size=4][b][color=#c0473a]计划中的功能[/color][/b][/size]
+[size=4][b][color=#c0473a]目前可用的功能[/color][/b][/size]
 [list]
-[*]最多 4 名玩家。可通过 Steam 邀请、简短的房间代码或公开房间列表加入，游戏中途也可以。
-[*]以 Henry 的副本、你自己的角色或剧情中的同伴身份游玩。
-[*]一起完成整个剧情：对话选项投票决定，过场动画带有"等待所有人"计时器。
-[*]主机迁移：主机离开时，由另一名玩家接管。
+[*]最多 4 名玩家。可通过 Steam 邀请或简短的房间代码加入，游戏中途也可以。
+[*]共同的世界：NPC、动物、敌人和战利品与身边的好友共享。
+[*]房主的支线任务也可以在你的游戏中推进（默认关闭，在 F7 中开启）。
+[*]对话选项由附近的好友一起投票决定。
+[*]房主离开时，由另一名玩家接管。
 [*]写实 HUD：好友头上没有血条，只有靠近时才显示名字。
-[*]公平游戏：凭空出现的物品和金钱会被检查。
-[*]独立的合作存档位：你的单人存档永远不会被改动。
+[*]你的存档很安全：在好友的游戏中无法存档。想保留在那里的进度，请先离开会话，然后再存档。如果开启了房主的支线任务，这样做无效：在你读取存档之前，存档功能会一直锁定。
+[/list]
+
+[size=4][b][color=#c0473a]尚未实现、计划中的功能[/color][/b][/size]
+[list]
+[*]共享主线剧情。在此之前，每位玩家在自己的游戏中完成主线任务，并会看到房主进度的简短消息。
+[*]一起观看过场动画，带有“等待所有人”计时器。
+[*]使用自己的角色或剧情中的同伴，而不是 Henry 的副本。
+[*]可供选择的公开游戏列表。
+[*]独立的合作存档位。
+[*]检查凭空出现的物品和金钱。
 [/list]
 
 [size=4][b][color=#c0473a]安装[/color][/b][/size]

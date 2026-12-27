@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · **Polski** · [Deutsch](README.de.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
-**Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: przejdźcie fabułę razem, do 4 graczy.
+**Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: zwiedzajcie Czechy razem, do 4 graczy. **Główny wątek nie jest jeszcze wspólny:** każdy przechodzi go w swojej grze.
 
 > **Beta (v0.1.27) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają
 > się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne,
@@ -20,14 +20,22 @@
 > twojej grze (nowość, wyłączone, dopóki nie włączysz w F7); główny wątek i zapisy nie są jeszcze wspólne. Zgłoszenia z
 > bety bardzo pomagają: F7 albo komentarz na stronie Nexus.
 
-## Co będzie
-- Do 4 graczy. Dołączanie przez zaproszenie Steam, krótki kod lobby lub publiczną listę lobby, także w trakcie gry.
-- Gra jako kopia Henryka, własna postać albo towarzysz z fabuły.
-- Cała fabuła razem: wybory w dialogach przez głosowanie, przed przerywnikami odliczanie na pozostałych graczy.
-- Migracja hosta: gdy host wyjdzie, jego rolę przejmuje inny gracz.
+## Co już działa
+- Do 4 graczy. Dołączanie przez zaproszenie Steam lub krótki kod lobby, także w trakcie gry.
+- Jeden świat wokół was: NPC, zwierzęta, wrogowie i łup są wspólne z przyjaciółmi obok.
+- Zadania poboczne gospodarza mogą toczyć się też w twojej grze (wyłączone, dopóki nie włączysz w F7).
+- Wybory w dialogach przez głosowanie z przyjaciółmi, którzy stoją obok.
+- Gdy host wyjdzie, jego rolę przejmuje inny gracz.
 - Realistyczny HUD: bez pasków zdrowia nad przyjaciółmi, imiona widoczne tylko z bliska.
-- Uczciwa gra: przedmioty i pieniądze „znikąd” są sprawdzane.
-- Osobny slot zapisu kooperacji: zapisy z gry solo pozostają nietknięte.
+- Twoje zapisy są bezpieczne: w grze przyjaciela nie można zapisywać. Żeby zachować to, co tam zrobisz, najpierw wyjdź z sesji, potem zapisz grę. Z włączonymi zadaniami pobocznymi gospodarza to nie zadziała: zapis pozostaje zablokowany, dopóki nie wczytasz zapisu.
+
+## Czego jeszcze nie ma, ale jest w planach
+- Wspólny główny wątek. Na razie każdy robi zadania główne w swojej grze, a o tym, co robi gospodarz, dostajesz krótkie wiadomości.
+- Wspólne przerywniki z odliczaniem na pozostałych graczy.
+- Własna postać albo towarzysz z fabuły zamiast kopii Henryka.
+- Lista publicznych gier do wyboru.
+- Osobny slot zapisu kooperacji.
+- Sprawdzanie przedmiotów i pieniędzy „znikąd”.
 
 ## Instalacja
 1. Pobierz najnowsze wydanie i rozpakuj w dowolnym miejscu.

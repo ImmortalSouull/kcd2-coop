@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · **Deutsch** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
-**Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: spielt die Geschichte mit bis zu 4 Freunden.
+**Kingdom Come Co-Deliverance 2** — Koop für **Kingdom Come: Deliverance II**: erkundet Böhmen gemeinsam, bis zu 4 Spieler. **Die Hauptgeschichte wird noch nicht geteilt:** jeder spielt sie in seinem eigenen Spiel.
 
 > **Beta (v0.1.27) — mit Fehlern ist zu rechnen.** Erkundet Böhmen gemeinsam: bis zu 4 Spieler sehen einander gehen,
 > laufen, schleichen, reiten, kämpfen (Angriffe und Blocks werden übertragen) und ihre eigene Kleidung tragen. NPCs und
@@ -21,14 +21,22 @@
 > einschaltest); Hauptgeschichte und Spielstände werden noch nicht geteilt. Meldungen aus der Beta helfen sehr: drückt
 > F7 oder schreibt auf der Nexus-Seite.
 
-## Was geplant ist
-- Bis zu 4 Spieler. Beitritt per Steam-Einladung, kurzem Lobby-Code oder öffentlicher Lobby-Liste, auch mitten im Spiel.
-- Spielt als Kopie von Henry, als eigener Charakter oder als Begleiter aus der Geschichte.
-- Die ganze Geschichte gemeinsam: Dialogentscheidungen per Abstimmung, Zwischensequenzen mit „auf alle warten“-Timer.
-- Host-Wechsel: verlässt der Host das Spiel, übernimmt ein anderer Spieler.
+## Was schon funktioniert
+- Bis zu 4 Spieler. Beitritt per Steam-Einladung oder kurzem Lobby-Code, auch mitten im Spiel.
+- Eine Welt um euch herum: NPCs, Tiere, Gegner und Beute teilt ihr mit den Freunden in eurer Nähe.
+- Die Nebenquests des Hosts können auch in deinem Spiel weiterlaufen (aus, bis du es in F7 einschaltest).
+- Dialogentscheidungen per Abstimmung mit den Freunden, die in der Nähe stehen.
+- Verlässt der Host das Spiel, übernimmt ein anderer Spieler.
 - Realistisches HUD: keine Lebensbalken über Freunden, Namen nur aus der Nähe.
-- Faires Spiel: Gegenstände und Geld, die aus dem Nichts auftauchen, werden geprüft.
-- Ein eigener Koop-Speicherplatz: eure Einzelspieler-Spielstände werden nie angerührt.
+- Deine Spielstände sind sicher: Im Spiel eines Freundes kannst du nicht speichern. Um zu behalten, was du dort getan hast, verlasse erst die Sitzung und speichere dann. Mit eingeschalteten Nebenquests des Hosts geht das nicht: Dann bleibt das Speichern gesperrt, bis du einen Spielstand lädst.
+
+## Was noch fehlt, aber geplant ist
+- Eine gemeinsame Hauptgeschichte. Bis dahin erledigt jeder die Hauptquests in seinem eigenen Spiel; was der Host tut, siehst du als kurze Nachricht.
+- Gemeinsame Zwischensequenzen mit „auf alle warten“-Timer.
+- Ein eigener Charakter oder ein Begleiter aus der Geschichte statt einer Kopie von Henry.
+- Eine Liste öffentlicher Spiele zum Auswählen.
+- Ein eigener Koop-Speicherplatz.
+- Eine Prüfung von Gegenständen und Geld, die aus dem Nichts auftauchen.
 
 ## Installation
 1. Ladet das neueste Release herunter und entpackt es an einen beliebigen Ort.

@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Português (BR)** · [简体中文](README.zh-CN.md)
 
-**Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: jogue a história com até 4 amigos.
+**Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: explorem a Boêmia juntos, até 4 jogadores. **A história principal ainda não é compartilhada:** cada um joga no seu próprio jogo.
 
 > **Beta (v0.1.27) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr,
 > agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
@@ -20,14 +20,22 @@
 > secundárias do anfitrião podem avançar também no seu jogo (novo, desligado até você ligar no F7); a história principal
 > e os saves ainda não são compartilhados. Relatos da beta ajudam muito: aperte F7 ou escreva na página do Nexus.
 
-## O que vai ter
-- Até 4 jogadores. Entre por convite da Steam, um código curto de lobby ou a lista pública de lobbies, inclusive no meio da partida.
-- Jogue como uma cópia do Henry, com seu próprio personagem ou como um companheiro da história.
-- A história inteira juntos: escolhas de diálogo por votação, cenas com um cronômetro de "esperar todos".
-- Migração de host: se o host sair, outro jogador assume.
+## O que já funciona
+- Até 4 jogadores. Entre por convite da Steam ou por um código curto de lobby, inclusive no meio da partida.
+- Um só mundo ao redor de vocês: NPCs, animais, inimigos e saque são compartilhados com os amigos por perto.
+- As missões secundárias do anfitrião podem avançar também no seu jogo (desligado até você ligar no F7).
+- Escolhas de diálogo por votação com os amigos que estão perto.
+- Se o host sair, outro jogador assume.
 - HUD realista: sem barras de vida sobre os amigos, nomes só de perto.
-- Jogo justo: itens e dinheiro que aparecem do nada são verificados.
-- Um espaço de save cooperativo separado: seus saves de um jogador nunca são tocados.
+- Seus saves estão seguros: não dá para salvar enquanto você está no jogo de um amigo. Para manter o que fez lá, saia primeiro da sessão e depois salve. Com as missões secundárias do anfitrião ligadas isso não funciona: salvar continua bloqueado até você carregar um save.
+
+## O que ainda falta, mas está planejado
+- Uma história principal compartilhada. Até lá, cada jogador faz as missões principais no seu próprio jogo e vê avisos curtos do que o anfitrião faz.
+- Cenas juntos, com um cronômetro de "esperar todos".
+- Seu próprio personagem ou um companheiro da história em vez de uma cópia do Henry.
+- Uma lista de jogos públicos para escolher.
+- Um espaço de save cooperativo separado.
+- Uma verificação de itens e dinheiro que aparecem do nada.
 
 ## Instalação
 1. Baixe a versão mais recente e descompacte em qualquer lugar.

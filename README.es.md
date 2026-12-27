@@ -11,7 +11,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Deutsch](README.de.md) · **Español** · [Português (BR)](README.pt-BR.md) · [简体中文](README.zh-CN.md)
 
-**Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: juega la historia con hasta 4 amigos.
+**Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: explorad Bohemia juntos, hasta 4 jugadores. **La historia principal aún no se comparte:** cada uno la juega en su propia partida.
 
 > **Beta (v0.1.27) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr,
 > agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos
@@ -21,14 +21,22 @@
 > F7); la historia principal y las partidas guardadas aún no se comparten. Los informes de la beta ayudan mucho: pulsa
 > F7 o escribe en la página de Nexus.
 
-## Lo que hará
-- Hasta 4 jugadores. Únete con una invitación de Steam, un código corto de sala o la lista pública de salas, también a mitad de partida.
-- Juega como una copia de Henry, con tu propio personaje o como un compañero de la historia.
-- Toda la historia juntos: elecciones de diálogo por votación, escenas con un temporizador de «esperar a todos».
-- Migración de anfitrión: si el anfitrión se va, otro jugador toma el relevo.
+## Lo que ya funciona
+- Hasta 4 jugadores. Únete con una invitación de Steam o un código corto de sala, también a mitad de partida.
+- Un mismo mundo a vuestro alrededor: los PNJ, los animales, los enemigos y el botín se comparten con los amigos cercanos.
+- Las misiones secundarias del anfitrión pueden avanzar también en tu partida (desactivado hasta que lo actives en F7).
+- Elecciones de diálogo por votación con los amigos que están cerca.
+- Si el anfitrión se va, otro jugador toma el relevo.
 - HUD realista: sin barras de vida sobre los amigos, nombres solo de cerca.
-- Juego limpio: se comprueban los objetos y el dinero que aparecen de la nada.
-- Una ranura de guardado cooperativa aparte: tus partidas de un jugador nunca se tocan.
+- Tus partidas guardadas están a salvo: no puedes guardar mientras estás en la partida de un amigo. Para conservar lo que hiciste allí, sal primero de la sesión y luego guarda. Con las misiones secundarias del anfitrión activadas esto no funciona: el guardado sigue bloqueado hasta que cargues una partida.
+
+## Lo que aún falta, pero está planeado
+- Una historia principal compartida. Hasta entonces, cada jugador hace las misiones principales en su propia partida y ve avisos breves de lo que hace el anfitrión.
+- Escenas juntos, con un temporizador de «esperar a todos».
+- Tu propio personaje o un compañero de la historia en lugar de una copia de Henry.
+- Una lista de partidas públicas para elegir.
+- Una ranura de guardado cooperativa aparte.
+- Una comprobación de los objetos y el dinero que aparecen de la nada.
 
 ## Instalación
 1. Descarga la última versión y descomprímela en cualquier lugar.
