@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — kooperacja w **Kingdom Come: Deliverance II**: zwiedzajcie Czechy razem, do 4 graczy. **Główny wątek nie jest jeszcze wspólny:** każdy przechodzi go w swojej grze.
 
-> **Beta (v0.1.27) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają
+> **Beta (v0.1.28) — możliwe błędy.** Zwiedzajcie Czechy razem: do 4 graczy widzi, jak inni chodzą, biegają, skradają
 > się, jeżdżą konno, walczą (ciosy i bloki są powtarzane) i noszą własne ubrania. NPC i zwierzęta w pobliżu są wspólne,
 > łup ze skrzyń i ciał może być wspólny, doświadczenie dzieli się z przyjaciółmi obok, sen/czekanie i szybka podróż
 > działają grupowo, znaczniki i kompas pokazują, gdzie są przyjaciele. Zadania poboczne gospodarza mogą toczyć się też w
@@ -59,7 +59,7 @@ Wyścig: stań obok towarzysza, **F7** → „Wyścig: ...” (pieszo lub konno,
 Rozmowa z przyjacielem: podejdź do towarzysza i naciśnij **E** przy podpowiedzi gry „Porozmawiaj”: prosto z rozmowy możesz dać pieniądze lub przedmiot, zagrać w kości albo urządzić wyścig. Wymiana: "Wymiana: ..." (z rozmowy lub w **F7**): obaj wystawiacie rzeczy i pieniądze, obaj się zgadzacie i wszystko zmienia właściciela.
 Perki drużynowe: gałąź „Braterstwo” rośnie tylko od wspólnej gry (walka obok przyjaciela, kości i wyścigi, podnoszenie towarzysza, wspólny czas): 8 poziomów, za każdy perk do wyboru w **F7** → „Braterstwo”. Wspólna szybka podróż: zasada hosta w **F7** („Szybka podróż: razem”, z innymi graczami głosowanie) zabiera od razu wszystkich w promieniu 30 m.
 Łucznictwo: na strzelnicy (obóz Zikmunda, Bylany koło Kutnej Hory, ...) stań obok towarzysza, **F7** → „Łucznictwo: ...” (pieszo lub konno, 5 lub 10 strzał, stawka opcjonalna; punkty jak w zawodach z gry: 5 za środek, 2 za wewnętrzny pierścień, 1 za tarczę).
-Rozmowy: gdy gracz rozmawia z NPC, inni to widzą i nie mogą zacząć tej samej rozmowy.
+Rozmowy: inni widzą, z kim rozmawiasz, i mogą w tym samym czasie rozmawiać z tą samą osobą, bo każdy ma własną fabułę. (Jeśli masz włączone zadania poboczne hosta, NPC, z którym rozmawia host, będzie wolny, gdy host skończy.)
 Odpowiedzi w rozmowach: towarzysze w promieniu 30 m głosują na odpowiedź (**F7**, rozmawiający może też nacisnąć **1-9**); wygrywa większość. Przy każdej odpowiedzi widać, kto ją wybrał.
 Ogłuszeni NPC: NPC ogłuszony w grze przyjaciela leży nieprzytomny także u ciebie i wstaje razem z nim; NPC, którego ogłuszysz przy przyjacielu, pada też w jego grze.
 Zadania poboczne gospodarza: włącz w **F7** "Zadania poboczne hosta u mnie", a zadania poboczne gospodarza zaczną się, potoczą i zakończą także w twojej grze, z komunikatami i dziennikiem gry. To, co już masz ukończone, zostaje ukończone. Twoje zapisy pozostają twoje: potem zapis jest zablokowany, dopóki nie wczytasz gry. Bez tej opcji, i przy głównym wątku, widzisz krótkie wiadomości o tym, co robi gospodarz. Gdy zadanie przyniesie zapłatę, gospodarz ma w **F7** "Część nagrody" i może dać każdemu przyjacielowi, który stoi obok, równą część.

@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: explorad Bohemia juntos, hasta 4 jugadores. **La historia principal aún no se comparte:** cada uno la juega en su propia partida.
 
-> **Beta (v0.1.27) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr,
+> **Beta (v0.1.28) — puede haber errores.** Explorad Bohemia juntos: hasta 4 jugadores se ven caminar, correr,
 > agacharse, montar, luchar (los ataques y bloqueos se replican) y llevar su propia ropa. Los PNJ y animales cercanos
 > son compartidos, el botín de cofres y cuerpos puede compartirse, la experiencia se reparte con los amigos cercanos,
 > dormir/esperar y el viaje rápido funcionan en grupo, las marcas y la brújula muestran dónde están tus amigos. Las
@@ -60,7 +60,7 @@ Carrera: ponte junto a un compañero, **F7** → «Carrera con ...» (a pie o a 
 Hablar con un amigo: acércate a un compañero y pulsa **E** en el aviso «Hablar» del juego: desde la conversación puedes darle dinero o un objeto, jugar a los dados o echar una carrera. Intercambio: "Intercambio con ..." (desde la conversación o en **F7**): ambos ofrecéis objetos y dinero, ambos aceptáis y todo cambia de manos.
 Ventajas de equipo: una rama «Camaradería» que solo crece jugando juntos (luchar con un amigo cerca, dados y carreras, levantar a un compañero, tiempo juntos): 8 niveles, una ventaja por cada uno, elegida en **F7** → «Camaradería». Viaje rápido juntos: una regla del anfitrión en **F7** («Viaje rápido: juntos», por votación si hay más jugadores) lleva consigo a todos los que estén a 30 m.
 Tiro con arco: en un campo de tiro (el campamento de Zikmund, Bylany cerca de Kutná Hora, ...) ponte junto a un compañero, **F7** → «Tiro con arco con ...» (a pie o a caballo, 5 o 10 flechas, apuesta opcional; puntuación del concurso del juego: 5 el centro, 2 el anillo interior, 1 la diana).
-Conversaciones: mientras un jugador habla con un PNJ, los demás lo ven y no pueden iniciar el mismo diálogo.
+Conversaciones: los demás ven con quién hablas y pueden hablar con la misma persona al mismo tiempo, porque cada uno tiene su propia historia. (Si tienes activadas las misiones secundarias del anfitrión, el PNJ con el que habla queda libre cuando termina.)
 Respuestas en diálogos: los compañeros a menos de 30 m votan la respuesta (**F7**; quien habla también puede pulsar **1-9**); gana la mayoría. Junto a cada respuesta se ve quién la eligió.
 PNJ inconscientes: un PNJ noqueado en la partida de un amigo también queda inconsciente en la tuya y se levanta a la vez; si noqueas a un PNJ junto a un amigo, también cae en su partida.
 Misiones secundarias del anfitrión: activa en **F7** "Misiones secundarias del anfitrión" y las misiones secundarias del anfitrión empezarán, avanzarán y terminarán también en tu partida, con los avisos y el diario del juego. Lo que ya has terminado sigue terminado. Tus partidas guardadas siguen siendo tuyas: después no se puede guardar hasta que cargues una partida. Sin la opción, y en la historia principal, ves breves avisos de lo que hace el anfitrión. Cuando una misión da dinero, el anfitrión tiene en **F7** "Parte de la recompensa" y puede dar a cada amigo que esté a su lado una parte igual.

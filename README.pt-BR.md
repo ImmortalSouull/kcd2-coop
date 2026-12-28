@@ -13,7 +13,7 @@
 
 **Kingdom Come Co-Deliverance 2** — cooperativo para **Kingdom Come: Deliverance II**: explorem a Boêmia juntos, até 4 jogadores. **A história principal ainda não é compartilhada:** cada um joga no seu próprio jogo.
 
-> **Beta (v0.1.27) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr,
+> **Beta (v0.1.28) — pode ter bugs.** Explorem a Boêmia juntos: até 4 jogadores veem uns aos outros andar, correr,
 > agachar, cavalgar, lutar (ataques e bloqueios são replicados) e usar as próprias roupas. NPCs e animais por perto são
 > compartilhados, o saque de baús e corpos pode ser compartilhado, a experiência é dividida com amigos próximos,
 > dormir/esperar e a viagem rápida funcionam em grupo, marcações e a bússola mostram onde estão seus amigos. As missões
@@ -59,7 +59,7 @@ Corrida: fique ao lado de um parceiro, **F7** → "Corrida com ..." (a pé ou a 
 Conversar com um amigo: chegue perto de um parceiro e aperte **E** no aviso "Conversar" do jogo: direto da conversa dá para dar dinheiro ou um item, jogar dados ou apostar uma corrida. Troca: "Troca com ..." (na conversa ou no **F7**): os dois oferecem itens e dinheiro, os dois concordam e tudo troca de mãos.
 Vantagens de equipe: um ramo "Companheirismo" que só cresce jogando juntos (lutar com um amigo perto, dados e corridas, levantar um parceiro, tempo juntos): 8 níveis, uma vantagem por nível, escolhida em **F7** → "Companheirismo". Viagem rápida juntos: uma regra do anfitrião em **F7** ("Viagem rápida: juntos", com votação se houver outros jogadores) leva junto todos a até 30 m.
 Arco e flecha: num campo de tiro (o acampamento de Zikmund, Bylany perto de Kutná Hora, ...) fique ao lado de um parceiro, **F7** → "Arco e flecha com ..." (a pé ou a cavalo, 5 ou 10 flechas, aposta opcional; pontuação do torneio do jogo: 5 no centro, 2 no anel interno, 1 no alvo).
-Conversas: enquanto um jogador fala com um NPC, os outros veem e não podem iniciar o mesmo diálogo.
+Conversas: os outros veem com quem você fala e podem falar com a mesma pessoa ao mesmo tempo, porque cada um tem a própria história. (Se as missões secundárias do anfitrião estiverem ligadas no seu jogo, o NPC com quem o anfitrião fala fica livre quando ele termina.)
 Respostas nos diálogos: parceiros a até 30 m votam na resposta (**F7**; quem fala também pode apertar **1-9**); vence a maioria. Cada resposta mostra quem a escolheu.
 NPCs desacordados: um NPC nocauteado no jogo de um amigo também fica desacordado no seu e se levanta junto; se você nocautear um NPC perto de um amigo, ele cai no jogo dele também.
 Missões secundárias do anfitrião: ligue no **F7** "Missões secundárias do anfitrião" e as missões secundárias do anfitrião começam, avançam e terminam também no seu jogo, com os avisos e o diário do próprio jogo. O que você já terminou continua terminado. Seus saves continuam seus: depois disso não dá para salvar até carregar um save. Sem a opção, e na história principal, você vê avisos curtos do que o anfitrião faz. Quando uma missão paga, o anfitrião encontra no **F7** "Parte da recompensa" e pode dar a cada amigo ao seu lado uma parte igual.

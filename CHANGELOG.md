@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.28 (28 Dec 2026)
+Talking to people and sleeping together, from your comments.
+- **You can talk to the same person at the same time.** Until now somebody a player talked to was closed to everyone else, so next to
+  the host a guest often couldn't start a conversation at all. Everyone has their own story, so there is no reason to wait any
+  more. Only with the host's side quests turned on in your game you still wait until the host is done with that person.
+- Votes on an answer don't wait for a friend who is in a conversation of their own.
+- **Sleeping together in a bed:** whoever chose to sleep first now lies down in that bed again by themselves when the last player
+  agrees. Until now the time passed for them as plain waiting, not as sleep.
+- Fixed: right after a rest together, the next one could begin without asking the others.
+- Error reports say whether the mod's scripts are the original ones: some came from an edited copy and named lines we don't have.
+  Still nothing personal in them.
+
 ## 0.1.27 (21 Dec 2026)
 Enemies from a camp fight on your screen too.
 - **An enemy that fights you in a friend's game now attacks you in yours.** Until now a calm camp enemy stood by the fire on your
